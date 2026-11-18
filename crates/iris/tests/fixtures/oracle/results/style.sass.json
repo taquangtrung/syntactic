@@ -1,0 +1,435 @@
+{
+ "scope": "source.sass",
+ "lines": [
+  [
+   [
+    0,
+    "source.sass comment.line.sass"
+   ],
+   [
+    2,
+    "source.sass comment.line.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass sass.script.maps variable.other.name"
+   ],
+   [
+    8,
+    "source.sass sass.script.maps"
+   ],
+   [
+    10,
+    "source.sass sass.script.maps constant.language.color.rgb-value.css.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass sass.script.maps variable.other.name"
+   ],
+   [
+    4,
+    "source.sass sass.script.maps"
+   ],
+   [
+    6,
+    "source.sass sass.script.maps constant.numeric.css.sass"
+   ],
+   [
+    7,
+    "source.sass sass.script.maps keyword.control.unit.css.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass support.function.name.sass keyword.control.at-rule.css.sass"
+   ],
+   [
+    6,
+    "source.sass support.function.name.sass"
+   ],
+   [
+    7,
+    "source.sass support.function.name.sass entity.name.function"
+   ],
+   [
+    11,
+    "source.sass entity.name.function"
+   ],
+   [
+    12,
+    "source.sass sass.script.maps variable.other.name"
+   ],
+   [
+    20,
+    "source.sass sass.script.maps"
+   ],
+   [
+    22,
+    "source.sass sass.script.maps variable.other.value"
+   ],
+   [
+    26,
+    "source.sass entity.name.function.close"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ],
+   [
+    2,
+    "source.sass support.type.property-name.css.sass.prop.name"
+   ],
+   [
+    9,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    10,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    11,
+    "source.sass meta.property-list.css.sass.prop variable.other.value"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ],
+   [
+    2,
+    "source.sass support.type.property-name.css.sass.prop.name"
+   ],
+   [
+    15,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    16,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    17,
+    "source.sass meta.property-list.css.sass.prop constant.numeric.css.sass"
+   ],
+   [
+    18,
+    "source.sass meta.property-list.css.sass.prop keyword.control.unit.css.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass entity.other.attribute-name.class.css.sass"
+   ],
+   [
+    1,
+    "source.sass entity.other.attribute-name.class.css.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ],
+   [
+    2,
+    "source.sass support.function.name.sass.library keyword.control.at-rule.css.sass"
+   ],
+   [
+    3,
+    "source.sass support.function.name.sass.library"
+   ],
+   [
+    7,
+    "source.sass entity.name.function"
+   ],
+   [
+    8,
+    "source.sass constant.numeric.css.sass"
+   ],
+   [
+    10,
+    "source.sass keyword.control.unit.css.sass"
+   ],
+   [
+    12,
+    "source.sass entity.name.function.close"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ],
+   [
+    2,
+    "source.sass support.type.property-name.css.sass.prop.name"
+   ],
+   [
+    7,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    8,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    9,
+    "source.sass meta.property-list.css.sass.prop variable.other.value"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ],
+   [
+    2,
+    "source.sass entity.name.tag.css.sass.symbol"
+   ],
+   [
+    3,
+    "source.sass entity.name.tag.css.sass.symbol entity.other.attribute-name.pseudo-class.css.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ],
+   [
+    4,
+    "source.sass support.type.property-name.css.sass.prop.name"
+   ],
+   [
+    9,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    10,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    11,
+    "source.sass meta.property-list.css.sass.prop entity.name.function"
+   ],
+   [
+    18,
+    "source.sass meta.property-list.css.sass.prop variable.other.value"
+   ],
+   [
+    26,
+    "source.sass meta.property-list.css.sass.prop comment.punctuation.comma.sass"
+   ],
+   [
+    27,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    28,
+    "source.sass meta.property-list.css.sass.prop constant.numeric.css.sass"
+   ],
+   [
+    30,
+    "source.sass meta.property-list.css.sass.prop keyword.control.unit.css.sass"
+   ],
+   [
+    31,
+    "source.sass meta.property-list.css.sass.prop entity.name.function.close"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ],
+   [
+    2,
+    "source.sass entity.other.attribute-name.class.css.sass"
+   ],
+   [
+    3,
+    "source.sass entity.other.attribute-name.class.css.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ],
+   [
+    4,
+    "source.sass support.type.property-name.css.sass.prop.name"
+   ],
+   [
+    15,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    16,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    17,
+    "source.sass meta.property-list.css.sass.prop meta.property-value.css.sass support.constant.property-value.css.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ],
+   [
+    4,
+    "source.sass support.type.property-name.css.sass.prop.name"
+   ],
+   [
+    10,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    11,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    12,
+    "source.sass meta.property-list.css.sass.prop constant.numeric.css.sass"
+   ],
+   [
+    13,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    14,
+    "source.sass meta.property-list.css.sass.prop meta.property-value.css.sass support.constant.property-value.css.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass keyword.control.at-rule.css.sass"
+   ],
+   [
+    1,
+    "source.sass keyword.control.at-rule.css.sass"
+   ],
+   [
+    6,
+    "source.sass keyword.control.at-rule.css.sass"
+   ],
+   [
+    7,
+    "source.sass entity.name.function"
+   ],
+   [
+    8,
+    "source.sass support.type.property-name.css.sass.prop.name"
+   ],
+   [
+    17,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    18,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    19,
+    "source.sass meta.property-list.css.sass.prop constant.numeric.css.sass"
+   ],
+   [
+    22,
+    "source.sass meta.property-list.css.sass.prop keyword.control.unit.css.sass"
+   ],
+   [
+    24,
+    "source.sass meta.property-list.css.sass.prop entity.name.function.close"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ],
+   [
+    2,
+    "source.sass entity.other.attribute-name.class.css.sass"
+   ],
+   [
+    3,
+    "source.sass entity.other.attribute-name.class.css.sass"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sass"
+   ],
+   [
+    4,
+    "source.sass support.type.property-name.css.sass.prop.name"
+   ],
+   [
+    11,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    12,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    13,
+    "source.sass meta.property-list.css.sass.prop variable.other.value"
+   ],
+   [
+    17,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    18,
+    "source.sass meta.property-list.css.sass.prop keyword.operator.sass"
+   ],
+   [
+    19,
+    "source.sass meta.property-list.css.sass.prop"
+   ],
+   [
+    20,
+    "source.sass meta.property-list.css.sass.prop constant.numeric.css.sass"
+   ]
+  ]
+ ]
+}

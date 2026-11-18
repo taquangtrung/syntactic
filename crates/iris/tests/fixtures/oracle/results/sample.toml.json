@@ -1,0 +1,635 @@
+{
+ "scope": "source.toml",
+ "lines": [
+  [
+   [
+    0,
+    "source.toml comment.line.number-sign.toml punctuation.definition.comment.toml"
+   ],
+   [
+    1,
+    "source.toml comment.line.number-sign.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.table.toml punctuation.definition.table.toml"
+   ],
+   [
+    1,
+    "source.toml meta.table.toml support.type.property-name.table.toml"
+   ],
+   [
+    8,
+    "source.toml meta.table.toml punctuation.definition.table.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    4,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    5,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    6,
+    "source.toml"
+   ],
+   [
+    7,
+    "source.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    8,
+    "source.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    13,
+    "source.toml string.quoted.single.basic.line.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    7,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    8,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    9,
+    "source.toml"
+   ],
+   [
+    10,
+    "source.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    11,
+    "source.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    16,
+    "source.toml string.quoted.single.basic.line.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    7,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    8,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    9,
+    "source.toml"
+   ],
+   [
+    10,
+    "source.toml meta.array.toml punctuation.definition.array.toml"
+   ],
+   [
+    11,
+    "source.toml meta.array.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    12,
+    "source.toml meta.array.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    33,
+    "source.toml meta.array.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    34,
+    "source.toml meta.array.toml punctuation.definition.array.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    7,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    8,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    9,
+    "source.toml"
+   ],
+   [
+    10,
+    "source.toml constant.numeric.integer.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.table.toml punctuation.definition.table.toml"
+   ],
+   [
+    1,
+    "source.toml meta.table.toml support.type.property-name.table.toml"
+   ],
+   [
+    13,
+    "source.toml meta.table.toml punctuation.definition.table.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    5,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    6,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    7,
+    "source.toml"
+   ],
+   [
+    8,
+    "source.toml meta.table.inline.toml punctuation.definition.table.inline.toml"
+   ],
+   [
+    9,
+    "source.toml meta.table.inline.toml meta.entry.toml"
+   ],
+   [
+    10,
+    "source.toml meta.table.inline.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    17,
+    "source.toml meta.table.inline.toml meta.entry.toml"
+   ],
+   [
+    18,
+    "source.toml meta.table.inline.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    19,
+    "source.toml meta.table.inline.toml"
+   ],
+   [
+    20,
+    "source.toml meta.table.inline.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    21,
+    "source.toml meta.table.inline.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    22,
+    "source.toml meta.table.inline.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    23,
+    "source.toml meta.table.inline.toml punctuation.separator.table.inline.toml"
+   ],
+   [
+    24,
+    "source.toml meta.table.inline.toml meta.entry.toml"
+   ],
+   [
+    25,
+    "source.toml meta.table.inline.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    33,
+    "source.toml meta.table.inline.toml meta.entry.toml"
+   ],
+   [
+    34,
+    "source.toml meta.table.inline.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    35,
+    "source.toml meta.table.inline.toml"
+   ],
+   [
+    36,
+    "source.toml meta.table.inline.toml meta.array.toml punctuation.definition.array.toml"
+   ],
+   [
+    37,
+    "source.toml meta.table.inline.toml meta.array.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    38,
+    "source.toml meta.table.inline.toml meta.array.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    44,
+    "source.toml meta.table.inline.toml meta.array.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    45,
+    "source.toml meta.table.inline.toml meta.array.toml punctuation.definition.array.toml"
+   ],
+   [
+    46,
+    "source.toml meta.table.inline.toml"
+   ],
+   [
+    47,
+    "source.toml meta.table.inline.toml punctuation.definition.table.inline.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    5,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    6,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    7,
+    "source.toml"
+   ],
+   [
+    8,
+    "source.toml meta.table.inline.toml punctuation.definition.table.inline.toml"
+   ],
+   [
+    9,
+    "source.toml meta.table.inline.toml meta.entry.toml"
+   ],
+   [
+    10,
+    "source.toml meta.table.inline.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    17,
+    "source.toml meta.table.inline.toml meta.entry.toml"
+   ],
+   [
+    18,
+    "source.toml meta.table.inline.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    19,
+    "source.toml meta.table.inline.toml"
+   ],
+   [
+    20,
+    "source.toml meta.table.inline.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    21,
+    "source.toml meta.table.inline.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    25,
+    "source.toml meta.table.inline.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    26,
+    "source.toml meta.table.inline.toml punctuation.separator.table.inline.toml"
+   ],
+   [
+    27,
+    "source.toml meta.table.inline.toml meta.entry.toml"
+   ],
+   [
+    28,
+    "source.toml meta.table.inline.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    36,
+    "source.toml meta.table.inline.toml meta.entry.toml"
+   ],
+   [
+    37,
+    "source.toml meta.table.inline.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    38,
+    "source.toml meta.table.inline.toml"
+   ],
+   [
+    39,
+    "source.toml meta.table.inline.toml constant.language.boolean.toml"
+   ],
+   [
+    43,
+    "source.toml meta.table.inline.toml"
+   ],
+   [
+    44,
+    "source.toml meta.table.inline.toml punctuation.definition.table.inline.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.array.table.toml punctuation.definition.array.table.toml"
+   ],
+   [
+    2,
+    "source.toml meta.array.table.toml support.type.property-name.array.toml"
+   ],
+   [
+    5,
+    "source.toml meta.array.table.toml punctuation.definition.array.table.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    4,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    5,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    6,
+    "source.toml"
+   ],
+   [
+    7,
+    "source.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    8,
+    "source.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    17,
+    "source.toml string.quoted.single.basic.line.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    4,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    5,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    6,
+    "source.toml"
+   ],
+   [
+    7,
+    "source.toml string.quoted.single.literal.line.toml"
+   ],
+   [
+    8,
+    "source.toml string.quoted.single.literal.line.toml"
+   ],
+   [
+    19,
+    "source.toml string.quoted.single.literal.line.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    7,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    8,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    9,
+    "source.toml"
+   ],
+   [
+    10,
+    "source.toml constant.other.time.datetime.offset.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    5,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    6,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    7,
+    "source.toml"
+   ],
+   [
+    8,
+    "source.toml constant.numeric.float.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    7,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    8,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    9,
+    "source.toml"
+   ],
+   [
+    10,
+    "source.toml constant.language.boolean.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    6,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    7,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    8,
+    "source.toml"
+   ],
+   [
+    9,
+    "source.toml meta.array.toml punctuation.definition.array.toml"
+   ],
+   [
+    10,
+    "source.toml meta.array.toml"
+   ],
+   [
+    11,
+    "source.toml meta.array.toml meta.array.toml punctuation.definition.array.toml"
+   ],
+   [
+    12,
+    "source.toml meta.array.toml meta.array.toml constant.numeric.integer.toml"
+   ],
+   [
+    13,
+    "source.toml meta.array.toml meta.array.toml punctuation.separator.array.toml"
+   ],
+   [
+    14,
+    "source.toml meta.array.toml meta.array.toml"
+   ],
+   [
+    15,
+    "source.toml meta.array.toml meta.array.toml constant.numeric.integer.toml"
+   ],
+   [
+    16,
+    "source.toml meta.array.toml meta.array.toml punctuation.definition.array.toml"
+   ],
+   [
+    17,
+    "source.toml meta.array.toml punctuation.separator.array.toml"
+   ],
+   [
+    18,
+    "source.toml meta.array.toml"
+   ],
+   [
+    19,
+    "source.toml meta.array.toml meta.array.toml punctuation.definition.array.toml"
+   ],
+   [
+    20,
+    "source.toml meta.array.toml meta.array.toml constant.numeric.integer.toml"
+   ],
+   [
+    21,
+    "source.toml meta.array.toml meta.array.toml punctuation.separator.array.toml"
+   ],
+   [
+    22,
+    "source.toml meta.array.toml meta.array.toml"
+   ],
+   [
+    23,
+    "source.toml meta.array.toml meta.array.toml constant.numeric.integer.toml"
+   ],
+   [
+    24,
+    "source.toml meta.array.toml meta.array.toml punctuation.definition.array.toml"
+   ],
+   [
+    25,
+    "source.toml meta.array.toml"
+   ],
+   [
+    26,
+    "source.toml meta.array.toml punctuation.definition.array.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    9,
+    "source.toml meta.entry.toml"
+   ],
+   [
+    10,
+    "source.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    11,
+    "source.toml"
+   ],
+   [
+    12,
+    "source.toml string.quoted.triple.basic.block.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml string.quoted.triple.basic.block.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.toml string.quoted.triple.basic.block.toml"
+   ]
+  ]
+ ]
+}

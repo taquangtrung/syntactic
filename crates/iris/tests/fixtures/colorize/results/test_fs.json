@@ -1,0 +1,514 @@
+[
+{
+"c": "// from https://msdn.microsoft.com/en-us/library/dd233160.aspx",
+"t": "source.fsharp comment.line.double-slash.fsharp"
+},
+{
+"c": "// The declaration creates a constructor that takes two values, name and age.",
+"t": "source.fsharp comment.line.double-slash.fsharp"
+},
+{
+"c": "type",
+"t": "source.fsharp record.fsharp keyword.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp record.fsharp"
+},
+{
+"c": "Person",
+"t": "source.fsharp record.fsharp entity.name.type.fsharp"
+},
+{
+"c": "(",
+"t": "source.fsharp record.fsharp keyword.symbol.fsharp"
+},
+{
+"c": "name",
+"t": "source.fsharp record.fsharp variable.parameter.fsharp"
+},
+{
+"c": ":",
+"t": "source.fsharp record.fsharp keyword.symbol.fsharp"
+},
+{
+"c": "string",
+"t": "source.fsharp record.fsharp entity.name.type.fsharp"
+},
+{
+"c": ",",
+"t": "source.fsharp record.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp record.fsharp"
+},
+{
+"c": "age",
+"t": "source.fsharp record.fsharp variable.parameter.fsharp"
+},
+{
+"c": ":",
+"t": "source.fsharp record.fsharp keyword.symbol.fsharp"
+},
+{
+"c": "int",
+"t": "source.fsharp record.fsharp entity.name.type.fsharp"
+},
+{
+"c": ")",
+"t": "source.fsharp record.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp record.fsharp"
+},
+{
+"c": "=",
+"t": "source.fsharp record.fsharp keyword.symbol.fsharp"
+},
+{
+"c": "    ",
+"t": "source.fsharp"
+},
+{
+"c": "let mutable",
+"t": "source.fsharp binding.fsharp keyword.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "internalAge",
+"t": "source.fsharp binding.fsharp variable.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "=",
+"t": "source.fsharp binding.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " age",
+"t": "source.fsharp"
+},
+{
+"c": "    ",
+"t": "source.fsharp"
+},
+{
+"c": "new",
+"t": "source.fsharp keyword.fsharp"
+},
+{
+"c": "(",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": "name",
+"t": "source.fsharp"
+},
+{
+"c": ":",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": "string",
+"t": "source.fsharp"
+},
+{
+"c": ")",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp"
+},
+{
+"c": "=",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " Person",
+"t": "source.fsharp"
+},
+{
+"c": "(",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": "name",
+"t": "source.fsharp"
+},
+{
+"c": ",",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp"
+},
+{
+"c": "0",
+"t": "source.fsharp constant.numeric.integer.nativeint.fsharp"
+},
+{
+"c": ")",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": "    ",
+"t": "source.fsharp"
+},
+{
+"c": "member",
+"t": "source.fsharp binding.fsharp keyword.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "this.Name",
+"t": "source.fsharp binding.fsharp variable.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "=",
+"t": "source.fsharp binding.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " name",
+"t": "source.fsharp"
+},
+{
+"c": "    ",
+"t": "source.fsharp"
+},
+{
+"c": "// A read/write property.",
+"t": "source.fsharp comment.line.double-slash.fsharp"
+},
+{
+"c": "    ",
+"t": "source.fsharp"
+},
+{
+"c": "member",
+"t": "source.fsharp binding.fsharp keyword.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "this.Age",
+"t": "source.fsharp binding.fsharp variable.fsharp"
+},
+{
+"c": "        ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "with",
+"t": "source.fsharp binding.fsharp keyword.fsharp"
+},
+{
+"c": " get",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "()",
+"t": "source.fsharp binding.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "=",
+"t": "source.fsharp binding.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " internalAge",
+"t": "source.fsharp"
+},
+{
+"c": "        ",
+"t": "source.fsharp"
+},
+{
+"c": "and",
+"t": "source.fsharp binding.fsharp keyword.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "set",
+"t": "source.fsharp binding.fsharp variable.fsharp"
+},
+{
+"c": "(",
+"t": "source.fsharp binding.fsharp keyword.symbol.fsharp"
+},
+{
+"c": "value",
+"t": "source.fsharp binding.fsharp variable.parameter.fsharp"
+},
+{
+"c": ")",
+"t": "source.fsharp binding.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "=",
+"t": "source.fsharp binding.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " internalAge ",
+"t": "source.fsharp"
+},
+{
+"c": "<-",
+"t": "source.fsharp keyword.symbol.arrow.fsharp"
+},
+{
+"c": " value",
+"t": "source.fsharp"
+},
+{
+"c": "    ",
+"t": "source.fsharp"
+},
+{
+"c": "member",
+"t": "source.fsharp binding.fsharp keyword.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "this.HasABirthday",
+"t": "source.fsharp binding.fsharp variable.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp variable.parameter.fsharp"
+},
+{
+"c": "()",
+"t": "source.fsharp binding.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "=",
+"t": "source.fsharp binding.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " internalAge ",
+"t": "source.fsharp"
+},
+{
+"c": "<-",
+"t": "source.fsharp keyword.symbol.arrow.fsharp"
+},
+{
+"c": " internalAge ",
+"t": "source.fsharp"
+},
+{
+"c": "+",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp"
+},
+{
+"c": "1",
+"t": "source.fsharp constant.numeric.integer.nativeint.fsharp"
+},
+{
+"c": "    ",
+"t": "source.fsharp"
+},
+{
+"c": "member",
+"t": "source.fsharp binding.fsharp keyword.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "this.IsOfAge",
+"t": "source.fsharp binding.fsharp variable.fsharp"
+},
+{
+"c": " targetAge ",
+"t": "source.fsharp binding.fsharp variable.parameter.fsharp"
+},
+{
+"c": "=",
+"t": "source.fsharp binding.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " internalAge ",
+"t": "source.fsharp"
+},
+{
+"c": ">=",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " targetAge",
+"t": "source.fsharp"
+},
+{
+"c": "    ",
+"t": "source.fsharp"
+},
+{
+"c": "override",
+"t": "source.fsharp binding.fsharp keyword.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "this.ToString",
+"t": "source.fsharp binding.fsharp variable.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp variable.parameter.fsharp"
+},
+{
+"c": "()",
+"t": "source.fsharp binding.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp binding.fsharp"
+},
+{
+"c": "=",
+"t": "source.fsharp binding.fsharp keyword.symbol.fsharp"
+},
+{
+"c": "        ",
+"t": "source.fsharp"
+},
+{
+"c": "\"",
+"t": "source.fsharp string.quoted.double.fsharp punctuation.definition.string.begin.fsharp"
+},
+{
+"c": "Name:  ",
+"t": "source.fsharp string.quoted.double.fsharp"
+},
+{
+"c": "\"",
+"t": "source.fsharp string.quoted.double.fsharp punctuation.definition.string.end.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp"
+},
+{
+"c": "+",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " name ",
+"t": "source.fsharp"
+},
+{
+"c": "+",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp"
+},
+{
+"c": "\"",
+"t": "source.fsharp string.quoted.double.fsharp punctuation.definition.string.begin.fsharp"
+},
+{
+"c": "\\n",
+"t": "source.fsharp string.quoted.double.fsharp constant.character.string.escape.fsharp"
+},
+{
+"c": "\"",
+"t": "source.fsharp string.quoted.double.fsharp punctuation.definition.string.end.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp"
+},
+{
+"c": "+",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp"
+},
+{
+"c": "\"",
+"t": "source.fsharp string.quoted.double.fsharp punctuation.definition.string.begin.fsharp"
+},
+{
+"c": "Age:   ",
+"t": "source.fsharp string.quoted.double.fsharp"
+},
+{
+"c": "\"",
+"t": "source.fsharp string.quoted.double.fsharp punctuation.definition.string.end.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp"
+},
+{
+"c": "+",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": " ",
+"t": "source.fsharp"
+},
+{
+"c": "(",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": "string",
+"t": "source.fsharp"
+},
+{
+"c": ")",
+"t": "source.fsharp keyword.symbol.fsharp"
+},
+{
+"c": "internalAge",
+"t": "source.fsharp"
+}
+]

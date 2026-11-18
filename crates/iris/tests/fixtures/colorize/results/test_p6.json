@@ -1,0 +1,526 @@
+[
+{
+"c": "#",
+"t": "source.perl.6 comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": " Example taken from https://en.wikipedia.org/wiki/Raku_(programming_language)",
+"t": "source.perl.6 comment.line.number-sign.perl"
+},
+{
+"c": "class",
+"t": "source.perl.6 meta.class.perl.6 storage.type.class.perl.6"
+},
+{
+"c": " ",
+"t": "source.perl.6 meta.class.perl.6"
+},
+{
+"c": "Point",
+"t": "source.perl.6 meta.class.perl.6 entity.name.type.class.perl.6"
+},
+{
+"c": " ",
+"t": "source.perl.6"
+},
+{
+"c": "is",
+"t": "source.perl.6 storage.modifier.type.constraints.perl"
+},
+{
+"c": " ",
+"t": "source.perl.6"
+},
+{
+"c": "rw",
+"t": "source.perl.6 storage.modifier.perl"
+},
+{
+"c": " {",
+"t": "source.perl.6"
+},
+{
+"c": "    ",
+"t": "source.perl.6"
+},
+{
+"c": "has",
+"t": "source.perl.6 storage.type.variable.perl"
+},
+{
+"c": " $.",
+"t": "source.perl.6"
+},
+{
+"c": "x",
+"t": "source.perl.6 keyword.operator.perl"
+},
+{
+"c": ";",
+"t": "source.perl.6"
+},
+{
+"c": "    ",
+"t": "source.perl.6"
+},
+{
+"c": "has",
+"t": "source.perl.6 storage.type.variable.perl"
+},
+{
+"c": " $.y;",
+"t": "source.perl.6"
+},
+{
+"c": "    ",
+"t": "source.perl.6"
+},
+{
+"c": "method",
+"t": "source.perl.6 storage.type.declare.routine.perl"
+},
+{
+"c": " distance( Point ",
+"t": "source.perl.6"
+},
+{
+"c": "$p",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": " ) {",
+"t": "source.perl.6"
+},
+{
+"c": "        ",
+"t": "source.perl.6"
+},
+{
+"c": "sqrt",
+"t": "source.perl.6 support.function.perl"
+},
+{
+"c": "((",
+"t": "source.perl.6"
+},
+{
+"c": "$!x",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": " - ",
+"t": "source.perl.6"
+},
+{
+"c": "$p",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": ".",
+"t": "source.perl.6"
+},
+{
+"c": "x",
+"t": "source.perl.6 keyword.operator.perl"
+},
+{
+"c": ") ** 2 + (",
+"t": "source.perl.6"
+},
+{
+"c": "$!y",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": " - ",
+"t": "source.perl.6"
+},
+{
+"c": "$p",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": ".y) ** 2)",
+"t": "source.perl.6"
+},
+{
+"c": "    }",
+"t": "source.perl.6"
+},
+{
+"c": "    ",
+"t": "source.perl.6"
+},
+{
+"c": "method",
+"t": "source.perl.6 storage.type.declare.routine.perl"
+},
+{
+"c": " distance-",
+"t": "source.perl.6"
+},
+{
+"c": "to",
+"t": "source.perl.6 support.function.perl"
+},
+{
+"c": "-center {",
+"t": "source.perl.6"
+},
+{
+"c": "        ",
+"t": "source.perl.6"
+},
+{
+"c": "self",
+"t": "source.perl.6 variable.language.perl"
+},
+{
+"c": ".distance: Point.",
+"t": "source.perl.6"
+},
+{
+"c": "new",
+"t": "source.perl.6 support.function.perl"
+},
+{
+"c": "(",
+"t": "source.perl.6"
+},
+{
+"c": "x",
+"t": "source.perl.6 keyword.operator.perl"
+},
+{
+"c": " => 0, y => 0)",
+"t": "source.perl.6"
+},
+{
+"c": "    }",
+"t": "source.perl.6"
+},
+{
+"c": "}",
+"t": "source.perl.6"
+},
+{
+"c": "my",
+"t": "source.perl.6 storage.type.variable.perl"
+},
+{
+"c": " ",
+"t": "source.perl.6"
+},
+{
+"c": "$point",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": " = Point.",
+"t": "source.perl.6"
+},
+{
+"c": "new",
+"t": "source.perl.6 support.function.perl"
+},
+{
+"c": "( ",
+"t": "source.perl.6"
+},
+{
+"c": "x",
+"t": "source.perl.6 keyword.operator.perl"
+},
+{
+"c": " => 1.2, y => -3.7 );",
+"t": "source.perl.6"
+},
+{
+"c": "say",
+"t": "source.perl.6 support.function.perl"
+},
+{
+"c": " ",
+"t": "source.perl.6"
+},
+{
+"c": "\"",
+"t": "source.perl.6 string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "Point's location: (",
+"t": "source.perl.6 string.quoted.double.perl"
+},
+{
+"c": "\"",
+"t": "source.perl.6 string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": ", ",
+"t": "source.perl.6"
+},
+{
+"c": "$point",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": ".",
+"t": "source.perl.6"
+},
+{
+"c": "x",
+"t": "source.perl.6 keyword.operator.perl"
+},
+{
+"c": ", ",
+"t": "source.perl.6"
+},
+{
+"c": "'",
+"t": "source.perl.6 string.quoted.single.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": ", ",
+"t": "source.perl.6 string.quoted.single.perl"
+},
+{
+"c": "'",
+"t": "source.perl.6 string.quoted.single.perl punctuation.definition.string.end.perl"
+},
+{
+"c": ", ",
+"t": "source.perl.6"
+},
+{
+"c": "$point",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": ".y, ",
+"t": "source.perl.6"
+},
+{
+"c": "'",
+"t": "source.perl.6 string.quoted.single.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": ")",
+"t": "source.perl.6 string.quoted.single.perl"
+},
+{
+"c": "'",
+"t": "source.perl.6 string.quoted.single.perl punctuation.definition.string.end.perl"
+},
+{
+"c": ";",
+"t": "source.perl.6"
+},
+{
+"c": "#",
+"t": "source.perl.6 comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": " OUTPUT: Point's location: (1.2, -3.7)",
+"t": "source.perl.6 comment.line.number-sign.perl"
+},
+{
+"c": "#",
+"t": "source.perl.6 comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": " Changing x and y (note methods \"x\" and \"y\" used as lvalues):",
+"t": "source.perl.6 comment.line.number-sign.perl"
+},
+{
+"c": "$point",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": ".",
+"t": "source.perl.6"
+},
+{
+"c": "x",
+"t": "source.perl.6 keyword.operator.perl"
+},
+{
+"c": " = 3;",
+"t": "source.perl.6"
+},
+{
+"c": "$point",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": ".y = 4;",
+"t": "source.perl.6"
+},
+{
+"c": "say",
+"t": "source.perl.6 support.function.perl"
+},
+{
+"c": " ",
+"t": "source.perl.6"
+},
+{
+"c": "\"",
+"t": "source.perl.6 string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "Point's location: (",
+"t": "source.perl.6 string.quoted.double.perl"
+},
+{
+"c": "\"",
+"t": "source.perl.6 string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": ", ",
+"t": "source.perl.6"
+},
+{
+"c": "$point",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": ".",
+"t": "source.perl.6"
+},
+{
+"c": "x",
+"t": "source.perl.6 keyword.operator.perl"
+},
+{
+"c": ", ",
+"t": "source.perl.6"
+},
+{
+"c": "'",
+"t": "source.perl.6 string.quoted.single.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": ", ",
+"t": "source.perl.6 string.quoted.single.perl"
+},
+{
+"c": "'",
+"t": "source.perl.6 string.quoted.single.perl punctuation.definition.string.end.perl"
+},
+{
+"c": ", ",
+"t": "source.perl.6"
+},
+{
+"c": "$point",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": ".y, ",
+"t": "source.perl.6"
+},
+{
+"c": "'",
+"t": "source.perl.6 string.quoted.single.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": ")",
+"t": "source.perl.6 string.quoted.single.perl"
+},
+{
+"c": "'",
+"t": "source.perl.6 string.quoted.single.perl punctuation.definition.string.end.perl"
+},
+{
+"c": ";",
+"t": "source.perl.6"
+},
+{
+"c": "#",
+"t": "source.perl.6 comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": " OUTPUT: Point's location: (3, 4)",
+"t": "source.perl.6 comment.line.number-sign.perl"
+},
+{
+"c": "my",
+"t": "source.perl.6 storage.type.variable.perl"
+},
+{
+"c": " ",
+"t": "source.perl.6"
+},
+{
+"c": "$other-point",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": " = Point.",
+"t": "source.perl.6"
+},
+{
+"c": "new",
+"t": "source.perl.6 support.function.perl"
+},
+{
+"c": "(",
+"t": "source.perl.6"
+},
+{
+"c": "x",
+"t": "source.perl.6 keyword.operator.perl"
+},
+{
+"c": " => -5, y => 10);",
+"t": "source.perl.6"
+},
+{
+"c": "$point",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": ".distance(",
+"t": "source.perl.6"
+},
+{
+"c": "$other-point",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": "); ",
+"t": "source.perl.6"
+},
+{
+"c": "#",
+"t": "source.perl.6 comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": "=> 10",
+"t": "source.perl.6 comment.line.number-sign.perl"
+},
+{
+"c": "$point",
+"t": "source.perl.6 variable.other.identifier.perl.6"
+},
+{
+"c": ".distance-",
+"t": "source.perl.6"
+},
+{
+"c": "to",
+"t": "source.perl.6 support.function.perl"
+},
+{
+"c": "-center;     ",
+"t": "source.perl.6"
+},
+{
+"c": "#",
+"t": "source.perl.6 comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": "=> 5",
+"t": "source.perl.6 comment.line.number-sign.perl"
+}
+]

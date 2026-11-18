@@ -1,0 +1,457 @@
+{
+ "scope": "source.nginx",
+ "lines": [
+  [
+   [
+    0,
+    "source.nginx comment"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx constant.language.module.core"
+   ],
+   [
+    16,
+    "source.nginx"
+   ],
+   [
+    21,
+    "source.nginx constant.character.end"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx constant.language.module.events"
+   ],
+   [
+    6,
+    "source.nginx"
+   ],
+   [
+    7,
+    "source.nginx constant.character.brace"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    4,
+    "source.nginx constant.language.module.core"
+   ],
+   [
+    22,
+    "source.nginx"
+   ],
+   [
+    23,
+    "source.nginx constant.numeric"
+   ],
+   [
+    27,
+    "source.nginx constant.character.end"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx constant.character.brace"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx constant.language.module.http"
+   ],
+   [
+    4,
+    "source.nginx"
+   ],
+   [
+    5,
+    "source.nginx constant.character.brace"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    4,
+    "source.nginx constant.language.module.core"
+   ],
+   [
+    11,
+    "source.nginx"
+   ],
+   [
+    17,
+    "source.nginx constant.language.module.http.core"
+   ],
+   [
+    22,
+    "source.nginx constant.character.end"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    4,
+    "source.nginx constant.language.module.http.core"
+   ],
+   [
+    12,
+    "source.nginx"
+   ],
+   [
+    15,
+    "source.nginx constant.character.end"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    4,
+    "source.nginx constant.language.module.http.upstream"
+   ],
+   [
+    12,
+    "source.nginx"
+   ],
+   [
+    17,
+    "source.nginx constant.character.brace"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    8,
+    "source.nginx constant.language.module.http.core"
+   ],
+   [
+    14,
+    "source.nginx"
+   ],
+   [
+    15,
+    "source.nginx constant.numeric"
+   ],
+   [
+    29,
+    "source.nginx"
+   ],
+   [
+    38,
+    "source.nginx constant.character.end"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    4,
+    "source.nginx constant.character.brace"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    4,
+    "source.nginx constant.language.module.http.core"
+   ],
+   [
+    10,
+    "source.nginx"
+   ],
+   [
+    11,
+    "source.nginx constant.character.brace"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    8,
+    "source.nginx constant.language.module.http.core"
+   ],
+   [
+    14,
+    "source.nginx"
+   ],
+   [
+    15,
+    "source.nginx constant.numeric"
+   ],
+   [
+    17,
+    "source.nginx constant.character.end"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    8,
+    "source.nginx constant.language.module.http.core"
+   ],
+   [
+    19,
+    "source.nginx"
+   ],
+   [
+    47,
+    "source.nginx constant.character.end"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    8,
+    "source.nginx constant.language.module.http.core"
+   ],
+   [
+    12,
+    "source.nginx"
+   ],
+   [
+    26,
+    "source.nginx constant.character.end"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    8,
+    "source.nginx constant.language.module.http.core"
+   ],
+   [
+    16,
+    "source.nginx"
+   ],
+   [
+    19,
+    "source.nginx constant.character.brace"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    12,
+    "source.nginx constant.language.module.http.core"
+   ],
+   [
+    21,
+    "source.nginx"
+   ],
+   [
+    22,
+    "source.nginx variable"
+   ],
+   [
+    26,
+    "source.nginx"
+   ],
+   [
+    27,
+    "source.nginx variable"
+   ],
+   [
+    31,
+    "source.nginx"
+   ],
+   [
+    34,
+    "source.nginx constant.numeric"
+   ],
+   [
+    37,
+    "source.nginx constant.character.end"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    8,
+    "source.nginx constant.character.brace"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    8,
+    "source.nginx constant.language.module.http.core"
+   ],
+   [
+    16,
+    "source.nginx"
+   ],
+   [
+    17,
+    "source.nginx string.regexp"
+   ],
+   [
+    18,
+    "source.nginx"
+   ],
+   [
+    19,
+    "source.nginx string.regexp"
+   ],
+   [
+    26,
+    "source.nginx constant.character.brace"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    12,
+    "source.nginx constant.language.module.http.proxy"
+   ],
+   [
+    22,
+    "source.nginx"
+   ],
+   [
+    23,
+    "source.nginx constant.language.module.http.core"
+   ],
+   [
+    27,
+    "source.nginx"
+   ],
+   [
+    33,
+    "source.nginx constant.character.end"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    12,
+    "source.nginx constant.language.module.http.proxy"
+   ],
+   [
+    28,
+    "source.nginx"
+   ],
+   [
+    34,
+    "source.nginx variable"
+   ],
+   [
+    39,
+    "source.nginx constant.character.end"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    8,
+    "source.nginx constant.character.brace"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx"
+   ],
+   [
+    4,
+    "source.nginx constant.character.brace"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nginx constant.character.brace"
+   ]
+  ]
+ ]
+}

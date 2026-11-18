@@ -1,0 +1,1298 @@
+[
+{
+"c": "@",
+"t": "text.html.cshtml meta.structure.razor.codeblock keyword.control.cshtml.transition"
+},
+{
+"c": "{",
+"t": "text.html.cshtml meta.structure.razor.codeblock keyword.control.razor.directive.codeblock.open"
+},
+{
+"c": "    ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs"
+},
+{
+"c": "var",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs storage.type.var.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs"
+},
+{
+"c": "total",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs"
+},
+{
+"c": "0",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs constant.numeric.decimal.cs"
+},
+{
+"c": ";",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs punctuation.terminator.statement.cs"
+},
+{
+"c": "    ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs"
+},
+{
+"c": "var",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs storage.type.var.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs"
+},
+{
+"c": "totalMessage",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs string.quoted.double.cs punctuation.definition.string.begin.cs"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs string.quoted.double.cs punctuation.definition.string.end.cs"
+},
+{
+"c": ";",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs punctuation.terminator.statement.cs"
+},
+{
+"c": "    ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs"
+},
+{
+"c": "@",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.comment.razor keyword.control.cshtml.transition"
+},
+{
+"c": "*",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.comment.razor keyword.control.razor.comment.star"
+},
+{
+"c": " a multiline",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.comment.razor comment.block.razor"
+},
+{
+"c": "      razor comment embedded in csharp ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.comment.razor comment.block.razor"
+},
+{
+"c": "*",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.comment.razor keyword.control.razor.comment.star"
+},
+{
+"c": "@",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.comment.razor keyword.control.cshtml.transition"
+},
+{
+"c": "    ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor"
+},
+{
+"c": "if",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor keyword.control.conditional.if.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor"
+},
+{
+"c": "(",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor punctuation.parenthesis.open.cs"
+},
+{
+"c": "IsPost",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor variable.other.readwrite.cs"
+},
+{
+"c": ")",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor punctuation.parenthesis.close.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor"
+},
+{
+"c": "{",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.curlybrace.open.cs"
+},
+{
+"c": "        ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock comment.line.double-slash.cs punctuation.whitespace.comment.leading.cs"
+},
+{
+"c": "//",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock comment.line.double-slash.cs punctuation.definition.comment.cs"
+},
+{
+"c": " Retrieve the numbers that the user entered.",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock comment.line.double-slash.cs"
+},
+{
+"c": "        ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "var",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock storage.type.var.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "num1",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "Request",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock variable.other.object.property.cs"
+},
+{
+"c": "[",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.squarebracket.open.cs"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock string.quoted.double.cs punctuation.definition.string.begin.cs"
+},
+{
+"c": "text1",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock string.quoted.double.cs"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock string.quoted.double.cs punctuation.definition.string.end.cs"
+},
+{
+"c": "]",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.squarebracket.close.cs"
+},
+{
+"c": ";",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.terminator.statement.cs"
+},
+{
+"c": "        ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "var",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock storage.type.var.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "num2",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "Request",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock variable.other.object.property.cs"
+},
+{
+"c": "[",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.squarebracket.open.cs"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock string.quoted.double.cs punctuation.definition.string.begin.cs"
+},
+{
+"c": "text2",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock string.quoted.double.cs"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock string.quoted.double.cs punctuation.definition.string.end.cs"
+},
+{
+"c": "]",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.squarebracket.close.cs"
+},
+{
+"c": ";",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.terminator.statement.cs"
+},
+{
+"c": "        ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock comment.line.double-slash.cs punctuation.whitespace.comment.leading.cs"
+},
+{
+"c": "//",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock comment.line.double-slash.cs punctuation.definition.comment.cs"
+},
+{
+"c": " Convert the entered strings into integers numbers and add.",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock comment.line.double-slash.cs"
+},
+{
+"c": "        ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "total",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock variable.other.readwrite.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "num1",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock variable.other.object.cs"
+},
+{
+"c": ".",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.accessor.cs"
+},
+{
+"c": "AsInt",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock entity.name.function.cs"
+},
+{
+"c": "(",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.parenthesis.open.cs"
+},
+{
+"c": ")",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.parenthesis.close.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "+",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock keyword.operator.arithmetic.cs"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "num2",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock variable.other.object.cs"
+},
+{
+"c": ".",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.accessor.cs"
+},
+{
+"c": "AsInt",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock entity.name.function.cs"
+},
+{
+"c": "(",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.parenthesis.open.cs"
+},
+{
+"c": ")",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.parenthesis.close.cs"
+},
+{
+"c": ";",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.terminator.statement.cs"
+},
+{
+"c": "\t\t",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.definition.tag.begin.html"
+},
+{
+"c": "italic",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.definition.tag.begin.html"
+},
+{
+"c": "bold",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.definition.tag.end.html"
+},
+{
+"c": "totalMessage = \"Total = \" + total;",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.definition.tag.begin.html"
+},
+{
+"c": "bold",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.definition.tag.begin.html"
+},
+{
+"c": "italic",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.definition.tag.end.html"
+},
+{
+"c": "    ",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock"
+},
+{
+"c": "}",
+"t": "text.html.cshtml meta.structure.razor.codeblock source.cs meta.statement.if.razor meta.structure.razor.csharp.codeblock punctuation.curlybrace.close.cs"
+},
+{
+"c": "}",
+"t": "text.html.cshtml meta.structure.razor.codeblock keyword.control.razor.directive.codeblock.close"
+},
+{
+"c": "<!",
+"t": "text.html.cshtml meta.tag.metadata.doctype.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "DOCTYPE",
+"t": "text.html.cshtml meta.tag.metadata.doctype.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.metadata.doctype.html"
+},
+{
+"c": "html",
+"t": "text.html.cshtml meta.tag.metadata.doctype.html entity.other.attribute-name.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.metadata.doctype.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.html.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "html",
+"t": "text.html.cshtml meta.tag.structure.html.start.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.html.start.html"
+},
+{
+"c": "lang",
+"t": "text.html.cshtml meta.tag.structure.html.start.html meta.attribute.lang.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.tag.structure.html.start.html meta.attribute.lang.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.html.start.html meta.attribute.lang.html string.quoted.double.html punctuation.definition.string.begin.html"
+},
+{
+"c": "en",
+"t": "text.html.cshtml meta.tag.structure.html.start.html meta.attribute.lang.html string.quoted.double.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.html.start.html meta.attribute.lang.html string.quoted.double.html punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.html.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "  ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.head.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "head",
+"t": "text.html.cshtml meta.tag.structure.head.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.head.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "    ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.metadata.title.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "title",
+"t": "text.html.cshtml meta.tag.metadata.title.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.metadata.title.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "Add Numbers",
+"t": "text.html.cshtml"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.metadata.title.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "title",
+"t": "text.html.cshtml meta.tag.metadata.title.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.metadata.title.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "    ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.metadata.meta.void.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "meta",
+"t": "text.html.cshtml meta.tag.metadata.meta.void.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.metadata.meta.void.html"
+},
+{
+"c": "charset",
+"t": "text.html.cshtml meta.tag.metadata.meta.void.html meta.attribute.charset.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.tag.metadata.meta.void.html meta.attribute.charset.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.metadata.meta.void.html meta.attribute.charset.html string.quoted.double.html punctuation.definition.string.begin.html"
+},
+{
+"c": "utf-8",
+"t": "text.html.cshtml meta.tag.metadata.meta.void.html meta.attribute.charset.html string.quoted.double.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.metadata.meta.void.html meta.attribute.charset.html string.quoted.double.html punctuation.definition.string.end.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.metadata.meta.void.html"
+},
+{
+"c": "/>",
+"t": "text.html.cshtml meta.tag.metadata.meta.void.html punctuation.definition.tag.end.html"
+},
+{
+"c": "  ",
+"t": "text.html.cshtml"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.structure.head.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "head",
+"t": "text.html.cshtml meta.tag.structure.head.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.head.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.body.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "body",
+"t": "text.html.cshtml meta.tag.structure.body.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.body.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "  ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.p.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "p",
+"t": "text.html.cshtml meta.tag.structure.p.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.p.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "Enter two whole numbers and then click ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.inline.strong.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "strong",
+"t": "text.html.cshtml meta.tag.inline.strong.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.inline.strong.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "Add",
+"t": "text.html.cshtml"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.inline.strong.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "strong",
+"t": "text.html.cshtml meta.tag.inline.strong.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.inline.strong.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": ".",
+"t": "text.html.cshtml"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.structure.p.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "p",
+"t": "text.html.cshtml meta.tag.structure.p.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.p.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "  ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.form.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "form",
+"t": "text.html.cshtml meta.tag.structure.form.start.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.form.start.html"
+},
+{
+"c": "action",
+"t": "text.html.cshtml meta.tag.structure.form.start.html meta.attribute.action.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.tag.structure.form.start.html meta.attribute.action.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.form.start.html meta.attribute.action.html string.quoted.double.html punctuation.definition.string.begin.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.form.start.html meta.attribute.action.html string.quoted.double.html punctuation.definition.string.end.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.form.start.html"
+},
+{
+"c": "method",
+"t": "text.html.cshtml meta.tag.structure.form.start.html meta.attribute.method.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.tag.structure.form.start.html meta.attribute.method.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.form.start.html meta.attribute.method.html string.quoted.double.html punctuation.definition.string.begin.html"
+},
+{
+"c": "post",
+"t": "text.html.cshtml meta.tag.structure.form.start.html meta.attribute.method.html string.quoted.double.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.form.start.html meta.attribute.method.html string.quoted.double.html punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.form.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "    ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.p.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "p",
+"t": "text.html.cshtml meta.tag.structure.p.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.p.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.label.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "label",
+"t": "text.html.cshtml meta.tag.structure.label.start.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.label.start.html"
+},
+{
+"c": "for",
+"t": "text.html.cshtml meta.tag.structure.label.start.html meta.attribute.for.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.tag.structure.label.start.html meta.attribute.for.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.label.start.html meta.attribute.for.html string.quoted.double.html punctuation.definition.string.begin.html"
+},
+{
+"c": "text1",
+"t": "text.html.cshtml meta.tag.structure.label.start.html meta.attribute.for.html string.quoted.double.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.label.start.html meta.attribute.for.html string.quoted.double.html punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.label.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "First Number:",
+"t": "text.html.cshtml"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.structure.label.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "label",
+"t": "text.html.cshtml meta.tag.structure.label.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.label.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "      ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.input.void.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "input",
+"t": "text.html.cshtml meta.tag.structure.input.void.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.input.void.html"
+},
+{
+"c": "type",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html string.quoted.double.html punctuation.definition.string.begin.html"
+},
+{
+"c": "text",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html string.quoted.double.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html string.quoted.double.html punctuation.definition.string.end.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.input.void.html"
+},
+{
+"c": "name",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.name.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.name.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.name.html string.quoted.double.html punctuation.definition.string.begin.html"
+},
+{
+"c": "text1",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.name.html string.quoted.double.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.name.html string.quoted.double.html punctuation.definition.string.end.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.input.void.html"
+},
+{
+"c": "/>",
+"t": "text.html.cshtml meta.tag.structure.input.void.html punctuation.definition.tag.end.html"
+},
+{
+"c": "    ",
+"t": "text.html.cshtml"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.structure.p.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "p",
+"t": "text.html.cshtml meta.tag.structure.p.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.p.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "    ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.p.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "p",
+"t": "text.html.cshtml meta.tag.structure.p.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.p.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.label.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "label",
+"t": "text.html.cshtml meta.tag.structure.label.start.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.label.start.html"
+},
+{
+"c": "for",
+"t": "text.html.cshtml meta.tag.structure.label.start.html meta.attribute.for.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.tag.structure.label.start.html meta.attribute.for.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.label.start.html meta.attribute.for.html string.quoted.double.html punctuation.definition.string.begin.html"
+},
+{
+"c": "text2",
+"t": "text.html.cshtml meta.tag.structure.label.start.html meta.attribute.for.html string.quoted.double.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.label.start.html meta.attribute.for.html string.quoted.double.html punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.label.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "Second Number:",
+"t": "text.html.cshtml"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.structure.label.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "label",
+"t": "text.html.cshtml meta.tag.structure.label.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.label.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "      ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.input.void.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "input",
+"t": "text.html.cshtml meta.tag.structure.input.void.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.input.void.html"
+},
+{
+"c": "type",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html string.quoted.double.html punctuation.definition.string.begin.html"
+},
+{
+"c": "text",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html string.quoted.double.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html string.quoted.double.html punctuation.definition.string.end.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.input.void.html"
+},
+{
+"c": "name",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.name.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.name.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.name.html string.quoted.double.html punctuation.definition.string.begin.html"
+},
+{
+"c": "text2",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.name.html string.quoted.double.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.name.html string.quoted.double.html punctuation.definition.string.end.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.input.void.html"
+},
+{
+"c": "/>",
+"t": "text.html.cshtml meta.tag.structure.input.void.html punctuation.definition.tag.end.html"
+},
+{
+"c": "    ",
+"t": "text.html.cshtml"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.structure.p.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "p",
+"t": "text.html.cshtml meta.tag.structure.p.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.p.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "    ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.p.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "p",
+"t": "text.html.cshtml meta.tag.structure.p.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.p.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.input.void.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "input",
+"t": "text.html.cshtml meta.tag.structure.input.void.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.input.void.html"
+},
+{
+"c": "type",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html string.quoted.double.html punctuation.definition.string.begin.html"
+},
+{
+"c": "submit",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html string.quoted.double.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.type.html string.quoted.double.html punctuation.definition.string.end.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.input.void.html"
+},
+{
+"c": "value",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.value.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.value.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.value.html string.quoted.double.html punctuation.definition.string.begin.html"
+},
+{
+"c": "Add",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.value.html string.quoted.double.html"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.tag.structure.input.void.html meta.attribute.value.html string.quoted.double.html punctuation.definition.string.end.html"
+},
+{
+"c": " ",
+"t": "text.html.cshtml meta.tag.structure.input.void.html"
+},
+{
+"c": "/>",
+"t": "text.html.cshtml meta.tag.structure.input.void.html punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.structure.p.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "p",
+"t": "text.html.cshtml meta.tag.structure.p.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.p.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "  ",
+"t": "text.html.cshtml"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.structure.form.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "form",
+"t": "text.html.cshtml meta.tag.structure.form.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.form.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "\t",
+"t": "text.html.cshtml"
+},
+{
+"c": "@",
+"t": "text.html.cshtml meta.comment.razor keyword.control.cshtml.transition"
+},
+{
+"c": "*",
+"t": "text.html.cshtml meta.comment.razor keyword.control.razor.comment.star"
+},
+{
+"c": " now we call the totalMessage method",
+"t": "text.html.cshtml meta.comment.razor comment.block.razor"
+},
+{
+"c": "\t   (a multi line razor comment outside code) ",
+"t": "text.html.cshtml meta.comment.razor comment.block.razor"
+},
+{
+"c": "*",
+"t": "text.html.cshtml meta.comment.razor keyword.control.razor.comment.star"
+},
+{
+"c": "@",
+"t": "text.html.cshtml meta.comment.razor keyword.control.cshtml.transition"
+},
+{
+"c": "  ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.p.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "p",
+"t": "text.html.cshtml meta.tag.structure.p.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.p.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "@",
+"t": "text.html.cshtml meta.expression.implicit.cshtml keyword.control.cshtml.transition"
+},
+{
+"c": "totalMessage",
+"t": "text.html.cshtml meta.expression.implicit.cshtml source.cs variable.other.object.cs"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.structure.p.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "p",
+"t": "text.html.cshtml meta.tag.structure.p.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.p.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "  ",
+"t": "text.html.cshtml"
+},
+{
+"c": "<",
+"t": "text.html.cshtml meta.tag.structure.p.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "p",
+"t": "text.html.cshtml meta.tag.structure.p.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.p.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "@",
+"t": "text.html.cshtml meta.expression.explicit.cshtml keyword.control.cshtml.transition"
+},
+{
+"c": "(",
+"t": "text.html.cshtml meta.expression.explicit.cshtml keyword.control.cshtml"
+},
+{
+"c": "totalMessage",
+"t": "text.html.cshtml meta.expression.explicit.cshtml variable.other.readwrite.cs"
+},
+{
+"c": "+",
+"t": "text.html.cshtml meta.expression.explicit.cshtml keyword.operator.arithmetic.cs"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.expression.explicit.cshtml string.quoted.double.cs punctuation.definition.string.begin.cs"
+},
+{
+"c": "!",
+"t": "text.html.cshtml meta.expression.explicit.cshtml string.quoted.double.cs"
+},
+{
+"c": "\"",
+"t": "text.html.cshtml meta.expression.explicit.cshtml string.quoted.double.cs punctuation.definition.string.end.cs"
+},
+{
+"c": ")",
+"t": "text.html.cshtml meta.expression.explicit.cshtml keyword.control.cshtml"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.structure.p.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "p",
+"t": "text.html.cshtml meta.tag.structure.p.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.p.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "  An email address (with escaped at character): name",
+"t": "text.html.cshtml"
+},
+{
+"c": "@@",
+"t": "text.html.cshtml constant.character.escape.razor.transition"
+},
+{
+"c": "domain.com",
+"t": "text.html.cshtml"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.structure.body.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "body",
+"t": "text.html.cshtml meta.tag.structure.body.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.body.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.cshtml meta.tag.structure.html.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "html",
+"t": "text.html.cshtml meta.tag.structure.html.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.cshtml meta.tag.structure.html.end.html punctuation.definition.tag.end.html"
+}
+]

@@ -1,0 +1,62 @@
+[
+{
+"c": "<",
+"t": "text.html.derivative meta.tag.custom.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "ion-view",
+"t": "text.html.derivative meta.tag.custom.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.tag.custom.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.derivative meta.tag.custom.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "button-view",
+"t": "text.html.derivative meta.tag.custom.start.html entity.name.tag.html"
+},
+{
+"c": "/>",
+"t": "text.html.derivative meta.tag.custom.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.derivative meta.tag.custom.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "font-face",
+"t": "text.html.derivative meta.tag.custom.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.tag.custom.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.derivative meta.tag.custom.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "font-face",
+"t": "text.html.derivative meta.tag.custom.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.tag.custom.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.derivative meta.tag.custom.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "ion-view",
+"t": "text.html.derivative meta.tag.custom.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.tag.custom.end.html punctuation.definition.tag.end.html"
+}
+]

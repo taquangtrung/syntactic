@@ -1,0 +1,893 @@
+{
+ "scope": "source.zig",
+ "lines": [
+  [
+   [
+    0,
+    "source.zig keyword.default.zig"
+   ],
+   [
+    5,
+    "source.zig"
+   ],
+   [
+    6,
+    "source.zig variable.zig"
+   ],
+   [
+    9,
+    "source.zig"
+   ],
+   [
+    10,
+    "source.zig keyword.operator.assignment.zig"
+   ],
+   [
+    11,
+    "source.zig"
+   ],
+   [
+    12,
+    "source.zig support.function.builtin.zig"
+   ],
+   [
+    19,
+    "source.zig"
+   ],
+   [
+    20,
+    "source.zig string.quoted.double.zig"
+   ],
+   [
+    21,
+    "source.zig string.quoted.double.zig"
+   ],
+   [
+    24,
+    "source.zig string.quoted.double.zig"
+   ],
+   [
+    25,
+    "source.zig"
+   ],
+   [
+    26,
+    "source.zig punctuation.terminator.statement.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig keyword.default.zig"
+   ],
+   [
+    5,
+    "source.zig"
+   ],
+   [
+    6,
+    "source.zig variable.zig"
+   ],
+   [
+    11,
+    "source.zig"
+   ],
+   [
+    12,
+    "source.zig keyword.operator.assignment.zig"
+   ],
+   [
+    13,
+    "source.zig"
+   ],
+   [
+    14,
+    "source.zig keyword.structure.zig"
+   ],
+   [
+    20,
+    "source.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    4,
+    "source.zig variable.zig"
+   ],
+   [
+    5,
+    "source.zig punctuation.separator.key-value.zig"
+   ],
+   [
+    6,
+    "source.zig"
+   ],
+   [
+    7,
+    "source.zig keyword.type.integer.zig"
+   ],
+   [
+    10,
+    "source.zig punctuation.comma.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    4,
+    "source.zig variable.zig"
+   ],
+   [
+    5,
+    "source.zig punctuation.separator.key-value.zig"
+   ],
+   [
+    6,
+    "source.zig"
+   ],
+   [
+    7,
+    "source.zig keyword.type.integer.zig"
+   ],
+   [
+    10,
+    "source.zig punctuation.comma.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    4,
+    "source.zig keyword.storage.zig"
+   ],
+   [
+    7,
+    "source.zig"
+   ],
+   [
+    8,
+    "source.zig storage.type.function.zig"
+   ],
+   [
+    10,
+    "source.zig"
+   ],
+   [
+    11,
+    "source.zig entity.name.function.zig"
+   ],
+   [
+    14,
+    "source.zig"
+   ],
+   [
+    15,
+    "source.zig variable.zig"
+   ],
+   [
+    19,
+    "source.zig punctuation.separator.key-value.zig"
+   ],
+   [
+    20,
+    "source.zig"
+   ],
+   [
+    21,
+    "source.zig variable.zig"
+   ],
+   [
+    26,
+    "source.zig"
+   ],
+   [
+    28,
+    "source.zig keyword.type.integer.zig"
+   ],
+   [
+    31,
+    "source.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    8,
+    "source.zig keyword.control.flow.zig"
+   ],
+   [
+    14,
+    "source.zig"
+   ],
+   [
+    15,
+    "source.zig support.function.builtin.zig"
+   ],
+   [
+    20,
+    "source.zig"
+   ],
+   [
+    21,
+    "source.zig variable.zig"
+   ],
+   [
+    25,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    26,
+    "source.zig variable.zig"
+   ],
+   [
+    27,
+    "source.zig"
+   ],
+   [
+    28,
+    "source.zig keyword.operator.arithmetic.zig"
+   ],
+   [
+    29,
+    "source.zig"
+   ],
+   [
+    30,
+    "source.zig variable.zig"
+   ],
+   [
+    34,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    35,
+    "source.zig variable.zig"
+   ],
+   [
+    36,
+    "source.zig"
+   ],
+   [
+    37,
+    "source.zig keyword.operator.arithmetic.zig"
+   ],
+   [
+    38,
+    "source.zig"
+   ],
+   [
+    39,
+    "source.zig variable.zig"
+   ],
+   [
+    43,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    44,
+    "source.zig variable.zig"
+   ],
+   [
+    45,
+    "source.zig"
+   ],
+   [
+    46,
+    "source.zig keyword.operator.arithmetic.zig"
+   ],
+   [
+    47,
+    "source.zig"
+   ],
+   [
+    48,
+    "source.zig variable.zig"
+   ],
+   [
+    52,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    53,
+    "source.zig variable.zig"
+   ],
+   [
+    54,
+    "source.zig"
+   ],
+   [
+    55,
+    "source.zig punctuation.terminator.statement.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    1,
+    "source.zig punctuation.terminator.statement.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig keyword.storage.zig"
+   ],
+   [
+    3,
+    "source.zig"
+   ],
+   [
+    4,
+    "source.zig storage.type.function.zig"
+   ],
+   [
+    6,
+    "source.zig"
+   ],
+   [
+    7,
+    "source.zig entity.name.function.zig"
+   ],
+   [
+    11,
+    "source.zig"
+   ],
+   [
+    14,
+    "source.zig keyword.operator.bitwise.zig"
+   ],
+   [
+    15,
+    "source.zig keyword.type.zig"
+   ],
+   [
+    19,
+    "source.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    4,
+    "source.zig keyword.default.zig"
+   ],
+   [
+    9,
+    "source.zig"
+   ],
+   [
+    10,
+    "source.zig variable.zig"
+   ],
+   [
+    16,
+    "source.zig"
+   ],
+   [
+    17,
+    "source.zig keyword.operator.assignment.zig"
+   ],
+   [
+    18,
+    "source.zig"
+   ],
+   [
+    19,
+    "source.zig variable.zig"
+   ],
+   [
+    22,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    23,
+    "source.zig variable.zig"
+   ],
+   [
+    25,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    26,
+    "source.zig entity.name.function.zig"
+   ],
+   [
+    35,
+    "source.zig"
+   ],
+   [
+    37,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    38,
+    "source.zig entity.name.function.zig"
+   ],
+   [
+    44,
+    "source.zig"
+   ],
+   [
+    46,
+    "source.zig punctuation.terminator.statement.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    4,
+    "source.zig keyword.default.zig"
+   ],
+   [
+    7,
+    "source.zig"
+   ],
+   [
+    8,
+    "source.zig variable.zig"
+   ],
+   [
+    13,
+    "source.zig punctuation.separator.key-value.zig"
+   ],
+   [
+    14,
+    "source.zig"
+   ],
+   [
+    15,
+    "source.zig keyword.type.integer.zig"
+   ],
+   [
+    18,
+    "source.zig"
+   ],
+   [
+    19,
+    "source.zig keyword.operator.assignment.zig"
+   ],
+   [
+    20,
+    "source.zig"
+   ],
+   [
+    21,
+    "source.zig constant.numeric.float.zig"
+   ],
+   [
+    22,
+    "source.zig punctuation.terminator.statement.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    4,
+    "source.zig keyword.control.repeat.zig"
+   ],
+   [
+    7,
+    "source.zig"
+   ],
+   [
+    9,
+    "source.zig constant.numeric.float.zig"
+   ],
+   [
+    10,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    11,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    12,
+    "source.zig constant.numeric.float.zig"
+   ],
+   [
+    14,
+    "source.zig"
+   ],
+   [
+    16,
+    "source.zig keyword.operator.bitwise.zig"
+   ],
+   [
+    17,
+    "source.zig variable.zig"
+   ],
+   [
+    18,
+    "source.zig keyword.operator.bitwise.zig"
+   ],
+   [
+    19,
+    "source.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    8,
+    "source.zig keyword.control.conditional.zig"
+   ],
+   [
+    10,
+    "source.zig"
+   ],
+   [
+    12,
+    "source.zig variable.zig"
+   ],
+   [
+    13,
+    "source.zig"
+   ],
+   [
+    14,
+    "source.zig keyword.operator.arithmetic.zig"
+   ],
+   [
+    15,
+    "source.zig"
+   ],
+   [
+    16,
+    "source.zig constant.numeric.float.zig"
+   ],
+   [
+    17,
+    "source.zig"
+   ],
+   [
+    18,
+    "source.zig keyword.operator.comparison.zig"
+   ],
+   [
+    20,
+    "source.zig"
+   ],
+   [
+    21,
+    "source.zig constant.numeric.float.zig"
+   ],
+   [
+    22,
+    "source.zig"
+   ],
+   [
+    24,
+    "source.zig variable.zig"
+   ],
+   [
+    29,
+    "source.zig"
+   ],
+   [
+    30,
+    "source.zig keyword.operator.arithmetic.zig"
+   ],
+   [
+    32,
+    "source.zig"
+   ],
+   [
+    33,
+    "source.zig support.function.builtin.zig"
+   ],
+   [
+    41,
+    "source.zig"
+   ],
+   [
+    42,
+    "source.zig variable.zig"
+   ],
+   [
+    43,
+    "source.zig"
+   ],
+   [
+    44,
+    "source.zig punctuation.terminator.statement.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    4,
+    "source.zig comment.line.double-slash.zig"
+   ],
+   [
+    6,
+    "source.zig comment.line.double-slash.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    4,
+    "source.zig keyword.control.trycatch.zig"
+   ],
+   [
+    7,
+    "source.zig"
+   ],
+   [
+    8,
+    "source.zig variable.zig"
+   ],
+   [
+    14,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    15,
+    "source.zig entity.name.function.zig"
+   ],
+   [
+    20,
+    "source.zig"
+   ],
+   [
+    21,
+    "source.zig string.quoted.double.zig"
+   ],
+   [
+    22,
+    "source.zig string.quoted.double.zig"
+   ],
+   [
+    32,
+    "source.zig string.quoted.double.zig constant.character.escape.zig"
+   ],
+   [
+    34,
+    "source.zig string.quoted.double.zig"
+   ],
+   [
+    35,
+    "source.zig punctuation.comma.zig"
+   ],
+   [
+    36,
+    "source.zig"
+   ],
+   [
+    37,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    38,
+    "source.zig"
+   ],
+   [
+    39,
+    "source.zig variable.zig"
+   ],
+   [
+    44,
+    "source.zig"
+   ],
+   [
+    46,
+    "source.zig punctuation.terminator.statement.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    4,
+    "source.zig keyword.default.zig"
+   ],
+   [
+    9,
+    "source.zig"
+   ],
+   [
+    10,
+    "source.zig variable.zig"
+   ],
+   [
+    11,
+    "source.zig"
+   ],
+   [
+    12,
+    "source.zig keyword.operator.assignment.zig"
+   ],
+   [
+    13,
+    "source.zig"
+   ],
+   [
+    14,
+    "source.zig variable.zig"
+   ],
+   [
+    19,
+    "source.zig"
+   ],
+   [
+    21,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    22,
+    "source.zig variable.zig"
+   ],
+   [
+    23,
+    "source.zig"
+   ],
+   [
+    24,
+    "source.zig keyword.operator.assignment.zig"
+   ],
+   [
+    25,
+    "source.zig"
+   ],
+   [
+    26,
+    "source.zig constant.numeric.float.zig"
+   ],
+   [
+    27,
+    "source.zig punctuation.comma.zig"
+   ],
+   [
+    28,
+    "source.zig"
+   ],
+   [
+    29,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    30,
+    "source.zig variable.zig"
+   ],
+   [
+    31,
+    "source.zig"
+   ],
+   [
+    32,
+    "source.zig keyword.operator.assignment.zig"
+   ],
+   [
+    33,
+    "source.zig"
+   ],
+   [
+    34,
+    "source.zig constant.numeric.float.zig"
+   ],
+   [
+    35,
+    "source.zig"
+   ],
+   [
+    37,
+    "source.zig punctuation.terminator.statement.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ],
+   [
+    4,
+    "source.zig variable.zig"
+   ],
+   [
+    5,
+    "source.zig"
+   ],
+   [
+    6,
+    "source.zig keyword.operator.assignment.zig"
+   ],
+   [
+    7,
+    "source.zig"
+   ],
+   [
+    8,
+    "source.zig variable.zig"
+   ],
+   [
+    9,
+    "source.zig punctuation.accessor.zig"
+   ],
+   [
+    10,
+    "source.zig entity.name.function.zig"
+   ],
+   [
+    13,
+    "source.zig"
+   ],
+   [
+    15,
+    "source.zig punctuation.terminator.statement.zig"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.zig"
+   ]
+  ]
+ ]
+}

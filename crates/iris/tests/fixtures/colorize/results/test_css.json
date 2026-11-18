@@ -1,0 +1,4006 @@
+[
+{
+"c": "/*",
+"t": "source.css comment.block.css punctuation.definition.comment.begin.css"
+},
+{
+"c": " css Zen Garden default style v1.02 ",
+"t": "source.css comment.block.css"
+},
+{
+"c": "*/",
+"t": "source.css comment.block.css punctuation.definition.comment.end.css"
+},
+{
+"c": "/*",
+"t": "source.css comment.block.css punctuation.definition.comment.begin.css"
+},
+{
+"c": " css released under Creative Commons License - http://creativecommons.org/licenses/by-nc-sa/1.0/  ",
+"t": "source.css comment.block.css"
+},
+{
+"c": "*/",
+"t": "source.css comment.block.css punctuation.definition.comment.end.css"
+},
+{
+"c": "/*",
+"t": "source.css comment.block.css punctuation.definition.comment.begin.css"
+},
+{
+"c": " This file based on 'Tranquille' by Dave Shea ",
+"t": "source.css comment.block.css"
+},
+{
+"c": "*/",
+"t": "source.css comment.block.css punctuation.definition.comment.end.css"
+},
+{
+"c": "/*",
+"t": "source.css comment.block.css punctuation.definition.comment.begin.css"
+},
+{
+"c": " You may use this file as a foundation for any new work, but you may find it easier to start from scratch. ",
+"t": "source.css comment.block.css"
+},
+{
+"c": "*/",
+"t": "source.css comment.block.css punctuation.definition.comment.end.css"
+},
+{
+"c": "/*",
+"t": "source.css comment.block.css punctuation.definition.comment.begin.css"
+},
+{
+"c": " Not all elements are defined in this file, so you'll most likely want to refer to the xhtml as well. ",
+"t": "source.css comment.block.css"
+},
+{
+"c": "*/",
+"t": "source.css comment.block.css punctuation.definition.comment.end.css"
+},
+{
+"c": "/*",
+"t": "source.css comment.block.css punctuation.definition.comment.begin.css"
+},
+{
+"c": " Your images should be linked as if the CSS file sits in the same folder as the images. ie. no paths. ",
+"t": "source.css comment.block.css"
+},
+{
+"c": "*/",
+"t": "source.css comment.block.css punctuation.definition.comment.end.css"
+},
+{
+"c": "/*",
+"t": "source.css comment.block.css punctuation.definition.comment.begin.css"
+},
+{
+"c": " basic elements ",
+"t": "source.css comment.block.css"
+},
+{
+"c": "*/",
+"t": "source.css comment.block.css punctuation.definition.comment.end.css"
+},
+{
+"c": "@",
+"t": "source.css meta.at-rule.import.css keyword.control.at-rule.import.css punctuation.definition.keyword.css"
+},
+{
+"c": "import",
+"t": "source.css meta.at-rule.import.css keyword.control.at-rule.import.css"
+},
+{
+"c": " ",
+"t": "source.css meta.at-rule.import.css"
+},
+{
+"c": "\"",
+"t": "source.css meta.at-rule.import.css string.quoted.double.css punctuation.definition.string.begin.css"
+},
+{
+"c": "mystyle.css",
+"t": "source.css meta.at-rule.import.css string.quoted.double.css"
+},
+{
+"c": "\"",
+"t": "source.css meta.at-rule.import.css string.quoted.double.css punctuation.definition.string.end.css"
+},
+{
+"c": ";",
+"t": "source.css meta.at-rule.import.css punctuation.terminator.rule.css"
+},
+{
+"c": "@",
+"t": "source.css meta.at-rule.import.css keyword.control.at-rule.import.css punctuation.definition.keyword.css"
+},
+{
+"c": "import",
+"t": "source.css meta.at-rule.import.css keyword.control.at-rule.import.css"
+},
+{
+"c": " ",
+"t": "source.css meta.at-rule.import.css"
+},
+{
+"c": "url",
+"t": "source.css meta.at-rule.import.css meta.function.url.css support.function.url.css"
+},
+{
+"c": "(",
+"t": "source.css meta.at-rule.import.css meta.function.url.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "\"",
+"t": "source.css meta.at-rule.import.css meta.function.url.css string.quoted.double.css punctuation.definition.string.begin.css"
+},
+{
+"c": "mystyle.css",
+"t": "source.css meta.at-rule.import.css meta.function.url.css string.quoted.double.css"
+},
+{
+"c": "\"",
+"t": "source.css meta.at-rule.import.css meta.function.url.css string.quoted.double.css punctuation.definition.string.end.css"
+},
+{
+"c": ")",
+"t": "source.css meta.at-rule.import.css meta.function.url.css punctuation.section.function.end.bracket.round.css"
+},
+{
+"c": ";",
+"t": "source.css meta.at-rule.import.css punctuation.terminator.rule.css"
+},
+{
+"c": "@",
+"t": "source.css meta.at-rule.import.css keyword.control.at-rule.import.css punctuation.definition.keyword.css"
+},
+{
+"c": "import",
+"t": "source.css meta.at-rule.import.css keyword.control.at-rule.import.css"
+},
+{
+"c": " ",
+"t": "source.css meta.at-rule.import.css"
+},
+{
+"c": "url",
+"t": "source.css meta.at-rule.import.css meta.function.url.css support.function.url.css"
+},
+{
+"c": "(",
+"t": "source.css meta.at-rule.import.css meta.function.url.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "\"",
+"t": "source.css meta.at-rule.import.css meta.function.url.css string.quoted.double.css punctuation.definition.string.begin.css"
+},
+{
+"c": "bluish.css",
+"t": "source.css meta.at-rule.import.css meta.function.url.css string.quoted.double.css"
+},
+{
+"c": "\"",
+"t": "source.css meta.at-rule.import.css meta.function.url.css string.quoted.double.css punctuation.definition.string.end.css"
+},
+{
+"c": ")",
+"t": "source.css meta.at-rule.import.css meta.function.url.css punctuation.section.function.end.bracket.round.css"
+},
+{
+"c": " ",
+"t": "source.css meta.at-rule.import.css"
+},
+{
+"c": "projection",
+"t": "source.css meta.at-rule.import.css invalid.deprecated.constant.media.css"
+},
+{
+"c": ",",
+"t": "source.css meta.at-rule.import.css punctuation.separator.list.comma.css"
+},
+{
+"c": " ",
+"t": "source.css meta.at-rule.import.css"
+},
+{
+"c": "tv",
+"t": "source.css meta.at-rule.import.css invalid.deprecated.constant.media.css"
+},
+{
+"c": ";",
+"t": "source.css meta.at-rule.import.css punctuation.terminator.rule.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "html",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "padding",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "font-style",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "body",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "font",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "75",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "%",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.percentage.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "georgia",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.font-name.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css punctuation.separator.list.comma.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "sans-serif",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.font-name.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "line-height",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "1.88889",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "!important",
+"t": "source.css meta.property-list.css meta.property-value.css keyword.other.important.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "color",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "#",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css punctuation.definition.constant.css"
+},
+{
+"c": "555753",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "background",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "#",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css punctuation.definition.constant.css"
+},
+{
+"c": "fff",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "url",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css support.function.url.css"
+},
+{
+"c": "(",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "blossoms.jpg",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css variable.parameter.url.css"
+},
+{
+"c": ")",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css punctuation.section.function.end.bracket.round.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "no-repeat",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "bottom",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "right",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "margin",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "padding",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "background-image",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "-webkit-linear-gradient",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css support.function.gradient.css"
+},
+{
+"c": "(",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "top",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css support.constant.property-value.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css punctuation.separator.list.comma.css"
+},
+{
+"c": " start-color",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css punctuation.separator.list.comma.css"
+},
+{
+"c": " end-color",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css"
+},
+{
+"c": ")",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css punctuation.section.function.end.bracket.round.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "background-image",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "-webkit-gradient",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css invalid.deprecated.gradient.function.css"
+},
+{
+"c": "(",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "linear",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css support.constant.property-value.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css punctuation.separator.list.comma.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css"
+},
+{
+"c": "left",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css"
+},
+{
+"c": "top",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css support.constant.property-value.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css punctuation.separator.list.comma.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css"
+},
+{
+"c": "left",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css"
+},
+{
+"c": "bottom",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css support.constant.property-value.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css punctuation.separator.list.comma.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css"
+},
+{
+"c": "from",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css invalid.deprecated.function.css"
+},
+{
+"c": "(",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "start-color",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css"
+},
+{
+"c": ")",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css punctuation.section.function.end.bracket.round.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css punctuation.separator.list.comma.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css"
+},
+{
+"c": "to",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css invalid.deprecated.function.css"
+},
+{
+"c": "(",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "end-color",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css"
+},
+{
+"c": "))",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.invalid.deprecated.gradient.css punctuation.section.function.end.bracket.round.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "background-image",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "-moz-linear-gradient",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css support.function.gradient.css"
+},
+{
+"c": "(",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "top",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css support.constant.property-value.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css punctuation.separator.list.comma.css"
+},
+{
+"c": " start-color",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css punctuation.separator.list.comma.css"
+},
+{
+"c": " end-color",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css"
+},
+{
+"c": ")",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css punctuation.section.function.end.bracket.round.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "background-image",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "linear-gradient",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css support.function.gradient.css"
+},
+{
+"c": "(",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "to",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css keyword.operator.gradient.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css"
+},
+{
+"c": "bottom",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css support.constant.property-value.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css punctuation.separator.list.comma.css"
+},
+{
+"c": " start-color",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css punctuation.separator.list.comma.css"
+},
+{
+"c": " end-color",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css"
+},
+{
+"c": ")",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.gradient.css punctuation.section.function.end.bracket.round.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "p",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "margin-top",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "text-align",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "justify",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "h3",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "font",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "italic",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "normal",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "1.4",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "em",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.em.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "georgia",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.font-name.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css punctuation.separator.list.comma.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "sans-serif",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.font-name.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "letter-spacing",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "1",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "margin-bottom",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "color",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "#",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css punctuation.definition.constant.css"
+},
+{
+"c": "7D775C",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "a",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": ":",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css punctuation.definition.entity.css"
+},
+{
+"c": "link",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "font-weight",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "bold",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "text-decoration",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "none",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "color",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "#",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css punctuation.definition.constant.css"
+},
+{
+"c": "B7A5DF",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "a",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": ":",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css punctuation.definition.entity.css"
+},
+{
+"c": "visited",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "font-weight",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "bold",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "text-decoration",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "none",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "color",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "#",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css punctuation.definition.constant.css"
+},
+{
+"c": "D4CDDC",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "cursor",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "pointer",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "a",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": ":",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css punctuation.definition.entity.css"
+},
+{
+"c": "hover",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css"
+},
+{
+"c": ",",
+"t": "source.css meta.selector.css punctuation.separator.list.comma.css"
+},
+{
+"c": "a",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": ":",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css punctuation.definition.entity.css"
+},
+{
+"c": "focus",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css"
+},
+{
+"c": ",",
+"t": "source.css meta.selector.css punctuation.separator.list.comma.css"
+},
+{
+"c": "a",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": ":",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css punctuation.definition.entity.css"
+},
+{
+"c": "active",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "text-decoration",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "underline",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "color",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "#",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css punctuation.definition.constant.css"
+},
+{
+"c": "9685BA",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "abbr",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "border-bottom",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "none",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "@",
+"t": "source.css meta.at-rule.header.css keyword.control.at-rule.css punctuation.definition.keyword.css"
+},
+{
+"c": "property",
+"t": "source.css meta.at-rule.header.css keyword.control.at-rule.css"
+},
+{
+"c": " --gradient-angle",
+"t": "source.css meta.at-rule.header.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.at-rule.body.css punctuation.section.begin.bracket.curly.css"
+},
+{
+"c": "\t",
+"t": "source.css meta.at-rule.body.css"
+},
+{
+"c": "syntax",
+"t": "source.css meta.at-rule.body.css meta.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.at-rule.body.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.at-rule.body.css"
+},
+{
+"c": "'",
+"t": "source.css meta.at-rule.body.css meta.property-value.css string.quoted.single.css punctuation.definition.string.begin.css"
+},
+{
+"c": "<angle>",
+"t": "source.css meta.at-rule.body.css meta.property-value.css string.quoted.single.css"
+},
+{
+"c": "'",
+"t": "source.css meta.at-rule.body.css meta.property-value.css string.quoted.single.css punctuation.definition.string.end.css"
+},
+{
+"c": ";",
+"t": "source.css meta.at-rule.body.css punctuation.terminator.rule.css"
+},
+{
+"c": "\t",
+"t": "source.css meta.at-rule.body.css"
+},
+{
+"c": "initial-value",
+"t": "source.css meta.at-rule.body.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.at-rule.body.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.at-rule.body.css"
+},
+{
+"c": "0",
+"t": "source.css meta.at-rule.body.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "deg",
+"t": "source.css meta.at-rule.body.css meta.property-value.css constant.numeric.css keyword.other.unit.deg.css"
+},
+{
+"c": ";",
+"t": "source.css meta.at-rule.body.css punctuation.terminator.rule.css"
+},
+{
+"c": "\t",
+"t": "source.css meta.at-rule.body.css"
+},
+{
+"c": "inherits",
+"t": "source.css meta.at-rule.body.css meta.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.at-rule.body.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.at-rule.body.css"
+},
+{
+"c": "false",
+"t": "source.css meta.at-rule.body.css meta.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.at-rule.body.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.at-rule.body.css punctuation.section.end.bracket.curly.css"
+},
+{
+"c": "/*",
+"t": "source.css comment.block.css punctuation.definition.comment.begin.css"
+},
+{
+"c": " specific divs ",
+"t": "source.css comment.block.css"
+},
+{
+"c": "*/",
+"t": "source.css comment.block.css punctuation.definition.comment.end.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "page-wrapper",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "background",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "url",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css support.function.url.css"
+},
+{
+"c": "(",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "zen-bg.jpg",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css variable.parameter.url.css"
+},
+{
+"c": ")",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css punctuation.section.function.end.bracket.round.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "no-repeat",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "top",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "left",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "padding",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "175",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "110",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "margin",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "position",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "relative",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "intro",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": "span",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": "::",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-element.css punctuation.definition.entity.css"
+},
+{
+"c": "after",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-element.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "min-width",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "470",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "width",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "100",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "%",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.percentage.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "header",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": "h1",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "background",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "transparent",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "url",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css support.function.url.css"
+},
+{
+"c": "(",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "h1.gif",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css variable.parameter.url.css"
+},
+{
+"c": ")",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css punctuation.section.function.end.bracket.round.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "no-repeat",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "top",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "left",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "margin-top",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "10",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "display",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "block",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "width",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "219",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "height",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "87",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "float",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "left",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "text-indent",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "100",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "%",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.percentage.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "white-space",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "nowrap",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "overflow",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "hidden",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "header",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "padding-top",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "20",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "height",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "87",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "summary",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "clear",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "both",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "margin",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "20",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "20",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "20",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "10",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "width",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "160",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "float",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "left",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "summary",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": "p",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "font",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "italic",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "1.1",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "em",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.em.css"
+},
+{
+"c": "/",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "2.2",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "georgia",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.font-name.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "text-align",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "center",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "preamble",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "clear",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "right",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "padding",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "10",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "10",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "supporting",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "padding-left",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "10",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "margin-bottom",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "40",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "#",
+"t": "source.css meta.selector.css entity.other.attribute-name.id.css punctuation.definition.entity.css"
+},
+{
+"c": "footer",
+"t": "source.css meta.selector.css entity.other.attribute-name.id.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "text-align",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "center",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "footer",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": "a",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": ":",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css punctuation.definition.entity.css"
+},
+{
+"c": "link",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css"
+},
+{
+"c": ",",
+"t": "source.css meta.selector.css punctuation.separator.list.comma.css"
+},
+{
+"c": "footer",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": "a",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": ":",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css punctuation.definition.entity.css"
+},
+{
+"c": "visited",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "margin-right",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "20",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "sidebar",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "margin-left",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "600",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "position",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "absolute",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "top",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "right",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "sidebar",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "wrapper",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "font",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "10",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "verdana",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.font-name.css"
+},
+{
+"c": ",",
+"t": "source.css meta.property-list.css meta.property-value.css punctuation.separator.list.comma.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "sans-serif",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.font-name.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "background",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "transparent",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "url",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css support.function.url.css"
+},
+{
+"c": "(",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "paper-bg.jpg",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css variable.parameter.url.css"
+},
+{
+"c": ")",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css punctuation.section.function.end.bracket.round.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "top",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "left",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "repeat-y",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "padding",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "10",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "margin-top",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "150",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "width",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "130",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "sidebar",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": "li",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": "a",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": ":",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css punctuation.definition.entity.css"
+},
+{
+"c": "link",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "color",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "#",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css punctuation.definition.constant.css"
+},
+{
+"c": "988F5E",
+"t": "source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "sidebar",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": "li",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": "a",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": ":",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css punctuation.definition.entity.css"
+},
+{
+"c": "visited",
+"t": "source.css meta.selector.css entity.other.attribute-name.pseudo-class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "color",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "'",
+"t": "source.css meta.property-list.css meta.property-value.css string.quoted.single.css punctuation.definition.string.begin.css"
+},
+{
+"c": "#B3AE94",
+"t": "source.css meta.property-list.css meta.property-value.css string.quoted.single.css"
+},
+{
+"c": "'",
+"t": "source.css meta.property-list.css meta.property-value.css string.quoted.single.css punctuation.definition.string.end.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "parent",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "color",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "tomato",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.color.w3c-extended-color-name.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": ".",
+"t": "source.css meta.property-list.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "child",
+"t": "source.css meta.property-list.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "        ",
+"t": "source.css meta.property-list.css meta.property-list.css"
+},
+{
+"c": "color",
+"t": "source.css meta.property-list.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-list.css"
+},
+{
+"c": "blue",
+"t": "source.css meta.property-list.css meta.property-list.css meta.property-value.css support.constant.color.w3c-standard-color-name.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css meta.property-list.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "parent",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "color",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "tomato",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.color.w3c-extended-color-name.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "&",
+"t": "source.css meta.property-list.css meta.selector.css entity.name.tag.nesting.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.selector.css"
+},
+{
+"c": ".",
+"t": "source.css meta.property-list.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "child",
+"t": "source.css meta.property-list.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "        ",
+"t": "source.css meta.property-list.css meta.property-list.css"
+},
+{
+"c": "color",
+"t": "source.css meta.property-list.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-list.css"
+},
+{
+"c": "blue",
+"t": "source.css meta.property-list.css meta.property-list.css meta.property-value.css support.constant.color.w3c-standard-color-name.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css meta.property-list.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "extra1",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "background",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "transparent",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "url",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css support.function.url.css"
+},
+{
+"c": "(",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css punctuation.section.function.begin.bracket.round.css"
+},
+{
+"c": "cr2.gif",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css variable.parameter.url.css"
+},
+{
+"c": ")",
+"t": "source.css meta.property-list.css meta.property-value.css meta.function.url.css punctuation.section.function.end.bracket.round.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "top",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "left",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css meta.property-value.css"
+},
+{
+"c": "no-repeat",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "position",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "absolute",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "top",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "40",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "right",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "0",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "width",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "148",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "height",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "110",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "chat-feature-container",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": ".",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+},
+{
+"c": "codicon",
+"t": "source.css meta.selector.css entity.other.attribute-name.class.css"
+},
+{
+"c": "[",
+"t": "source.css meta.selector.css meta.attribute-selector.css punctuation.definition.entity.begin.bracket.square.css"
+},
+{
+"c": "class",
+"t": "source.css meta.selector.css meta.attribute-selector.css entity.other.attribute-name.css"
+},
+{
+"c": "*=",
+"t": "source.css meta.selector.css meta.attribute-selector.css keyword.operator.pattern.css"
+},
+{
+"c": "'",
+"t": "source.css meta.selector.css meta.attribute-selector.css string.quoted.single.css punctuation.definition.string.begin.css"
+},
+{
+"c": "codicon-",
+"t": "source.css meta.selector.css meta.attribute-selector.css string.quoted.single.css"
+},
+{
+"c": "'",
+"t": "source.css meta.selector.css meta.attribute-selector.css string.quoted.single.css punctuation.definition.string.end.css"
+},
+{
+"c": "]",
+"t": "source.css meta.selector.css meta.attribute-selector.css punctuation.definition.entity.end.bracket.square.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "font-size",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "16",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "figma-help-bubble",
+"t": "source.css meta.selector.css entity.name.tag.custom.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "\t",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "position",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "absolute",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "\t",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "right",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "16",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "\t",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "bottom",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "16",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "figma-select",
+"t": "source.css meta.selector.css entity.name.tag.custom.css"
+},
+{
+"c": "::part(listbox",
+"t": "source.css meta.selector.css"
+},
+{
+"c": ") ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "\t",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "max-height",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "250",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "div",
+"t": "source.css meta.selector.css entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": ">",
+"t": "source.css meta.selector.css keyword.operator.combinator.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": "*",
+"t": "source.css meta.selector.css entity.name.tag.wildcard.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": "+",
+"t": "source.css meta.selector.css keyword.operator.combinator.css"
+},
+{
+"c": " ",
+"t": "source.css meta.selector.css"
+},
+{
+"c": "*",
+"t": "source.css meta.selector.css entity.name.tag.wildcard.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "margin-top",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "4",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+},
+{
+"c": "rem",
+"t": "source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.rem.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+},
+{
+"c": "*",
+"t": "source.css meta.selector.css entity.name.tag.wildcard.css"
+},
+{
+"c": " ",
+"t": "source.css"
+},
+{
+"c": "{",
+"t": "source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+},
+{
+"c": "    ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "box-sizing",
+"t": "source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css meta.property-list.css punctuation.separator.key-value.css"
+},
+{
+"c": " ",
+"t": "source.css meta.property-list.css"
+},
+{
+"c": "border-box",
+"t": "source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+},
+{
+"c": ";",
+"t": "source.css meta.property-list.css punctuation.terminator.rule.css"
+},
+{
+"c": "}",
+"t": "source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+}
+]

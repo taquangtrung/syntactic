@@ -1,0 +1,346 @@
+[
+{
+"c": "\\",
+"t": "text.tex.latex meta.preamble.latex keyword.control.preamble.latex punctuation.definition.function.latex"
+},
+{
+"c": "documentclass",
+"t": "text.tex.latex meta.preamble.latex keyword.control.preamble.latex"
+},
+{
+"c": "[",
+"t": "text.tex.latex meta.preamble.latex meta.parameter.optional.latex punctuation.definition.arguments.optional.begin.latex"
+},
+{
+"c": "12pt",
+"t": "text.tex.latex meta.preamble.latex meta.parameter.optional.latex variable.parameter.function.latex"
+},
+{
+"c": "]",
+"t": "text.tex.latex meta.preamble.latex meta.parameter.optional.latex punctuation.definition.arguments.optional.end.latex"
+},
+{
+"c": "{",
+"t": "text.tex.latex meta.preamble.latex punctuation.definition.arguments.begin.latex"
+},
+{
+"c": "article",
+"t": "text.tex.latex meta.preamble.latex support.class.latex"
+},
+{
+"c": "}",
+"t": "text.tex.latex meta.preamble.latex punctuation.definition.arguments.end.latex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex meta.preamble.latex keyword.control.preamble.latex punctuation.definition.function.latex"
+},
+{
+"c": "usepackage",
+"t": "text.tex.latex meta.preamble.latex keyword.control.preamble.latex"
+},
+{
+"c": "{",
+"t": "text.tex.latex meta.preamble.latex punctuation.definition.arguments.begin.latex"
+},
+{
+"c": "lingmacros",
+"t": "text.tex.latex meta.preamble.latex support.class.latex"
+},
+{
+"c": "}",
+"t": "text.tex.latex meta.preamble.latex punctuation.definition.arguments.end.latex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex meta.preamble.latex keyword.control.preamble.latex punctuation.definition.function.latex"
+},
+{
+"c": "usepackage",
+"t": "text.tex.latex meta.preamble.latex keyword.control.preamble.latex"
+},
+{
+"c": "{",
+"t": "text.tex.latex meta.preamble.latex punctuation.definition.arguments.begin.latex"
+},
+{
+"c": "tree-dvips",
+"t": "text.tex.latex meta.preamble.latex support.class.latex"
+},
+{
+"c": "}",
+"t": "text.tex.latex meta.preamble.latex punctuation.definition.arguments.end.latex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex meta.function.begin-document.latex support.function.be.latex punctuation.definition.function.latex"
+},
+{
+"c": "begin",
+"t": "text.tex.latex meta.function.begin-document.latex support.function.be.latex"
+},
+{
+"c": "{",
+"t": "text.tex.latex meta.function.begin-document.latex punctuation.definition.arguments.begin.latex"
+},
+{
+"c": "document",
+"t": "text.tex.latex meta.function.begin-document.latex variable.parameter.function.latex"
+},
+{
+"c": "}",
+"t": "text.tex.latex meta.function.begin-document.latex punctuation.definition.arguments.end.latex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex meta.function.section.section.latex support.function.section.latex punctuation.definition.function.latex"
+},
+{
+"c": "section*",
+"t": "text.tex.latex meta.function.section.section.latex support.function.section.latex"
+},
+{
+"c": "{",
+"t": "text.tex.latex meta.function.section.section.latex punctuation.definition.arguments.begin.latex"
+},
+{
+"c": "Notes for My Paper",
+"t": "text.tex.latex meta.function.section.section.latex entity.name.section.latex"
+},
+{
+"c": "}",
+"t": "text.tex.latex meta.function.section.section.latex punctuation.definition.arguments.end.latex"
+},
+{
+"c": "Don't forget to include examples of topicalization.",
+"t": "text.tex.latex"
+},
+{
+"c": "They look like this:",
+"t": "text.tex.latex"
+},
+{
+"c": "{",
+"t": "text.tex.latex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "small",
+"t": "text.tex.latex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "enumsentence",
+"t": "text.tex.latex support.function.general.tex"
+},
+{
+"c": "{Topicalization from sentential subject:",
+"t": "text.tex.latex"
+},
+{
+"c": "\\\\",
+"t": "text.tex.latex keyword.control.newline.tex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "shortex",
+"t": "text.tex.latex support.function.general.tex"
+},
+{
+"c": "{7}{a John",
+"t": "text.tex.latex"
+},
+{
+"c": "$",
+"t": "text.tex.latex meta.math.block.tex support.class.math.block.tex punctuation.definition.string.begin.tex"
+},
+{
+"c": "_",
+"t": "text.tex.latex meta.math.block.tex support.class.math.block.tex punctuation.math.operator.tex"
+},
+{
+"c": "i",
+"t": "text.tex.latex meta.math.block.tex support.class.math.block.tex"
+},
+{
+"c": "$",
+"t": "text.tex.latex meta.math.block.tex support.class.math.block.tex punctuation.definition.string.end.tex"
+},
+{
+"c": " ",
+"t": "text.tex.latex"
+},
+{
+"c": "[",
+"t": "text.tex.latex punctuation.definition.brackets.tex"
+},
+{
+"c": "a & kltukl & ",
+"t": "text.tex.latex"
+},
+{
+"c": "[",
+"t": "text.tex.latex punctuation.definition.brackets.tex"
+},
+{
+"c": "el &",
+"t": "text.tex.latex"
+},
+{
+"c": "  {",
+"t": "text.tex.latex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "bf",
+"t": "text.tex.latex support.function.general.tex"
+},
+{
+"c": " ",
+"t": "text.tex.latex meta.space-after-command.latex"
+},
+{
+"c": "l-}oltoir & er & ngii",
+"t": "text.tex.latex"
+},
+{
+"c": "$",
+"t": "text.tex.latex meta.math.block.tex support.class.math.block.tex punctuation.definition.string.begin.tex"
+},
+{
+"c": "_",
+"t": "text.tex.latex meta.math.block.tex support.class.math.block.tex punctuation.math.operator.tex"
+},
+{
+"c": "i",
+"t": "text.tex.latex meta.math.block.tex support.class.math.block.tex"
+},
+{
+"c": "$",
+"t": "text.tex.latex meta.math.block.tex support.class.math.block.tex punctuation.definition.string.end.tex"
+},
+{
+"c": " & a Mary",
+"t": "text.tex.latex"
+},
+{
+"c": "]]",
+"t": "text.tex.latex punctuation.definition.brackets.tex"
+},
+{
+"c": "}",
+"t": "text.tex.latex"
+},
+{
+"c": "{ & {",
+"t": "text.tex.latex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "bf",
+"t": "text.tex.latex support.function.general.tex"
+},
+{
+"c": " ",
+"t": "text.tex.latex meta.space-after-command.latex"
+},
+{
+"c": "R-}clear & {",
+"t": "text.tex.latex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "sc",
+"t": "text.tex.latex support.function.general.tex"
+},
+{
+"c": " ",
+"t": "text.tex.latex meta.space-after-command.latex"
+},
+{
+"c": "comp} &",
+"t": "text.tex.latex"
+},
+{
+"c": "  {",
+"t": "text.tex.latex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "bf",
+"t": "text.tex.latex support.function.general.tex"
+},
+{
+"c": " ",
+"t": "text.tex.latex meta.space-after-command.latex"
+},
+{
+"c": "IR}.{",
+"t": "text.tex.latex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "sc",
+"t": "text.tex.latex support.function.general.tex"
+},
+{
+"c": " ",
+"t": "text.tex.latex meta.space-after-command.latex"
+},
+{
+"c": "3s}-love   & P & him & }",
+"t": "text.tex.latex"
+},
+{
+"c": "{John, (it's) clear that Mary loves (him).}}",
+"t": "text.tex.latex"
+},
+{
+"c": "}",
+"t": "text.tex.latex"
+},
+{
+"c": "\\",
+"t": "text.tex.latex meta.function.end-document.latex support.function.be.latex punctuation.definition.function.latex"
+},
+{
+"c": "end",
+"t": "text.tex.latex meta.function.end-document.latex support.function.be.latex"
+},
+{
+"c": "{",
+"t": "text.tex.latex meta.function.end-document.latex punctuation.definition.arguments.begin.latex"
+},
+{
+"c": "document",
+"t": "text.tex.latex meta.function.end-document.latex variable.parameter.function.latex"
+},
+{
+"c": "}",
+"t": "text.tex.latex meta.function.end-document.latex punctuation.definition.arguments.end.latex"
+}
+]

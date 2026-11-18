@@ -1,0 +1,505 @@
+{
+ "scope": "source.commonlisp",
+ "lines": [
+  [
+   [
+    0,
+    "source.commonlisp comment.line.semicolon.commonlisp punctuation.definition.comment.commonlisp"
+   ],
+   [
+    1,
+    "source.commonlisp comment.line.semicolon.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ],
+   [
+    1,
+    "source.commonlisp storage.type.function.defname.commonlisp"
+   ],
+   [
+    11,
+    "source.commonlisp"
+   ],
+   [
+    12,
+    "source.commonlisp entity.name.type.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ],
+   [
+    3,
+    "source.commonlisp entity.name.variable.commonlisp"
+   ],
+   [
+    7,
+    "source.commonlisp"
+   ],
+   [
+    8,
+    "source.commonlisp entity.name.variable.commonlisp"
+   ],
+   [
+    20,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ],
+   [
+    3,
+    "source.commonlisp entity.name.variable.commonlisp"
+   ],
+   [
+    10,
+    "source.commonlisp"
+   ],
+   [
+    11,
+    "source.commonlisp support.type.package.commonlisp"
+   ],
+   [
+    12,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ],
+   [
+    1,
+    "source.commonlisp storage.type.function.m.sideeffects.commonlisp"
+   ],
+   [
+    11,
+    "source.commonlisp"
+   ],
+   [
+    12,
+    "source.commonlisp entity.name.variable.commonlisp"
+   ],
+   [
+    18,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ],
+   [
+    1,
+    "source.commonlisp storage.type.function.defname.commonlisp"
+   ],
+   [
+    6,
+    "source.commonlisp"
+   ],
+   [
+    7,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    8,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    9,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    10,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    11,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    12,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    13,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    14,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    15,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ],
+   [
+    2,
+    "source.commonlisp string.quoted.double.commonlisp punctuation.definition.string.begin.commonlisp"
+   ],
+   [
+    3,
+    "source.commonlisp string.quoted.double.commonlisp"
+   ],
+   [
+    35,
+    "source.commonlisp string.quoted.double.commonlisp punctuation.definition.string.end.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ],
+   [
+    3,
+    "source.commonlisp support.function.f.sideeffects.commonlisp"
+   ],
+   [
+    7,
+    "source.commonlisp"
+   ],
+   [
+    9,
+    "source.commonlisp support.function.f.sideeffects.commonlisp"
+   ],
+   [
+    10,
+    "source.commonlisp"
+   ],
+   [
+    12,
+    "source.commonlisp support.function.f.sideeffects.commonlisp"
+   ],
+   [
+    16,
+    "source.commonlisp"
+   ],
+   [
+    18,
+    "source.commonlisp support.function.f.sideeffects.commonlisp"
+   ],
+   [
+    19,
+    "source.commonlisp"
+   ],
+   [
+    27,
+    "source.commonlisp constant.numeric.commonlisp"
+   ],
+   [
+    28,
+    "source.commonlisp"
+   ],
+   [
+    31,
+    "source.commonlisp support.function.f.sideeffects.commonlisp"
+   ],
+   [
+    35,
+    "source.commonlisp"
+   ],
+   [
+    37,
+    "source.commonlisp support.function.f.sideeffects.commonlisp"
+   ],
+   [
+    38,
+    "source.commonlisp"
+   ],
+   [
+    46,
+    "source.commonlisp constant.numeric.commonlisp"
+   ],
+   [
+    47,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ],
+   [
+    1,
+    "source.commonlisp storage.type.function.defname.commonlisp"
+   ],
+   [
+    9,
+    "source.commonlisp"
+   ],
+   [
+    10,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    11,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    12,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    13,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    14,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    15,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    16,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    17,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    18,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    19,
+    "source.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    20,
+    "source.commonlisp"
+   ],
+   [
+    28,
+    "source.commonlisp keyword.other.lambdalist.commonlisp"
+   ],
+   [
+    33,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ],
+   [
+    2,
+    "source.commonlisp variable.other.constant.singlequote.commonlisp"
+   ],
+   [
+    3,
+    "source.commonlisp"
+   ],
+   [
+    4,
+    "source.commonlisp keyword.control.commonlisp"
+   ],
+   [
+    7,
+    "source.commonlisp"
+   ],
+   [
+    10,
+    "source.commonlisp variable.other.constant.backquote.commonlisp"
+   ],
+   [
+    11,
+    "source.commonlisp"
+   ],
+   [
+    15,
+    "source.commonlisp constant.numeric.commonlisp"
+   ],
+   [
+    16,
+    "source.commonlisp"
+   ],
+   [
+    19,
+    "source.commonlisp variable.other.constant.backquote.commonlisp"
+   ],
+   [
+    21,
+    "source.commonlisp"
+   ],
+   [
+    26,
+    "source.commonlisp variable.other.constant.backquote.commonlisp"
+   ],
+   [
+    27,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ],
+   [
+    1,
+    "source.commonlisp storage.type.function.m.sideeffects.commonlisp"
+   ],
+   [
+    13,
+    "source.commonlisp"
+   ],
+   [
+    14,
+    "source.commonlisp string.regexp.earmuffsasterisk.commonlisp"
+   ],
+   [
+    21,
+    "source.commonlisp"
+   ],
+   [
+    22,
+    "source.commonlisp constant.numeric.commonlisp"
+   ],
+   [
+    24,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp"
+   ],
+   [
+    1,
+    "source.commonlisp support.function.f.sideeffects.commonlisp"
+   ],
+   [
+    7,
+    "source.commonlisp"
+   ],
+   [
+    8,
+    "source.commonlisp constant.language.commonlisp"
+   ],
+   [
+    9,
+    "source.commonlisp"
+   ],
+   [
+    10,
+    "source.commonlisp string.quoted.double.commonlisp punctuation.definition.string.begin.commonlisp"
+   ],
+   [
+    11,
+    "source.commonlisp string.quoted.double.commonlisp entity.name.variable.commonlisp"
+   ],
+   [
+    12,
+    "source.commonlisp string.quoted.double.commonlisp entity.name.variable.commonlisp"
+   ],
+   [
+    13,
+    "source.commonlisp string.quoted.double.commonlisp entity.name.variable.commonlisp"
+   ],
+   [
+    14,
+    "source.commonlisp string.quoted.double.commonlisp entity.name.variable.commonlisp"
+   ],
+   [
+    15,
+    "source.commonlisp string.quoted.double.commonlisp punctuation.definition.string.end.commonlisp"
+   ],
+   [
+    16,
+    "source.commonlisp"
+   ],
+   [
+    18,
+    "source.commonlisp storage.type.function.m.nosideeffects.commonlisp"
+   ],
+   [
+    22,
+    "source.commonlisp"
+   ],
+   [
+    34,
+    "source.commonlisp constant.numeric.commonlisp"
+   ],
+   [
+    35,
+    "source.commonlisp"
+   ],
+   [
+    39,
+    "source.commonlisp string.regexp.earmuffsasterisk.commonlisp"
+   ],
+   [
+    46,
+    "source.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp comment"
+   ],
+   [
+    2,
+    "source.commonlisp comment comment.block.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.commonlisp comment comment.block.commonlisp"
+   ],
+   [
+    11,
+    "source.commonlisp comment"
+   ]
+  ]
+ ]
+}

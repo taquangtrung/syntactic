@@ -1,0 +1,24 @@
+# The crates of iris: the library, the grammars it may bundle, which keep
+# their own projects' licenses and so are a crate of their own, and the
+# comparison benchmark, a crate of its own so iris never depends on the
+# engines it is measured against.
+[workspace]
+members = ["crates/*"]
+default-members = ["crates/iris"]
+resolver = "3"
+
+[workspace.package]
+version = "0.0.1"
+edition = "2024"
+authors = ["Trung Ta <taquangtrungvn@gmail.com>"]
+# The verified floor: `rust-toolchain.toml` pins 1.100.0.
+rust-version = "1.100"
+repository = "https://github.com/taquangtrung/iris"
+
+[workspace.lints.rust]
+missing_docs = "deny"
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+todo = "warn"

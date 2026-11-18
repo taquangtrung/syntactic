@@ -1,0 +1,70 @@
+[package]
+name = "iris"
+description = "Unified syntax highlighting: TextMate and tree-sitter grammars, one set of highlight names."
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license = "MIT OR Apache-2.0"
+rust-version.workspace = true
+repository.workspace = true
+keywords = ["syntax-highlighting", "textmate", "tree-sitter", "highlight", "editor"]
+categories = ["text-processing", "parser-implementations"]
+include = [
+    "/Cargo.toml",
+    "/LICENSE-APACHE",
+    "/LICENSE-MIT",
+    "/README.md",
+    "/src/**/*.rs",
+]
+
+[lints]
+workspace = true
+
+# docs.rs documents every feature: the bundled grammars and tree-sitter.
+[package.metadata.docs.rs]
+all-features = true
+
+[features]
+# VS Code's grammars, and those of languages it has none for, bundled:
+# `Registry::bundled`. They are a crate of their own, as each keeps its
+# upstream notice; all are permissively licensed.
+grammars = ["dep:iris-grammars"]
+# Tree-sitter syntax trees (`SyntaxTree`), highlighted by the same names.
+# Builds tree-sitter's C library.
+tree-sitter = ["dep:streaming-iterator", "dep:tree-sitter"]
+
+[dependencies]
+# VS Code's grammars, with the `grammars` feature.
+iris-grammars = { path = "../iris-grammars", version = "0.0.1", optional = true }
+# An append-only vector others read while it grows: the rules of grammars
+# compiled as tokenizing first reaches them.
+boxcar = "0.2"
+# Looks for the texts a pattern's matches need in a line.
+memchr = "2"
+# Patterns the `regex` crate cannot run (lookaround, back-references,
+# atomic groups); its variable-length lookbehind is on by default.
+fancy-regex = "0.20"
+# Every other pattern, and the prefilters of those that backtrack, on
+# the linear-time automata under the `regex` crate.
+regex-automata = "0.4"
+# Reads patterns: their character classes, for the texts their matches
+# need, and whether every match starts a line.
+regex-syntax = "0.8"
+# What a grammar works out about its patterns, saved between runs.
+serde = { version = "1", features = ["derive"] }
+# Grammars in VS Code's JSON form, objects kept in written order: equal
+# injections apply in the order a grammar lists them.
+serde_json = { version = "1", features = ["preserve_order"] }
+thiserror = "2"
+# Tree-sitter, with the `tree-sitter` feature: query captures are streaming
+# iterators in 0.25, and grammar crates built on `tree-sitter-language`
+# load into any 0.25.
+streaming-iterator = { version = "0.1", optional = true }
+tree-sitter = { version = "0.25", optional = true }
+# A fast hash for maps keyed by pointers, ids, and pattern sources.
+rustc-hash = "2"
+
+[dev-dependencies]
+# Grammars for the tree-sitter tests.
+tree-sitter-md = "0.5"
+tree-sitter-rust = "0.24"

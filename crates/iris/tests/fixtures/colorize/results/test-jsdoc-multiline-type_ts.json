@@ -1,0 +1,250 @@
+[
+{
+"c": "/**",
+"t": "source.ts comment.block.documentation.ts punctuation.definition.comment.ts"
+},
+{
+"c": " * ",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "@",
+"t": "source.ts comment.block.documentation.ts storage.type.class.jsdoc punctuation.definition.block.tag.jsdoc"
+},
+{
+"c": "typedef",
+"t": "source.ts comment.block.documentation.ts storage.type.class.jsdoc"
+},
+{
+"c": " ",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "{",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc punctuation.definition.bracket.curly.begin.jsdoc"
+},
+{
+"c": "{",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc"
+},
+{
+"c": " *",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "   id: number,",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc"
+},
+{
+"c": " *",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "   fn: !Function,",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc"
+},
+{
+"c": " *",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "   context: (!Object|undefined)",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc"
+},
+{
+"c": " *",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": " }",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc"
+},
+{
+"c": "}",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc punctuation.definition.bracket.curly.end.jsdoc"
+},
+{
+"c": " * ",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "@",
+"t": "source.ts comment.block.documentation.ts storage.type.class.jsdoc punctuation.definition.block.tag.jsdoc"
+},
+{
+"c": "private",
+"t": "source.ts comment.block.documentation.ts storage.type.class.jsdoc"
+},
+{
+"c": " ",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "*/",
+"t": "source.ts comment.block.documentation.ts punctuation.definition.comment.ts"
+},
+{
+"c": "goog",
+"t": "source.ts variable.other.object.ts"
+},
+{
+"c": ".",
+"t": "source.ts punctuation.accessor.ts"
+},
+{
+"c": "dom",
+"t": "source.ts variable.other.object.property.ts"
+},
+{
+"c": ".",
+"t": "source.ts punctuation.accessor.ts"
+},
+{
+"c": "animationFrame",
+"t": "source.ts variable.other.object.property.ts"
+},
+{
+"c": ".",
+"t": "source.ts punctuation.accessor.ts"
+},
+{
+"c": "Task_",
+"t": "source.ts variable.other.property.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "/**",
+"t": "source.ts comment.block.documentation.ts punctuation.definition.comment.ts"
+},
+{
+"c": " * ",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "@",
+"t": "source.ts comment.block.documentation.ts storage.type.class.jsdoc punctuation.definition.block.tag.jsdoc"
+},
+{
+"c": "typedef",
+"t": "source.ts comment.block.documentation.ts storage.type.class.jsdoc"
+},
+{
+"c": " ",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "{",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc punctuation.definition.bracket.curly.begin.jsdoc"
+},
+{
+"c": "{",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc"
+},
+{
+"c": " *",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "   measureTask: goog.dom.animationFrame.Task_,",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc"
+},
+{
+"c": " *",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "   mutateTask: goog.dom.animationFrame.Task_,",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc"
+},
+{
+"c": " *",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "   state: (!Object|undefined),",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc"
+},
+{
+"c": " *",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "   args: (!Array|undefined),",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc"
+},
+{
+"c": " *",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "   isScheduled: boolean",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc"
+},
+{
+"c": " *",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": " }",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc"
+},
+{
+"c": "}",
+"t": "source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc punctuation.definition.bracket.curly.end.jsdoc"
+},
+{
+"c": " * ",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "@",
+"t": "source.ts comment.block.documentation.ts storage.type.class.jsdoc punctuation.definition.block.tag.jsdoc"
+},
+{
+"c": "private",
+"t": "source.ts comment.block.documentation.ts storage.type.class.jsdoc"
+},
+{
+"c": " ",
+"t": "source.ts comment.block.documentation.ts"
+},
+{
+"c": "*/",
+"t": "source.ts comment.block.documentation.ts punctuation.definition.comment.ts"
+},
+{
+"c": "goog",
+"t": "source.ts variable.other.object.ts"
+},
+{
+"c": ".",
+"t": "source.ts punctuation.accessor.ts"
+},
+{
+"c": "dom",
+"t": "source.ts variable.other.object.property.ts"
+},
+{
+"c": ".",
+"t": "source.ts punctuation.accessor.ts"
+},
+{
+"c": "animationFrame",
+"t": "source.ts variable.other.object.property.ts"
+},
+{
+"c": ".",
+"t": "source.ts punctuation.accessor.ts"
+},
+{
+"c": "TaskSet_",
+"t": "source.ts variable.other.property.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+}
+]

@@ -1,0 +1,114 @@
+[
+{
+"c": "FROM",
+"t": "source.dockerfile keyword.other.special-method.dockerfile"
+},
+{
+"c": " mcr.microsoft.com/devcontainers/base:ubuntu",
+"t": "source.dockerfile"
+},
+{
+"c": "MAINTAINER",
+"t": "source.dockerfile keyword.other.special-method.dockerfile"
+},
+{
+"c": " Microsoft",
+"t": "source.dockerfile"
+},
+{
+"c": "RUN",
+"t": "source.dockerfile keyword.other.special-method.dockerfile"
+},
+{
+"c": " apt-get install -y software-properties-common python",
+"t": "source.dockerfile"
+},
+{
+"c": "RUN",
+"t": "source.dockerfile keyword.other.special-method.dockerfile"
+},
+{
+"c": " add-apt-repository ppa:chris-lea/node.js",
+"t": "source.dockerfile"
+},
+{
+"c": "RUN",
+"t": "source.dockerfile keyword.other.special-method.dockerfile"
+},
+{
+"c": " echo ",
+"t": "source.dockerfile"
+},
+{
+"c": "\"deb http://us.archive.ubuntu.com/ubuntu/ precise universe\"",
+"t": "source.dockerfile string.quoted.double.dockerfile"
+},
+{
+"c": " >> /etc/apt/sources.list",
+"t": "source.dockerfile"
+},
+{
+"c": "RUN",
+"t": "source.dockerfile keyword.other.special-method.dockerfile"
+},
+{
+"c": " apt-get update",
+"t": "source.dockerfile"
+},
+{
+"c": "RUN",
+"t": "source.dockerfile keyword.other.special-method.dockerfile"
+},
+{
+"c": " apt-get install -y nodejs",
+"t": "source.dockerfile"
+},
+{
+"c": "#",
+"t": "source.dockerfile comment.line.number-sign.dockerfile punctuation.definition.comment.dockerfile"
+},
+{
+"c": "RUN apt-get install -y nodejs=0.6.12~dfsg1-1ubuntu1",
+"t": "source.dockerfile comment.line.number-sign.dockerfile"
+},
+{
+"c": "RUN",
+"t": "source.dockerfile keyword.other.special-method.dockerfile"
+},
+{
+"c": " mkdir /var/www",
+"t": "source.dockerfile"
+},
+{
+"c": "ADD",
+"t": "source.dockerfile keyword.other.special-method.dockerfile"
+},
+{
+"c": " app.js /var/www/app.js",
+"t": "source.dockerfile"
+},
+{
+"c": "CMD",
+"t": "source.dockerfile keyword.other.special-method.dockerfile"
+},
+{
+"c": " [",
+"t": "source.dockerfile"
+},
+{
+"c": "\"/usr/bin/node\"",
+"t": "source.dockerfile string.quoted.double.dockerfile"
+},
+{
+"c": ", ",
+"t": "source.dockerfile"
+},
+{
+"c": "\"/var/www/app.js\"",
+"t": "source.dockerfile string.quoted.double.dockerfile"
+},
+{
+"c": "]",
+"t": "source.dockerfile"
+}
+]

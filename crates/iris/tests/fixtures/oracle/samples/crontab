@@ -1,0 +1,9 @@
+# m h dom mon dow command
+SHELL=/bin/bash
+MAILTO=ada@example.com
+
+*/5 * * * * /usr/local/bin/sync --quiet
+0 3 * * 1-5 /usr/local/bin/backup > /var/log/backup.log 2>&1
+30 2 1 * * find /tmp -mtime +7 -delete
+@reboot /usr/local/bin/start-agent
+@daily /usr/bin/updatedb

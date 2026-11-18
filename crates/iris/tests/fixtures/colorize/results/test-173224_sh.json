@@ -1,0 +1,58 @@
+[
+{
+"c": "alias",
+"t": "source.shell meta.expression.assignment.alias.shell storage.type.alias.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.expression.assignment.alias.shell"
+},
+{
+"c": "brew_list",
+"t": "source.shell meta.expression.assignment.alias.shell variable.other.assignment.shell"
+},
+{
+"c": "=",
+"t": "source.shell meta.expression.assignment.alias.shell keyword.operator.assignment.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.expression.assignment.alias.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "brew leaves",
+"t": "source.shell meta.expression.assignment.alias.shell string.quoted.double.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.expression.assignment.alias.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+},
+{
+"c": "alias",
+"t": "source.shell meta.expression.assignment.alias.shell storage.type.alias.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.expression.assignment.alias.shell"
+},
+{
+"c": "brew-list",
+"t": "source.shell meta.expression.assignment.alias.shell variable.other.assignment.shell"
+},
+{
+"c": "=",
+"t": "source.shell meta.expression.assignment.alias.shell keyword.operator.assignment.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.expression.assignment.alias.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "brew leaves",
+"t": "source.shell meta.expression.assignment.alias.shell string.quoted.double.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.expression.assignment.alias.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+}
+]

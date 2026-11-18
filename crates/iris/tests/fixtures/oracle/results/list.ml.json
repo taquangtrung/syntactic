@@ -1,0 +1,975 @@
+{
+ "scope": "source.ocaml",
+ "lines": [
+  [
+   [
+    0,
+    "source.ocaml comment.block.ocaml"
+   ],
+   [
+    2,
+    "source.ocaml comment.block.ocaml"
+   ],
+   [
+    21,
+    "source.ocaml comment.block.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml keyword.ocaml"
+   ],
+   [
+    4,
+    "source.ocaml"
+   ],
+   [
+    5,
+    "source.ocaml entity.name.function.binding.ocaml"
+   ],
+   [
+    10,
+    "source.ocaml"
+   ],
+   [
+    11,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    12,
+    "source.ocaml"
+   ],
+   [
+    13,
+    "source.ocaml"
+   ],
+   [
+    14,
+    "source.ocaml"
+   ],
+   [
+    15,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    16,
+    "source.ocaml"
+   ],
+   [
+    17,
+    "source.ocaml keyword.other.ocaml punctuation.other.colon punctuation.colon"
+   ],
+   [
+    18,
+    "source.ocaml"
+   ],
+   [
+    19,
+    "source.ocaml support.type.ocaml"
+   ],
+   [
+    24,
+    "source.ocaml keyword.other.ocaml punctuation.separator.terminator punctuation.separator.semicolon"
+   ],
+   [
+    25,
+    "source.ocaml"
+   ],
+   [
+    26,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    27,
+    "source.ocaml"
+   ],
+   [
+    28,
+    "source.ocaml keyword.other.ocaml punctuation.other.colon punctuation.colon"
+   ],
+   [
+    29,
+    "source.ocaml"
+   ],
+   [
+    30,
+    "source.ocaml support.type.ocaml"
+   ],
+   [
+    35,
+    "source.ocaml"
+   ],
+   [
+    36,
+    "source.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml keyword.ocaml"
+   ],
+   [
+    3,
+    "source.ocaml"
+   ],
+   [
+    4,
+    "source.ocaml entity.name.function.binding.ocaml"
+   ],
+   [
+    12,
+    "source.ocaml"
+   ],
+   [
+    13,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    14,
+    "source.ocaml"
+   ],
+   [
+    15,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    16,
+    "source.ocaml"
+   ],
+   [
+    17,
+    "source.ocaml keyword.operator.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml"
+   ],
+   [
+    2,
+    "source.ocaml keyword.ocaml"
+   ],
+   [
+    5,
+    "source.ocaml"
+   ],
+   [
+    6,
+    "source.ocaml entity.name.function.binding.ocaml"
+   ],
+   [
+    8,
+    "source.ocaml"
+   ],
+   [
+    9,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    10,
+    "source.ocaml"
+   ],
+   [
+    11,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    12,
+    "source.ocaml keyword.other.ocaml punctuation.other.period punctuation.separator.period"
+   ],
+   [
+    13,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    14,
+    "source.ocaml"
+   ],
+   [
+    15,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    17,
+    "source.ocaml"
+   ],
+   [
+    18,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    19,
+    "source.ocaml keyword.other.ocaml punctuation.other.period punctuation.separator.period"
+   ],
+   [
+    20,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    21,
+    "source.ocaml"
+   ],
+   [
+    22,
+    "source.ocaml keyword.ocaml"
+   ],
+   [
+    25,
+    "source.ocaml"
+   ],
+   [
+    26,
+    "source.ocaml entity.name.function.binding.ocaml"
+   ],
+   [
+    28,
+    "source.ocaml"
+   ],
+   [
+    29,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    30,
+    "source.ocaml"
+   ],
+   [
+    31,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    32,
+    "source.ocaml keyword.other.ocaml punctuation.other.period punctuation.separator.period"
+   ],
+   [
+    33,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    34,
+    "source.ocaml"
+   ],
+   [
+    35,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    37,
+    "source.ocaml"
+   ],
+   [
+    38,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    39,
+    "source.ocaml keyword.other.ocaml punctuation.other.period punctuation.separator.period"
+   ],
+   [
+    40,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    41,
+    "source.ocaml"
+   ],
+   [
+    42,
+    "source.ocaml keyword.other.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml"
+   ],
+   [
+    2,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    6,
+    "source.ocaml"
+   ],
+   [
+    7,
+    "source.ocaml"
+   ],
+   [
+    8,
+    "source.ocaml"
+   ],
+   [
+    9,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    11,
+    "source.ocaml"
+   ],
+   [
+    12,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    14,
+    "source.ocaml"
+   ],
+   [
+    15,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    17,
+    "source.ocaml"
+   ],
+   [
+    18,
+    "source.ocaml"
+   ],
+   [
+    19,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    21,
+    "source.ocaml"
+   ],
+   [
+    22,
+    "source.ocaml"
+   ],
+   [
+    23,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    25,
+    "source.ocaml"
+   ],
+   [
+    26,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    28,
+    "source.ocaml"
+   ],
+   [
+    29,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    31,
+    "source.ocaml"
+   ],
+   [
+    32,
+    "source.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml keyword.ocaml"
+   ],
+   [
+    3,
+    "source.ocaml"
+   ],
+   [
+    4,
+    "source.ocaml keyword.ocaml"
+   ],
+   [
+    8,
+    "source.ocaml entity.name.function.binding.ocaml"
+   ],
+   [
+    11,
+    "source.ocaml"
+   ],
+   [
+    12,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    13,
+    "source.ocaml"
+   ],
+   [
+    14,
+    "source.ocaml keyword.other.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml"
+   ],
+   [
+    2,
+    "source.ocaml keyword.other.ocaml"
+   ],
+   [
+    3,
+    "source.ocaml"
+   ],
+   [
+    4,
+    "source.ocaml constant.language.list.ocaml"
+   ],
+   [
+    6,
+    "source.ocaml"
+   ],
+   [
+    7,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    9,
+    "source.ocaml"
+   ],
+   [
+    10,
+    "source.ocaml constant.numeric.decimal.integer.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml"
+   ],
+   [
+    2,
+    "source.ocaml keyword.other.ocaml"
+   ],
+   [
+    3,
+    "source.ocaml"
+   ],
+   [
+    4,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    8,
+    "source.ocaml"
+   ],
+   [
+    9,
+    "source.ocaml keyword.other.ocaml punctuation.other.colon punctuation.colon"
+   ],
+   [
+    10,
+    "source.ocaml keyword.other.ocaml punctuation.other.colon punctuation.colon"
+   ],
+   [
+    11,
+    "source.ocaml"
+   ],
+   [
+    12,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    16,
+    "source.ocaml"
+   ],
+   [
+    17,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    19,
+    "source.ocaml"
+   ],
+   [
+    20,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    24,
+    "source.ocaml"
+   ],
+   [
+    25,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    26,
+    "source.ocaml"
+   ],
+   [
+    27,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    30,
+    "source.ocaml"
+   ],
+   [
+    31,
+    "source.ocaml source.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml keyword.other.ocaml"
+   ],
+   [
+    6,
+    "source.ocaml"
+   ],
+   [
+    7,
+    "source.ocaml constant.language.capital-identifier.ocaml"
+   ],
+   [
+    12,
+    "source.ocaml"
+   ],
+   [
+    13,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    14,
+    "source.ocaml"
+   ],
+   [
+    15,
+    "source.ocaml keyword.other.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml"
+   ],
+   [
+    2,
+    "source.ocaml keyword.ocaml"
+   ],
+   [
+    6,
+    "source.ocaml"
+   ],
+   [
+    7,
+    "source.ocaml entity.name.function.binding.ocaml"
+   ],
+   [
+    8,
+    "source.ocaml"
+   ],
+   [
+    9,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    10,
+    "source.ocaml"
+   ],
+   [
+    11,
+    "source.ocaml constant.language.capital-identifier.ocaml"
+   ],
+   [
+    17,
+    "source.ocaml"
+   ],
+   [
+    18,
+    "source.ocaml keyword.other.ocaml"
+   ],
+   [
+    20,
+    "source.ocaml"
+   ],
+   [
+    21,
+    "source.ocaml support.type.ocaml"
+   ],
+   [
+    26,
+    "source.ocaml"
+   ],
+   [
+    27,
+    "source.ocaml keyword.other.ocaml"
+   ],
+   [
+    28,
+    "source.ocaml"
+   ],
+   [
+    29,
+    "source.ocaml constant.language.capital-identifier.ocaml"
+   ],
+   [
+    35,
+    "source.ocaml"
+   ],
+   [
+    36,
+    "source.ocaml keyword.other.ocaml"
+   ],
+   [
+    38,
+    "source.ocaml"
+   ],
+   [
+    39,
+    "source.ocaml support.type.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml"
+   ],
+   [
+    2,
+    "source.ocaml keyword.ocaml"
+   ],
+   [
+    5,
+    "source.ocaml"
+   ],
+   [
+    6,
+    "source.ocaml entity.name.function.binding.ocaml"
+   ],
+   [
+    10,
+    "source.ocaml"
+   ],
+   [
+    11,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    12,
+    "source.ocaml"
+   ],
+   [
+    13,
+    "source.ocaml keyword.other.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml"
+   ],
+   [
+    4,
+    "source.ocaml keyword.other.ocaml"
+   ],
+   [
+    5,
+    "source.ocaml"
+   ],
+   [
+    6,
+    "source.ocaml constant.language.capital-identifier.ocaml"
+   ],
+   [
+    12,
+    "source.ocaml"
+   ],
+   [
+    13,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    14,
+    "source.ocaml"
+   ],
+   [
+    15,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    17,
+    "source.ocaml"
+   ],
+   [
+    18,
+    "source.ocaml constant.numeric.decimal.float.ocaml"
+   ],
+   [
+    25,
+    "source.ocaml"
+   ],
+   [
+    26,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    28,
+    "source.ocaml"
+   ],
+   [
+    29,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    30,
+    "source.ocaml"
+   ],
+   [
+    31,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    33,
+    "source.ocaml"
+   ],
+   [
+    34,
+    "source.ocaml source.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml"
+   ],
+   [
+    4,
+    "source.ocaml keyword.other.ocaml"
+   ],
+   [
+    5,
+    "source.ocaml"
+   ],
+   [
+    6,
+    "source.ocaml constant.language.capital-identifier.ocaml"
+   ],
+   [
+    12,
+    "source.ocaml"
+   ],
+   [
+    13,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    14,
+    "source.ocaml"
+   ],
+   [
+    15,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    17,
+    "source.ocaml"
+   ],
+   [
+    18,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    19,
+    "source.ocaml"
+   ],
+   [
+    20,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    22,
+    "source.ocaml"
+   ],
+   [
+    23,
+    "source.ocaml source.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml keyword.other.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ocaml keyword.other.ocaml"
+   ],
+   [
+    3,
+    "source.ocaml"
+   ],
+   [
+    4,
+    "source.ocaml constant.language.unit.ocaml"
+   ],
+   [
+    6,
+    "source.ocaml"
+   ],
+   [
+    7,
+    "source.ocaml keyword.operator.ocaml"
+   ],
+   [
+    8,
+    "source.ocaml"
+   ],
+   [
+    9,
+    "source.ocaml constant.language.capital-identifier.ocaml"
+   ],
+   [
+    15,
+    "source.ocaml keyword.other.ocaml punctuation.other.period punctuation.separator.period"
+   ],
+   [
+    16,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    22,
+    "source.ocaml"
+   ],
+   [
+    23,
+    "source.ocaml string.quoted.double.ocaml"
+   ],
+   [
+    24,
+    "source.ocaml string.quoted.double.ocaml constant.character.printf.ocaml"
+   ],
+   [
+    26,
+    "source.ocaml string.quoted.double.ocaml"
+   ],
+   [
+    27,
+    "source.ocaml string.quoted.double.ocaml constant.character.printf.ocaml"
+   ],
+   [
+    29,
+    "source.ocaml string.quoted.double.ocaml constant.character.escape.ocaml"
+   ],
+   [
+    31,
+    "source.ocaml string.quoted.double.ocaml"
+   ],
+   [
+    32,
+    "source.ocaml"
+   ],
+   [
+    33,
+    "source.ocaml"
+   ],
+   [
+    34,
+    "source.ocaml source.ocaml"
+   ],
+   [
+    37,
+    "source.ocaml"
+   ],
+   [
+    38,
+    "source.ocaml"
+   ],
+   [
+    39,
+    "source.ocaml"
+   ],
+   [
+    40,
+    "source.ocaml constant.numeric.decimal.integer.ocaml"
+   ],
+   [
+    41,
+    "source.ocaml keyword.other.ocaml punctuation.separator.terminator punctuation.separator.semicolon"
+   ],
+   [
+    42,
+    "source.ocaml"
+   ],
+   [
+    43,
+    "source.ocaml constant.numeric.decimal.integer.ocaml"
+   ],
+   [
+    44,
+    "source.ocaml keyword.other.ocaml punctuation.separator.terminator punctuation.separator.semicolon"
+   ],
+   [
+    45,
+    "source.ocaml"
+   ],
+   [
+    46,
+    "source.ocaml constant.numeric.decimal.integer.ocaml"
+   ],
+   [
+    47,
+    "source.ocaml"
+   ],
+   [
+    48,
+    "source.ocaml"
+   ],
+   [
+    49,
+    "source.ocaml"
+   ],
+   [
+    50,
+    "source.ocaml"
+   ],
+   [
+    51,
+    "source.ocaml string.quoted.double.ocaml"
+   ],
+   [
+    52,
+    "source.ocaml string.quoted.double.ocaml"
+   ],
+   [
+    56,
+    "source.ocaml string.quoted.double.ocaml"
+   ]
+  ]
+ ]
+}

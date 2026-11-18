@@ -1,0 +1,62 @@
+[
+{
+"c": "This is the summary line. It can't be too long.",
+"t": "text.git-commit meta.scope.message.git-commit meta.scope.subject.git-commit"
+},
+{
+"c": "After I can write a much more detailed description without quite the same restrictions on length.",
+"t": "text.git-commit meta.scope.message.git-commit"
+},
+{
+"c": "# Please enter the commit message for your changes. Lines starting",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit"
+},
+{
+"c": "# with '#' will be ignored, and an empty message aborts the commit.",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit"
+},
+{
+"c": "# On branch master",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit"
+},
+{
+"c": "# Your branch is up-to-date with 'origin/master'.",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit"
+},
+{
+"c": "#",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit"
+},
+{
+"c": "# Changes to be committed:",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit"
+},
+{
+"c": "#\t",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit"
+},
+{
+"c": "deleted:    README.md",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit markup.deleted.git-commit"
+},
+{
+"c": "#\t",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit"
+},
+{
+"c": "modified:   index.less",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit markup.changed.git-commit"
+},
+{
+"c": "#\t",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit"
+},
+{
+"c": "new file:   spec/COMMIT_EDITMSG",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit markup.inserted.git-commit"
+},
+{
+"c": "#",
+"t": "text.git-commit meta.scope.metadata.git-commit comment.line.number-sign.git-commit"
+}
+]

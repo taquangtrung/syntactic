@@ -1,0 +1,278 @@
+[
+{
+"c": "[",
+"t": "text.log"
+},
+{
+"c": "2017-12-21",
+"t": "text.log comment log.date"
+},
+{
+"c": " ",
+"t": "text.log"
+},
+{
+"c": "12:47:29.584",
+"t": "text.log comment log.date"
+},
+{
+"c": "] [renderer1] [",
+"t": "text.log"
+},
+{
+"c": "trace",
+"t": "text.log comment log.verbose"
+},
+{
+"c": "] CommandService#executeCommand ",
+"t": "text.log"
+},
+{
+"c": "workbench.view.explorer",
+"t": "text.log constant.language log.constant"
+},
+{
+"c": "[",
+"t": "text.log"
+},
+{
+"c": "2017-12-21",
+"t": "text.log comment log.date"
+},
+{
+"c": " ",
+"t": "text.log"
+},
+{
+"c": "12:47:29.614",
+"t": "text.log comment log.date"
+},
+{
+"c": "] [renderer1] [",
+"t": "text.log"
+},
+{
+"c": "trace",
+"t": "text.log comment log.verbose"
+},
+{
+"c": "] CommandService#executeCommand setContext",
+"t": "text.log"
+},
+{
+"c": "[",
+"t": "text.log"
+},
+{
+"c": "2017-12-21",
+"t": "text.log comment log.date"
+},
+{
+"c": " ",
+"t": "text.log"
+},
+{
+"c": "12:47:29.632",
+"t": "text.log comment log.date"
+},
+{
+"c": "] [renderer1] [",
+"t": "text.log"
+},
+{
+"c": "trace",
+"t": "text.log comment log.verbose"
+},
+{
+"c": "] SCMService#registerSCMProvider",
+"t": "text.log"
+},
+{
+"c": "[",
+"t": "text.log"
+},
+{
+"c": "2017-12-21",
+"t": "text.log comment log.date"
+},
+{
+"c": " ",
+"t": "text.log"
+},
+{
+"c": "12:47:29.636",
+"t": "text.log comment log.date"
+},
+{
+"c": "] [renderer1] [",
+"t": "text.log"
+},
+{
+"c": "trace",
+"t": "text.log comment log.verbose"
+},
+{
+"c": "] CommandService#executeCommand setContext",
+"t": "text.log"
+},
+{
+"c": "[",
+"t": "text.log"
+},
+{
+"c": "2017-12-21",
+"t": "text.log comment log.date"
+},
+{
+"c": " ",
+"t": "text.log"
+},
+{
+"c": "12:47:32.164",
+"t": "text.log comment log.date"
+},
+{
+"c": "] [renderer1] [",
+"t": "text.log"
+},
+{
+"c": "trace",
+"t": "text.log comment log.verbose"
+},
+{
+"c": "] CommandService#executeCommand ",
+"t": "text.log"
+},
+{
+"c": "workbench.action.showCommands",
+"t": "text.log constant.language log.constant"
+},
+{
+"c": "[",
+"t": "text.log"
+},
+{
+"c": "2017-12-21",
+"t": "text.log comment log.date"
+},
+{
+"c": " ",
+"t": "text.log"
+},
+{
+"c": "12:47:33.122",
+"t": "text.log comment log.date"
+},
+{
+"c": "] [renderer1] [",
+"t": "text.log"
+},
+{
+"c": "trace",
+"t": "text.log comment log.verbose"
+},
+{
+"c": "] CommandService#executeCommand ",
+"t": "text.log"
+},
+{
+"c": "workbench.action.openLogFile",
+"t": "text.log constant.language log.constant"
+},
+{
+"c": "[",
+"t": "text.log"
+},
+{
+"c": "2017-12-21",
+"t": "text.log comment log.date"
+},
+{
+"c": " ",
+"t": "text.log"
+},
+{
+"c": "12:47:34.249",
+"t": "text.log comment log.date"
+},
+{
+"c": "] [renderer1] [",
+"t": "text.log"
+},
+{
+"c": "trace",
+"t": "text.log comment log.verbose"
+},
+{
+"c": "] CommandService#executeCommand ",
+"t": "text.log"
+},
+{
+"c": "workbench.action.openLogViewer",
+"t": "text.log constant.language log.constant"
+},
+{
+"c": "[",
+"t": "text.log"
+},
+{
+"c": "2017-12-21",
+"t": "text.log comment log.date"
+},
+{
+"c": " ",
+"t": "text.log"
+},
+{
+"c": "12:47:48.078",
+"t": "text.log comment log.date"
+},
+{
+"c": "] [renderer1] [",
+"t": "text.log"
+},
+{
+"c": "trace",
+"t": "text.log comment log.verbose"
+},
+{
+"c": "] CommandService#executeCommand ",
+"t": "text.log"
+},
+{
+"c": "workbench.action.showCommands",
+"t": "text.log constant.language log.constant"
+},
+{
+"c": "[",
+"t": "text.log"
+},
+{
+"c": "2017-12-21",
+"t": "text.log comment log.date"
+},
+{
+"c": " ",
+"t": "text.log"
+},
+{
+"c": "12:47:49.294",
+"t": "text.log comment log.date"
+},
+{
+"c": "] [renderer1] [",
+"t": "text.log"
+},
+{
+"c": "trace",
+"t": "text.log comment log.verbose"
+},
+{
+"c": "] CommandService#executeCommand ",
+"t": "text.log"
+},
+{
+"c": "workbench.action.reloadWindow",
+"t": "text.log constant.language log.constant"
+}
+]

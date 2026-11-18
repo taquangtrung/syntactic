@@ -1,0 +1,1115 @@
+{
+ "scope": "source.java",
+ "lines": [
+  [
+   [
+    0,
+    "source.java meta.package.java keyword.other.package.java"
+   ],
+   [
+    7,
+    "source.java meta.package.java"
+   ],
+   [
+    8,
+    "source.java meta.package.java storage.modifier.package.java"
+   ],
+   [
+    12,
+    "source.java meta.package.java storage.modifier.package.java punctuation.separator.java"
+   ],
+   [
+    13,
+    "source.java meta.package.java storage.modifier.package.java"
+   ],
+   [
+    18,
+    "source.java meta.package.java punctuation.terminator.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.import.java keyword.other.import.java"
+   ],
+   [
+    6,
+    "source.java meta.import.java"
+   ],
+   [
+    7,
+    "source.java meta.import.java storage.modifier.import.java"
+   ],
+   [
+    11,
+    "source.java meta.import.java storage.modifier.import.java punctuation.separator.java"
+   ],
+   [
+    12,
+    "source.java meta.import.java storage.modifier.import.java"
+   ],
+   [
+    16,
+    "source.java meta.import.java storage.modifier.import.java punctuation.separator.java"
+   ],
+   [
+    17,
+    "source.java meta.import.java storage.modifier.import.java"
+   ],
+   [
+    21,
+    "source.java meta.import.java punctuation.terminator.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.import.java keyword.other.import.java"
+   ],
+   [
+    6,
+    "source.java meta.import.java"
+   ],
+   [
+    7,
+    "source.java meta.import.java storage.modifier.import.java"
+   ],
+   [
+    11,
+    "source.java meta.import.java storage.modifier.import.java punctuation.separator.java"
+   ],
+   [
+    12,
+    "source.java meta.import.java storage.modifier.import.java"
+   ],
+   [
+    16,
+    "source.java meta.import.java storage.modifier.import.java punctuation.separator.java"
+   ],
+   [
+    17,
+    "source.java meta.import.java storage.modifier.import.java"
+   ],
+   [
+    23,
+    "source.java meta.import.java storage.modifier.import.java punctuation.separator.java"
+   ],
+   [
+    24,
+    "source.java meta.import.java storage.modifier.import.java"
+   ],
+   [
+    34,
+    "source.java meta.import.java punctuation.terminator.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java comment.block.javadoc.java punctuation.definition.comment.java"
+   ],
+   [
+    3,
+    "source.java comment.block.javadoc.java"
+   ],
+   [
+    26,
+    "source.java comment.block.javadoc.java punctuation.definition.comment.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.record.java storage.modifier.java"
+   ],
+   [
+    6,
+    "source.java meta.record.java"
+   ],
+   [
+    7,
+    "source.java meta.record.java meta.record.identifier.java storage.modifier.java"
+   ],
+   [
+    13,
+    "source.java meta.record.java meta.record.identifier.java"
+   ],
+   [
+    14,
+    "source.java meta.record.java meta.record.identifier.java entity.name.type.record.java"
+   ],
+   [
+    19,
+    "source.java meta.record.java meta.record.identifier.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    20,
+    "source.java meta.record.java meta.record.identifier.java storage.type.primitive.java"
+   ],
+   [
+    26,
+    "source.java meta.record.java meta.record.identifier.java"
+   ],
+   [
+    28,
+    "source.java meta.record.java meta.record.identifier.java punctuation.separator.delimiter.java"
+   ],
+   [
+    29,
+    "source.java meta.record.java meta.record.identifier.java"
+   ],
+   [
+    30,
+    "source.java meta.record.java meta.record.identifier.java storage.type.primitive.java"
+   ],
+   [
+    36,
+    "source.java meta.record.java meta.record.identifier.java"
+   ],
+   [
+    38,
+    "source.java meta.record.java meta.record.identifier.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    39,
+    "source.java meta.record.java"
+   ],
+   [
+    40,
+    "source.java meta.record.java meta.record.body.java punctuation.section.class.begin.bracket.curly.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.record.java meta.record.body.java"
+   ],
+   [
+    4,
+    "source.java meta.record.java meta.record.body.java meta.method.java storage.modifier.java"
+   ],
+   [
+    10,
+    "source.java meta.record.java meta.record.body.java meta.method.java"
+   ],
+   [
+    11,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.return-type.java storage.type.primitive.java"
+   ],
+   [
+    17,
+    "source.java meta.record.java meta.record.body.java meta.method.java"
+   ],
+   [
+    18,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.identifier.java entity.name.function.java"
+   ],
+   [
+    28,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.identifier.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    29,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.identifier.java storage.type.java"
+   ],
+   [
+    34,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.identifier.java"
+   ],
+   [
+    35,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.identifier.java variable.parameter.java"
+   ],
+   [
+    40,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.identifier.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    41,
+    "source.java meta.record.java meta.record.body.java meta.method.java"
+   ],
+   [
+    42,
+    "source.java meta.record.java meta.record.body.java meta.method.java punctuation.section.method.begin.bracket.curly.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    8,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.definition.variable.java storage.type.primitive.java"
+   ],
+   [
+    14,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+   ],
+   [
+    15,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.definition.variable.java variable.other.definition.java"
+   ],
+   [
+    17,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+   ],
+   [
+    18,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java keyword.operator.assignment.java"
+   ],
+   [
+    19,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    22,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java keyword.operator.arithmetic.java"
+   ],
+   [
+    23,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    24,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java variable.other.object.java"
+   ],
+   [
+    29,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.separator.period.java"
+   ],
+   [
+    30,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java entity.name.function.java"
+   ],
+   [
+    31,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    32,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    33,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    8,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.definition.variable.java storage.type.primitive.java"
+   ],
+   [
+    14,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+   ],
+   [
+    15,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.definition.variable.java variable.other.definition.java"
+   ],
+   [
+    17,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+   ],
+   [
+    18,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java keyword.operator.assignment.java"
+   ],
+   [
+    19,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    22,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java keyword.operator.arithmetic.java"
+   ],
+   [
+    23,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    24,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java variable.other.object.java"
+   ],
+   [
+    29,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.separator.period.java"
+   ],
+   [
+    30,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java entity.name.function.java"
+   ],
+   [
+    31,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    32,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    33,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    8,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java keyword.control.java"
+   ],
+   [
+    14,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    15,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java variable.other.object.java"
+   ],
+   [
+    19,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.separator.period.java"
+   ],
+   [
+    20,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java entity.name.function.java"
+   ],
+   [
+    24,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    25,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java"
+   ],
+   [
+    28,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java keyword.operator.arithmetic.java"
+   ],
+   [
+    29,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java"
+   ],
+   [
+    33,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java keyword.operator.arithmetic.java"
+   ],
+   [
+    34,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java"
+   ],
+   [
+    38,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java keyword.operator.arithmetic.java"
+   ],
+   [
+    39,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java"
+   ],
+   [
+    42,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    43,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.record.java meta.record.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    4,
+    "source.java meta.record.java meta.record.body.java meta.method.java punctuation.section.method.end.bracket.curly.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.record.java punctuation.section.class.end.bracket.curly.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.class.java storage.modifier.java"
+   ],
+   [
+    6,
+    "source.java meta.class.java"
+   ],
+   [
+    7,
+    "source.java meta.class.java meta.class.identifier.java storage.modifier.java"
+   ],
+   [
+    16,
+    "source.java meta.class.java meta.class.identifier.java"
+   ],
+   [
+    17,
+    "source.java meta.class.java meta.class.identifier.java entity.name.type.class.java"
+   ],
+   [
+    22,
+    "source.java meta.class.java"
+   ],
+   [
+    23,
+    "source.java meta.class.java meta.definition.class.permits.classes.java storage.modifier.permits.java"
+   ],
+   [
+    30,
+    "source.java meta.class.java meta.definition.class.permits.classes.java"
+   ],
+   [
+    31,
+    "source.java meta.class.java meta.definition.class.permits.classes.java entity.other.inherited-class.java"
+   ],
+   [
+    37,
+    "source.java meta.class.java meta.definition.class.permits.classes.java punctuation.separator.delimiter.java"
+   ],
+   [
+    38,
+    "source.java meta.class.java meta.definition.class.permits.classes.java"
+   ],
+   [
+    39,
+    "source.java meta.class.java meta.definition.class.permits.classes.java entity.other.inherited-class.java"
+   ],
+   [
+    45,
+    "source.java meta.class.java meta.definition.class.permits.classes.java"
+   ],
+   [
+    46,
+    "source.java meta.class.java punctuation.section.class.begin.bracket.curly.java"
+   ],
+   [
+    47,
+    "source.java meta.class.java punctuation.section.class.end.bracket.curly.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.class.java storage.modifier.java"
+   ],
+   [
+    5,
+    "source.java meta.class.java"
+   ],
+   [
+    6,
+    "source.java meta.class.java meta.class.identifier.java storage.modifier.java"
+   ],
+   [
+    11,
+    "source.java meta.class.java meta.class.identifier.java"
+   ],
+   [
+    12,
+    "source.java meta.class.java meta.class.identifier.java entity.name.type.class.java"
+   ],
+   [
+    18,
+    "source.java meta.class.java"
+   ],
+   [
+    19,
+    "source.java meta.class.java meta.definition.class.implemented.interfaces.java storage.modifier.implements.java"
+   ],
+   [
+    29,
+    "source.java meta.class.java meta.definition.class.implemented.interfaces.java"
+   ],
+   [
+    30,
+    "source.java meta.class.java meta.definition.class.implemented.interfaces.java entity.other.inherited-class.java"
+   ],
+   [
+    35,
+    "source.java meta.class.java meta.definition.class.implemented.interfaces.java"
+   ],
+   [
+    36,
+    "source.java meta.class.java punctuation.section.class.begin.bracket.curly.java"
+   ],
+   [
+    37,
+    "source.java meta.class.java punctuation.section.class.end.bracket.curly.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.class.java storage.modifier.java"
+   ],
+   [
+    5,
+    "source.java meta.class.java"
+   ],
+   [
+    6,
+    "source.java meta.class.java meta.class.identifier.java storage.modifier.java"
+   ],
+   [
+    11,
+    "source.java meta.class.java meta.class.identifier.java"
+   ],
+   [
+    12,
+    "source.java meta.class.java meta.class.identifier.java entity.name.type.class.java"
+   ],
+   [
+    18,
+    "source.java meta.class.java"
+   ],
+   [
+    19,
+    "source.java meta.class.java meta.definition.class.implemented.interfaces.java storage.modifier.implements.java"
+   ],
+   [
+    29,
+    "source.java meta.class.java meta.definition.class.implemented.interfaces.java"
+   ],
+   [
+    30,
+    "source.java meta.class.java meta.definition.class.implemented.interfaces.java entity.other.inherited-class.java"
+   ],
+   [
+    35,
+    "source.java meta.class.java meta.definition.class.implemented.interfaces.java"
+   ],
+   [
+    36,
+    "source.java meta.class.java punctuation.section.class.begin.bracket.curly.java"
+   ],
+   [
+    37,
+    "source.java meta.class.java punctuation.section.class.end.bracket.curly.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.class.java meta.class.identifier.java storage.modifier.java"
+   ],
+   [
+    5,
+    "source.java meta.class.java meta.class.identifier.java"
+   ],
+   [
+    6,
+    "source.java meta.class.java meta.class.identifier.java entity.name.type.class.java"
+   ],
+   [
+    10,
+    "source.java meta.class.java"
+   ],
+   [
+    11,
+    "source.java meta.class.java punctuation.section.class.begin.bracket.curly.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.class.java meta.class.body.java"
+   ],
+   [
+    4,
+    "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java punctuation.definition.annotation.java"
+   ],
+   [
+    5,
+    "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java storage.type.annotation.java"
+   ],
+   [
+    21,
+    "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java punctuation.definition.annotation-arguments.begin.bracket.round.java"
+   ],
+   [
+    22,
+    "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java string.quoted.double.java punctuation.definition.string.begin.java"
+   ],
+   [
+    23,
+    "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java string.quoted.double.java"
+   ],
+   [
+    29,
+    "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java string.quoted.double.java punctuation.definition.string.end.java"
+   ],
+   [
+    30,
+    "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java punctuation.definition.annotation-arguments.end.bracket.round.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.class.java meta.class.body.java"
+   ],
+   [
+    4,
+    "source.java meta.class.java meta.class.body.java meta.method.java storage.modifier.java"
+   ],
+   [
+    10,
+    "source.java meta.class.java meta.class.body.java meta.method.java"
+   ],
+   [
+    11,
+    "source.java meta.class.java meta.class.body.java meta.method.java storage.modifier.java"
+   ],
+   [
+    17,
+    "source.java meta.class.java meta.class.body.java meta.method.java"
+   ],
+   [
+    18,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.return-type.java storage.type.primitive.java"
+   ],
+   [
+    22,
+    "source.java meta.class.java meta.class.body.java meta.method.java"
+   ],
+   [
+    23,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java entity.name.function.java"
+   ],
+   [
+    27,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    28,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java storage.type.object.array.java"
+   ],
+   [
+    34,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java punctuation.bracket.square.java"
+   ],
+   [
+    35,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java punctuation.bracket.square.java"
+   ],
+   [
+    36,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java"
+   ],
+   [
+    37,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java variable.parameter.java"
+   ],
+   [
+    41,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    42,
+    "source.java meta.class.java meta.class.body.java meta.method.java"
+   ],
+   [
+    43,
+    "source.java meta.class.java meta.class.body.java meta.method.java punctuation.section.method.begin.bracket.curly.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    8,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.local.java storage.type.local.java"
+   ],
+   [
+    11,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.local.java"
+   ],
+   [
+    12,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.local.java variable.other.definition.java"
+   ],
+   [
+    18,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.local.java"
+   ],
+   [
+    19,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.operator.assignment.java"
+   ],
+   [
+    20,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    21,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java variable.other.object.java"
+   ],
+   [
+    25,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.separator.period.java"
+   ],
+   [
+    26,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java entity.name.function.java"
+   ],
+   [
+    28,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    29,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java keyword.control.new.java"
+   ],
+   [
+    32,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java"
+   ],
+   [
+    33,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java entity.name.function.java"
+   ],
+   [
+    38,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    39,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java constant.numeric.decimal.java"
+   ],
+   [
+    40,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java punctuation.separator.delimiter.java"
+   ],
+   [
+    41,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java"
+   ],
+   [
+    42,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java constant.numeric.decimal.java"
+   ],
+   [
+    43,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    44,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.separator.delimiter.java"
+   ],
+   [
+    45,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java"
+   ],
+   [
+    46,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java keyword.control.new.java"
+   ],
+   [
+    49,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java"
+   ],
+   [
+    50,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java entity.name.function.java"
+   ],
+   [
+    55,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    56,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java constant.numeric.decimal.java"
+   ],
+   [
+    57,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java punctuation.separator.delimiter.java"
+   ],
+   [
+    58,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java"
+   ],
+   [
+    59,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java constant.numeric.decimal.java"
+   ],
+   [
+    60,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.function-call.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    61,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    62,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    8,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java storage.type.java"
+   ],
+   [
+    14,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+   ],
+   [
+    15,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java variable.other.definition.java"
+   ],
+   [
+    19,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+   ],
+   [
+    20,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.operator.assignment.java"
+   ],
+   [
+    21,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    22,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java variable.other.object.java"
+   ],
+   [
+    28,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.separator.period.java"
+   ],
+   [
+    29,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java entity.name.function.java"
+   ],
+   [
+    35,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    36,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    37,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.separator.period.java"
+   ],
+   [
+    38,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java entity.name.function.java"
+   ],
+   [
+    41,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    42,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java"
+   ],
+   [
+    47,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java keyword.control.ternary.java"
+   ],
+   [
+    48,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java keyword.control.ternary.java"
+   ],
+   [
+    49,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java"
+   ],
+   [
+    57,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    58,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.separator.period.java"
+   ],
+   [
+    59,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java entity.name.function.java"
+   ],
+   [
+    66,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    67,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java variable.other.object.java"
+   ],
+   [
+    77,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.method-call.java punctuation.separator.period.java"
+   ],
+   [
+    78,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.method-call.java entity.name.function.java"
+   ],
+   [
+    85,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.method-call.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    86,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.method-call.java string.quoted.double.java punctuation.definition.string.begin.java"
+   ],
+   [
+    87,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.method-call.java string.quoted.double.java"
+   ],
+   [
+    89,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.method-call.java string.quoted.double.java punctuation.definition.string.end.java"
+   ],
+   [
+    90,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java meta.method-call.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    91,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    92,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.whitespace.comment.leading.java"
+   ],
+   [
+    8,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java comment.line.double-slash.java punctuation.definition.comment.java"
+   ],
+   [
+    10,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java comment.line.double-slash.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    8,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java variable.other.object.java"
+   ],
+   [
+    14,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.separator.period.java"
+   ],
+   [
+    15,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java variable.other.object.property.java"
+   ],
+   [
+    18,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.separator.period.java"
+   ],
+   [
+    19,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java entity.name.function.java"
+   ],
+   [
+    26,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.begin.bracket.round.java"
+   ],
+   [
+    27,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java string.quoted.double.java punctuation.definition.string.begin.java"
+   ],
+   [
+    28,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java string.quoted.double.java"
+   ],
+   [
+    36,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java string.quoted.double.java punctuation.definition.string.end.java"
+   ],
+   [
+    37,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java"
+   ],
+   [
+    38,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java keyword.operator.arithmetic.java"
+   ],
+   [
+    39,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java"
+   ],
+   [
+    44,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.end.bracket.round.java"
+   ],
+   [
+    45,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+   ],
+   [
+    4,
+    "source.java meta.class.java meta.class.body.java meta.method.java punctuation.section.method.end.bracket.curly.java"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.java meta.class.java punctuation.section.class.end.bracket.curly.java"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,370 @@
+[
+{
+"c": "<",
+"t": "text.html.derivative meta.tag.structure.html.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "html",
+"t": "text.html.derivative meta.tag.structure.html.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.tag.structure.html.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "script",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html"
+},
+{
+"c": "type",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html punctuation.separator.key-value.html"
+},
+{
+"c": "'",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html string.quoted.single.html punctuation.definition.string.begin.html"
+},
+{
+"c": "text/html",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html string.quoted.single.html"
+},
+{
+"c": "'",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html string.quoted.single.html punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "\t",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic"
+},
+{
+"c": "<",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "div",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html"
+},
+{
+"c": "class",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html meta.attribute.class.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html meta.attribute.class.html punctuation.separator.key-value.html"
+},
+{
+"c": "'",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html meta.attribute.class.html string.quoted.single.html punctuation.definition.string.begin.html"
+},
+{
+"c": "foo",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html meta.attribute.class.html string.quoted.single.html"
+},
+{
+"c": "'",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html meta.attribute.class.html string.quoted.single.html punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "div",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.begin.html text.html.basic"
+},
+{
+"c": "/",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "script",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "script",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html"
+},
+{
+"c": "type",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html punctuation.separator.key-value.html"
+},
+{
+"c": "'",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html string.quoted.single.html punctuation.definition.string.begin.html"
+},
+{
+"c": "module",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html string.quoted.single.html"
+},
+{
+"c": "'",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html string.quoted.single.html punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "\t",
+"t": "text.html.derivative meta.embedded.block.html source.js"
+},
+{
+"c": "var",
+"t": "text.html.derivative meta.embedded.block.html source.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "text.html.derivative meta.embedded.block.html source.js meta.var.expr.js"
+},
+{
+"c": "x",
+"t": "text.html.derivative meta.embedded.block.html source.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "text.html.derivative meta.embedded.block.html source.js meta.var.expr.js meta.var-single-variable.expr.js"
+},
+{
+"c": "=",
+"t": "text.html.derivative meta.embedded.block.html source.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "text.html.derivative meta.embedded.block.html source.js meta.var.expr.js"
+},
+{
+"c": "9",
+"t": "text.html.derivative meta.embedded.block.html source.js meta.var.expr.js constant.numeric.decimal.js"
+},
+{
+"c": ";",
+"t": "text.html.derivative meta.embedded.block.html source.js punctuation.terminator.statement.js"
+},
+{
+"c": "<",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.begin.html source.js-ignored-vscode"
+},
+{
+"c": "/",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "script",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "script",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html"
+},
+{
+"c": "type",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html punctuation.separator.key-value.html"
+},
+{
+"c": "'",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html string.quoted.single.html punctuation.definition.string.begin.html"
+},
+{
+"c": "text/ng-template",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html string.quoted.single.html"
+},
+{
+"c": "'",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html meta.attribute.type.html string.quoted.single.html punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "\t",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic"
+},
+{
+"c": "<",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "div",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html"
+},
+{
+"c": "class",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html meta.attribute.class.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html meta.attribute.class.html punctuation.separator.key-value.html"
+},
+{
+"c": "'",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html meta.attribute.class.html string.quoted.single.html punctuation.definition.string.begin.html"
+},
+{
+"c": "foo",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html meta.attribute.class.html string.quoted.single.html"
+},
+{
+"c": "'",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html meta.attribute.class.html string.quoted.single.html punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "div",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.embedded.block.html text.html.basic meta.tag.structure.div.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.begin.html text.html.basic"
+},
+{
+"c": "/",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "script",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.derivative meta.tag.structure.body.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "body",
+"t": "text.html.derivative meta.tag.structure.body.start.html entity.name.tag.html"
+},
+{
+"c": " ",
+"t": "text.html.derivative meta.tag.structure.body.start.html"
+},
+{
+"c": "class",
+"t": "text.html.derivative meta.tag.structure.body.start.html meta.attribute.class.html entity.other.attribute-name.html"
+},
+{
+"c": "=",
+"t": "text.html.derivative meta.tag.structure.body.start.html meta.attribute.class.html punctuation.separator.key-value.html"
+},
+{
+"c": "'",
+"t": "text.html.derivative meta.tag.structure.body.start.html meta.attribute.class.html string.quoted.single.html punctuation.definition.string.begin.html"
+},
+{
+"c": "bar",
+"t": "text.html.derivative meta.tag.structure.body.start.html meta.attribute.class.html string.quoted.single.html"
+},
+{
+"c": "'",
+"t": "text.html.derivative meta.tag.structure.body.start.html meta.attribute.class.html string.quoted.single.html punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.tag.structure.body.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.derivative meta.tag.structure.body.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "body",
+"t": "text.html.derivative meta.tag.structure.body.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.tag.structure.body.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.derivative meta.tag.structure.html.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "html",
+"t": "text.html.derivative meta.tag.structure.html.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.derivative meta.tag.structure.html.end.html punctuation.definition.tag.end.html"
+}
+]

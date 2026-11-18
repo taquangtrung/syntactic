@@ -1,0 +1,198 @@
+[
+{
+"c": "@",
+"t": "source.batchfile keyword.operator.at.batchfile"
+},
+{
+"c": "echo",
+"t": "source.batchfile keyword.command.batchfile"
+},
+{
+"c": " ",
+"t": "source.batchfile"
+},
+{
+"c": "off",
+"t": "source.batchfile keyword.other.special-method.batchfile"
+},
+{
+"c": "setlocal",
+"t": "source.batchfile keyword.command.batchfile"
+},
+{
+"c": "title",
+"t": "source.batchfile keyword.command.batchfile"
+},
+{
+"c": " VSCode Dev",
+"t": "source.batchfile"
+},
+{
+"c": "pushd",
+"t": "source.batchfile keyword.command.batchfile"
+},
+{
+"c": " ",
+"t": "source.batchfile"
+},
+{
+"c": "%",
+"t": "source.batchfile variable.parameter.batchfile punctuation.definition.variable.batchfile"
+},
+{
+"c": "~dp0",
+"t": "source.batchfile variable.parameter.batchfile"
+},
+{
+"c": "\\..",
+"t": "source.batchfile"
+},
+{
+"c": "::",
+"t": "source.batchfile comment.line.colon.batchfile punctuation.definition.comment.batchfile"
+},
+{
+"c": " Node modules",
+"t": "source.batchfile comment.line.colon.batchfile"
+},
+{
+"c": "if",
+"t": "source.batchfile keyword.control.conditional.batchfile"
+},
+{
+"c": " ",
+"t": "source.batchfile"
+},
+{
+"c": "not",
+"t": "source.batchfile keyword.operator.logical.batchfile"
+},
+{
+"c": " ",
+"t": "source.batchfile"
+},
+{
+"c": "exist",
+"t": "source.batchfile keyword.other.special-method.batchfile"
+},
+{
+"c": " node_modules ",
+"t": "source.batchfile"
+},
+{
+"c": "call",
+"t": "source.batchfile keyword.control.statement.batchfile"
+},
+{
+"c": " npm i",
+"t": "source.batchfile"
+},
+{
+"c": "::",
+"t": "source.batchfile comment.line.colon.batchfile punctuation.definition.comment.batchfile"
+},
+{
+"c": " Get electron",
+"t": "source.batchfile comment.line.colon.batchfile"
+},
+{
+"c": "node .\\node_modules\\gulp\\bin\\gulp.js electron",
+"t": "source.batchfile"
+},
+{
+"c": "::",
+"t": "source.batchfile comment.line.colon.batchfile punctuation.definition.comment.batchfile"
+},
+{
+"c": " Build",
+"t": "source.batchfile comment.line.colon.batchfile"
+},
+{
+"c": "if",
+"t": "source.batchfile keyword.control.conditional.batchfile"
+},
+{
+"c": " ",
+"t": "source.batchfile"
+},
+{
+"c": "not",
+"t": "source.batchfile keyword.operator.logical.batchfile"
+},
+{
+"c": " ",
+"t": "source.batchfile"
+},
+{
+"c": "exist",
+"t": "source.batchfile keyword.other.special-method.batchfile"
+},
+{
+"c": " out node .\\node_modules\\gulp\\bin\\gulp.js compile",
+"t": "source.batchfile"
+},
+{
+"c": "::",
+"t": "source.batchfile comment.line.colon.batchfile punctuation.definition.comment.batchfile"
+},
+{
+"c": " Configuration",
+"t": "source.batchfile comment.line.colon.batchfile"
+},
+{
+"c": "set",
+"t": "source.batchfile keyword.command.batchfile"
+},
+{
+"c": " ",
+"t": "source.batchfile"
+},
+{
+"c": "NODE_ENV",
+"t": "source.batchfile variable.other.readwrite.batchfile"
+},
+{
+"c": "=",
+"t": "source.batchfile keyword.operator.assignment.batchfile"
+},
+{
+"c": "development",
+"t": "source.batchfile"
+},
+{
+"c": "call",
+"t": "source.batchfile keyword.control.statement.batchfile"
+},
+{
+"c": " ",
+"t": "source.batchfile"
+},
+{
+"c": "echo",
+"t": "source.batchfile keyword.command.batchfile"
+},
+{
+"c": " ",
+"t": "source.batchfile"
+},
+{
+"c": "%%",
+"t": "source.batchfile constant.character.escape.batchfile"
+},
+{
+"c": "LINE:rem +=",
+"t": "source.batchfile"
+},
+{
+"c": "%%",
+"t": "source.batchfile constant.character.escape.batchfile"
+},
+{
+"c": "popd",
+"t": "source.batchfile keyword.command.batchfile"
+},
+{
+"c": "endlocal",
+"t": "source.batchfile keyword.command.batchfile"
+}
+]

@@ -1,0 +1,157 @@
+{
+ "scope": "source.ssh-config",
+ "lines": [
+  [
+   [
+    0,
+    "source.ssh-config comment.line.number-sign.ssh-config comment.line.number-sign.ssh-config punctuation.definition.comment.ssh-config"
+   ],
+   [
+    1,
+    "source.ssh-config comment.line.number-sign.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config keyword.other.definition.host.ssh-config"
+   ],
+   [
+    4,
+    "source.ssh-config"
+   ],
+   [
+    5,
+    "source.ssh-config entity.name.function.target.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config keyword.control.ssh-config"
+   ],
+   [
+    23,
+    "source.ssh-config"
+   ],
+   [
+    24,
+    "source.ssh-config constant.numeric.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config keyword.control.ssh-config"
+   ],
+   [
+    18,
+    "source.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config keyword.other.definition.host.ssh-config"
+   ],
+   [
+    4,
+    "source.ssh-config"
+   ],
+   [
+    5,
+    "source.ssh-config entity.name.function.target.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config keyword.control.ssh-config"
+   ],
+   [
+    12,
+    "source.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config keyword.control.ssh-config"
+   ],
+   [
+    8,
+    "source.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config keyword.control.ssh-config"
+   ],
+   [
+    8,
+    "source.ssh-config"
+   ],
+   [
+    9,
+    "source.ssh-config constant.numeric.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config keyword.control.ssh-config"
+   ],
+   [
+    16,
+    "source.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config keyword.control.ssh-config"
+   ],
+   [
+    16,
+    "source.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config keyword.other.definition.match.ssh-config"
+   ],
+   [
+    5,
+    "source.ssh-config"
+   ],
+   [
+    6,
+    "source.ssh-config entity.name.function.target.ssh-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.ssh-config keyword.control.ssh-config"
+   ],
+   [
+    13,
+    "source.ssh-config"
+   ]
+  ]
+ ]
+}

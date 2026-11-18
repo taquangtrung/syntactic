@@ -1,0 +1,329 @@
+{
+ "scope": "source.kdl",
+ "lines": [
+  [
+   [
+    0,
+    "source.kdl comment.line.double-slash.kdl"
+   ],
+   [
+    2,
+    "source.kdl comment.line.double-slash.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl entity.name.tag"
+   ],
+   [
+    7,
+    "source.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl entity.name.tag"
+   ],
+   [
+    8,
+    "source.kdl"
+   ],
+   [
+    9,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    10,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    15,
+    "source.kdl string.quoted.double.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl entity.name.tag"
+   ],
+   [
+    11,
+    "source.kdl"
+   ],
+   [
+    12,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    13,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    18,
+    "source.kdl string.quoted.double.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl entity.name.tag"
+   ],
+   [
+    11,
+    "source.kdl"
+   ],
+   [
+    12,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    13,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    16,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    17,
+    "source.kdl"
+   ],
+   [
+    18,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    19,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    22,
+    "source.kdl string.quoted.double.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl entity.name.tag"
+   ],
+   [
+    12,
+    "source.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl entity.name.tag"
+   ],
+   [
+    9,
+    "source.kdl"
+   ],
+   [
+    10,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    11,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    14,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    15,
+    "source.kdl"
+   ],
+   [
+    16,
+    "source.kdl entity.other.attribute-name.kdl"
+   ],
+   [
+    24,
+    "source.kdl entity.other.attribute-name.kdl punctuation.separator.key-value.kdl"
+   ],
+   [
+    25,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    26,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    32,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    33,
+    "source.kdl"
+   ],
+   [
+    34,
+    "source.kdl entity.other.attribute-name.kdl"
+   ],
+   [
+    42,
+    "source.kdl entity.other.attribute-name.kdl punctuation.separator.key-value.kdl"
+   ],
+   [
+    43,
+    "source.kdl constant.language.boolean.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl entity.name.tag"
+   ],
+   [
+    9,
+    "source.kdl"
+   ],
+   [
+    10,
+    "source.kdl entity.other.attribute-name.kdl"
+   ],
+   [
+    17,
+    "source.kdl entity.other.attribute-name.kdl punctuation.separator.key-value.kdl"
+   ],
+   [
+    18,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    19,
+    "source.kdl string.quoted.double.kdl"
+   ],
+   [
+    23,
+    "source.kdl string.quoted.double.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl comment.block.slashdash.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl comment.block.slashdash.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl comment.block.slashdash.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl entity.name.tag"
+   ],
+   [
+    7,
+    "source.kdl"
+   ],
+   [
+    8,
+    "source.kdl constant.numeric.integer.decimal.rust"
+   ],
+   [
+    9,
+    "source.kdl"
+   ],
+   [
+    10,
+    "source.kdl constant.numeric.float.rust"
+   ],
+   [
+    13,
+    "source.kdl"
+   ],
+   [
+    14,
+    "source.kdl string.unquoted"
+   ],
+   [
+    16,
+    "source.kdl"
+   ],
+   [
+    17,
+    "source.kdl constant.numeric.integer.hexadecimal.rust"
+   ],
+   [
+    21,
+    "source.kdl"
+   ],
+   [
+    22,
+    "source.kdl constant.numeric.float.rust"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kdl entity.name.tag"
+   ],
+   [
+    3,
+    "source.kdl"
+   ],
+   [
+    4,
+    "source.kdl string.unquoted"
+   ],
+   [
+    5,
+    "source.kdl string.quoted.other.raw.kdl"
+   ],
+   [
+    7,
+    "source.kdl string.quoted.other.raw.kdl"
+   ],
+   [
+    21,
+    "source.kdl string.quoted.other.raw.kdl"
+   ]
+  ]
+ ]
+}

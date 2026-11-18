@@ -1,0 +1,326 @@
+[
+{
+"c": "use",
+"t": "source.rust meta.use.rust keyword.other.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.use.rust"
+},
+{
+"c": "std",
+"t": "source.rust meta.use.rust entity.name.namespace.rust"
+},
+{
+"c": "::",
+"t": "source.rust meta.use.rust keyword.operator.namespace.rust"
+},
+{
+"c": "io",
+"t": "source.rust meta.use.rust"
+},
+{
+"c": ";",
+"t": "source.rust meta.use.rust punctuation.semi.rust"
+},
+{
+"c": "fn",
+"t": "source.rust meta.function.definition.rust keyword.other.fn.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "main",
+"t": "source.rust meta.function.definition.rust entity.name.function.rust"
+},
+{
+"c": "()",
+"t": "source.rust meta.function.definition.rust punctuation.brackets.round.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "{",
+"t": "source.rust meta.function.definition.rust punctuation.brackets.curly.rust"
+},
+{
+"c": "    ",
+"t": "source.rust"
+},
+{
+"c": "println!",
+"t": "source.rust meta.macro.rust entity.name.function.macro.rust"
+},
+{
+"c": "(",
+"t": "source.rust punctuation.brackets.round.rust"
+},
+{
+"c": "\"",
+"t": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+},
+{
+"c": "Guess the number!",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\"",
+"t": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+},
+{
+"c": ")",
+"t": "source.rust punctuation.brackets.round.rust"
+},
+{
+"c": ";",
+"t": "source.rust punctuation.semi.rust"
+},
+{
+"c": "    ",
+"t": "source.rust"
+},
+{
+"c": "println!",
+"t": "source.rust meta.macro.rust entity.name.function.macro.rust"
+},
+{
+"c": "(",
+"t": "source.rust punctuation.brackets.round.rust"
+},
+{
+"c": "\"",
+"t": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+},
+{
+"c": "Please input your guess.",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\"",
+"t": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+},
+{
+"c": ")",
+"t": "source.rust punctuation.brackets.round.rust"
+},
+{
+"c": ";",
+"t": "source.rust punctuation.semi.rust"
+},
+{
+"c": "    ",
+"t": "source.rust"
+},
+{
+"c": "let",
+"t": "source.rust keyword.other.rust storage.type.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "mut",
+"t": "source.rust storage.modifier.mut.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "guess",
+"t": "source.rust variable.other.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "=",
+"t": "source.rust keyword.operator.assignment.equal.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "String",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": "::",
+"t": "source.rust keyword.operator.namespace.rust"
+},
+{
+"c": "new",
+"t": "source.rust meta.function.call.rust entity.name.function.rust"
+},
+{
+"c": "()",
+"t": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+},
+{
+"c": ";",
+"t": "source.rust punctuation.semi.rust"
+},
+{
+"c": "    ",
+"t": "source.rust"
+},
+{
+"c": "io",
+"t": "source.rust entity.name.namespace.rust"
+},
+{
+"c": "::",
+"t": "source.rust keyword.operator.namespace.rust"
+},
+{
+"c": "stdin",
+"t": "source.rust meta.function.call.rust entity.name.function.rust"
+},
+{
+"c": "()",
+"t": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+},
+{
+"c": ".",
+"t": "source.rust keyword.operator.access.dot.rust"
+},
+{
+"c": "read_line",
+"t": "source.rust meta.function.call.rust entity.name.function.rust"
+},
+{
+"c": "(",
+"t": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+},
+{
+"c": "&",
+"t": "source.rust meta.function.call.rust keyword.operator.borrow.and.rust"
+},
+{
+"c": "mut",
+"t": "source.rust meta.function.call.rust storage.modifier.mut.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.call.rust"
+},
+{
+"c": "guess",
+"t": "source.rust meta.function.call.rust variable.other.rust"
+},
+{
+"c": ")",
+"t": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+},
+{
+"c": "        ",
+"t": "source.rust"
+},
+{
+"c": ".",
+"t": "source.rust keyword.operator.access.dot.rust"
+},
+{
+"c": "ok",
+"t": "source.rust meta.function.call.rust entity.name.function.rust"
+},
+{
+"c": "()",
+"t": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+},
+{
+"c": "        ",
+"t": "source.rust"
+},
+{
+"c": ".",
+"t": "source.rust keyword.operator.access.dot.rust"
+},
+{
+"c": "expect",
+"t": "source.rust meta.function.call.rust entity.name.function.rust"
+},
+{
+"c": "(",
+"t": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+},
+{
+"c": "\"",
+"t": "source.rust meta.function.call.rust string.quoted.double.rust punctuation.definition.string.rust"
+},
+{
+"c": "Failed to read line",
+"t": "source.rust meta.function.call.rust string.quoted.double.rust"
+},
+{
+"c": "\"",
+"t": "source.rust meta.function.call.rust string.quoted.double.rust punctuation.definition.string.rust"
+},
+{
+"c": ")",
+"t": "source.rust meta.function.call.rust punctuation.brackets.round.rust"
+},
+{
+"c": ";",
+"t": "source.rust punctuation.semi.rust"
+},
+{
+"c": "    ",
+"t": "source.rust"
+},
+{
+"c": "println!",
+"t": "source.rust meta.macro.rust entity.name.function.macro.rust"
+},
+{
+"c": "(",
+"t": "source.rust punctuation.brackets.round.rust"
+},
+{
+"c": "\"",
+"t": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+},
+{
+"c": "You guessed: ",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "{}",
+"t": "source.rust string.quoted.double.rust meta.interpolation.rust punctuation.definition.interpolation.rust"
+},
+{
+"c": "\"",
+"t": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+},
+{
+"c": ",",
+"t": "source.rust punctuation.comma.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "guess",
+"t": "source.rust variable.other.rust"
+},
+{
+"c": ")",
+"t": "source.rust punctuation.brackets.round.rust"
+},
+{
+"c": ";",
+"t": "source.rust punctuation.semi.rust"
+},
+{
+"c": "}",
+"t": "source.rust punctuation.brackets.curly.rust"
+}
+]

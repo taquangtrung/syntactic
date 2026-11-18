@@ -1,0 +1,1054 @@
+[
+{
+"c": "#",
+"t": "source.powershell comment.line.powershell punctuation.definition.comment.powershell"
+},
+{
+"c": " Copyright Microsoft Corporation",
+"t": "source.powershell comment.line.powershell"
+},
+{
+"c": "function",
+"t": "source.powershell meta.function.powershell storage.type.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.function.powershell"
+},
+{
+"c": "Test-IsAdmin",
+"t": "source.powershell meta.function.powershell entity.name.function.powershell"
+},
+{
+"c": "(",
+"t": "source.powershell meta.group.simple.subexpression.powershell punctuation.section.group.begin.powershell"
+},
+{
+"c": ")",
+"t": "source.powershell meta.group.simple.subexpression.powershell punctuation.section.group.end.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "{",
+"t": "source.powershell meta.scriptblock.powershell punctuation.section.braces.begin.powershell"
+},
+{
+"c": "    ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "try",
+"t": "source.powershell meta.scriptblock.powershell keyword.control.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "{",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell punctuation.section.braces.begin.powershell"
+},
+{
+"c": "        ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "identity",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell variable.other.readwrite.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "=",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "[",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell punctuation.section.bracket.begin.powershell"
+},
+{
+"c": "Security.Principal.WindowsIdentity",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell storage.type.powershell"
+},
+{
+"c": "]",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell punctuation.section.bracket.end.powershell"
+},
+{
+"c": "::GetCurrent",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "(",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.group.begin.powershell"
+},
+{
+"c": ")",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.group.end.powershell"
+},
+{
+"c": "        ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "principal",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell variable.other.readwrite.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "=",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "New-Object",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell support.function.powershell"
+},
+{
+"c": " Security.Principal.WindowsPrincipal ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "-",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": "ArgumentList ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "identity",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell variable.other.readwrite.powershell"
+},
+{
+"c": "        ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "return",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell keyword.control.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "principal",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell variable.other.readwrite.powershell"
+},
+{
+"c": ".IsInRole",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell variable.other.readwrite.powershell variable.other.member.powershell"
+},
+{
+"c": "(",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.group.begin.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell"
+},
+{
+"c": "[",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.bracket.begin.powershell"
+},
+{
+"c": "Security.Principal.WindowsBuiltInRole",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell storage.type.powershell"
+},
+{
+"c": "]",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.bracket.end.powershell"
+},
+{
+"c": "::Administrator ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell"
+},
+{
+"c": ")",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.group.end.powershell"
+},
+{
+"c": "    ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "}",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell punctuation.section.braces.end.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "catch",
+"t": "source.powershell meta.scriptblock.powershell keyword.control.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "{",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell punctuation.section.braces.begin.powershell"
+},
+{
+"c": "        ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "throw",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell keyword.control.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "\"",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell string.quoted.double.powershell punctuation.definition.string.begin.powershell"
+},
+{
+"c": "Failed to determine if the current user has elevated privileges. The error was: '{0}'.",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell string.quoted.double.powershell"
+},
+{
+"c": "\"",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell string.quoted.double.powershell punctuation.definition.string.end.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "-f",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell keyword.operator.string-format.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell support.variable.automatic.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "_",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell support.variable.automatic.powershell"
+},
+{
+"c": "    ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "}",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell punctuation.section.braces.end.powershell"
+},
+{
+"c": "}",
+"t": "source.powershell meta.scriptblock.powershell punctuation.section.braces.end.powershell"
+},
+{
+"c": "function",
+"t": "source.powershell meta.function.powershell storage.type.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.function.powershell"
+},
+{
+"c": "Invoke-Environment",
+"t": "source.powershell meta.function.powershell entity.name.function.powershell"
+},
+{
+"c": "(",
+"t": "source.powershell meta.group.simple.subexpression.powershell punctuation.section.group.begin.powershell"
+},
+{
+"c": ")",
+"t": "source.powershell meta.group.simple.subexpression.powershell punctuation.section.group.end.powershell"
+},
+{
+"c": "{",
+"t": "source.powershell meta.scriptblock.powershell punctuation.section.braces.begin.powershell"
+},
+{
+"c": "    ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "param",
+"t": "source.powershell meta.scriptblock.powershell keyword.control.powershell"
+},
+{
+"c": "    ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "(",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.group.begin.powershell"
+},
+{
+"c": "        ",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell"
+},
+{
+"c": "[",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell meta.attribute.powershell punctuation.section.bracket.begin.powershell"
+},
+{
+"c": "Parameter",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell meta.attribute.powershell support.function.attribute.powershell"
+},
+{
+"c": "(",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell meta.attribute.powershell punctuation.section.group.begin.powershell"
+},
+{
+"c": "Mandatory",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell meta.attribute.powershell variable.parameter.attribute.powershell"
+},
+{
+"c": "=",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell meta.attribute.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": "1",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell meta.attribute.powershell constant.numeric.integer.powershell"
+},
+{
+"c": ")",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell meta.attribute.powershell punctuation.section.group.end.powershell"
+},
+{
+"c": "]",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell meta.attribute.powershell punctuation.section.bracket.end.powershell"
+},
+{
+"c": "[",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.bracket.begin.powershell"
+},
+{
+"c": "string",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell storage.type.powershell"
+},
+{
+"c": "]",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.bracket.end.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "Command",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell variable.other.readwrite.powershell"
+},
+{
+"c": "    ",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell"
+},
+{
+"c": ")",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.group.end.powershell"
+},
+{
+"c": "    ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "foreach",
+"t": "source.powershell meta.scriptblock.powershell keyword.control.powershell"
+},
+{
+"c": "(",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.group.begin.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell support.variable.automatic.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "_",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell support.variable.automatic.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell"
+},
+{
+"c": "in",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell keyword.control.powershell"
+},
+{
+"c": " cmd ",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell"
+},
+{
+"c": "/",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": "c ",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell"
+},
+{
+"c": "\"",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell string.quoted.double.powershell punctuation.definition.string.begin.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell string.quoted.double.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "Command",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell string.quoted.double.powershell variable.other.readwrite.powershell"
+},
+{
+"c": "  2>&1 & set",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell string.quoted.double.powershell"
+},
+{
+"c": "\"",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell string.quoted.double.powershell punctuation.definition.string.end.powershell"
+},
+{
+"c": ")",
+"t": "source.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.group.end.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "{",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell punctuation.section.braces.begin.powershell"
+},
+{
+"c": "        ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "if",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell keyword.control.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "(",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.group.begin.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell support.variable.automatic.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "_",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell support.variable.automatic.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell"
+},
+{
+"c": "-match",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell keyword.operator.comparison.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell"
+},
+{
+"c": "'",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell string.quoted.single.powershell punctuation.definition.string.begin.powershell"
+},
+{
+"c": "^([^=]+)=(.*)",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell string.quoted.single.powershell"
+},
+{
+"c": "'",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell string.quoted.single.powershell punctuation.definition.string.end.powershell"
+},
+{
+"c": ")",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.group.end.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "{",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell punctuation.section.braces.begin.powershell"
+},
+{
+"c": "            ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "[",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell punctuation.section.bracket.begin.powershell"
+},
+{
+"c": "System.Environment",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell storage.type.powershell"
+},
+{
+"c": "]",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell punctuation.section.bracket.end.powershell"
+},
+{
+"c": "::SetEnvironmentVariable",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "(",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.group.begin.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell support.variable.automatic.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "matches",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell support.variable.automatic.powershell"
+},
+{
+"c": "[",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.bracket.begin.powershell"
+},
+{
+"c": "1",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell constant.numeric.integer.powershell"
+},
+{
+"c": "]",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.bracket.end.powershell"
+},
+{
+"c": ",",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell keyword.operator.other.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell support.variable.automatic.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "matches",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell support.variable.automatic.powershell"
+},
+{
+"c": "[",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.bracket.begin.powershell"
+},
+{
+"c": "2",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell constant.numeric.integer.powershell"
+},
+{
+"c": "]",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.bracket.end.powershell"
+},
+{
+"c": ")",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.group.simple.subexpression.powershell punctuation.section.group.end.powershell"
+},
+{
+"c": "        ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "}",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell meta.scriptblock.powershell punctuation.section.braces.end.powershell"
+},
+{
+"c": "    ",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell"
+},
+{
+"c": "}",
+"t": "source.powershell meta.scriptblock.powershell meta.scriptblock.powershell punctuation.section.braces.end.powershell"
+},
+{
+"c": "}",
+"t": "source.powershell meta.scriptblock.powershell punctuation.section.braces.end.powershell"
+},
+{
+"c": "Write-Host",
+"t": "source.powershell support.function.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "-",
+"t": "source.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": "Object ",
+"t": "source.powershell"
+},
+{
+"c": "'",
+"t": "source.powershell string.quoted.single.powershell punctuation.definition.string.begin.powershell"
+},
+{
+"c": "Initializing Azure PowerShell environment...",
+"t": "source.powershell string.quoted.single.powershell"
+},
+{
+"c": "'",
+"t": "source.powershell string.quoted.single.powershell punctuation.definition.string.end.powershell"
+},
+{
+"c": ";",
+"t": "source.powershell punctuation.terminator.statement.powershell"
+},
+{
+"c": "#",
+"t": "source.powershell comment.line.powershell punctuation.definition.comment.powershell"
+},
+{
+"c": " PowerShell commands need elevation for dependencies installation and running tests",
+"t": "source.powershell comment.line.powershell"
+},
+{
+"c": "if",
+"t": "source.powershell keyword.control.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "(",
+"t": "source.powershell meta.group.simple.subexpression.powershell punctuation.section.group.begin.powershell"
+},
+{
+"c": "!",
+"t": "source.powershell meta.group.simple.subexpression.powershell keyword.operator.unary.powershell"
+},
+{
+"c": "(",
+"t": "source.powershell meta.group.simple.subexpression.powershell meta.group.simple.subexpression.powershell punctuation.section.group.begin.powershell"
+},
+{
+"c": "Test-IsAdmin",
+"t": "source.powershell meta.group.simple.subexpression.powershell meta.group.simple.subexpression.powershell support.function.powershell"
+},
+{
+"c": ")",
+"t": "source.powershell meta.group.simple.subexpression.powershell meta.group.simple.subexpression.powershell punctuation.section.group.end.powershell"
+},
+{
+"c": ")",
+"t": "source.powershell meta.group.simple.subexpression.powershell punctuation.section.group.end.powershell"
+},
+{
+"c": "{",
+"t": "source.powershell meta.scriptblock.powershell punctuation.section.braces.begin.powershell"
+},
+{
+"c": "    ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "Write-Host",
+"t": "source.powershell meta.scriptblock.powershell support.function.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "-",
+"t": "source.powershell meta.scriptblock.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": "Object ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "'",
+"t": "source.powershell meta.scriptblock.powershell string.quoted.single.powershell punctuation.definition.string.begin.powershell"
+},
+{
+"c": "Please launch command under administrator account. It is needed for environment setting up and unit test.",
+"t": "source.powershell meta.scriptblock.powershell string.quoted.single.powershell"
+},
+{
+"c": "'",
+"t": "source.powershell meta.scriptblock.powershell string.quoted.single.powershell punctuation.definition.string.end.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "-",
+"t": "source.powershell meta.scriptblock.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": "ForegroundColor Red",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": ";",
+"t": "source.powershell meta.scriptblock.powershell punctuation.terminator.statement.powershell"
+},
+{
+"c": "}",
+"t": "source.powershell meta.scriptblock.powershell punctuation.section.braces.end.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "env:",
+"t": "source.powershell variable.other.readwrite.powershell support.variable.drive.powershell"
+},
+{
+"c": "AzurePSRoot",
+"t": "source.powershell variable.other.readwrite.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "=",
+"t": "source.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "Split-Path",
+"t": "source.powershell support.function.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "-",
+"t": "source.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": "Parent ",
+"t": "source.powershell"
+},
+{
+"c": "-",
+"t": "source.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": "Path ",
+"t": "source.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "env:",
+"t": "source.powershell variable.other.readwrite.powershell support.variable.drive.powershell"
+},
+{
+"c": "AzurePSRoot",
+"t": "source.powershell variable.other.readwrite.powershell"
+},
+{
+"c": ";",
+"t": "source.powershell punctuation.terminator.statement.powershell"
+},
+{
+"c": "if",
+"t": "source.powershell keyword.control.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "(",
+"t": "source.powershell meta.group.simple.subexpression.powershell punctuation.section.group.begin.powershell"
+},
+{
+"c": "Test-Path",
+"t": "source.powershell meta.group.simple.subexpression.powershell support.function.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell meta.group.simple.subexpression.powershell"
+},
+{
+"c": "-",
+"t": "source.powershell meta.group.simple.subexpression.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": "Path ",
+"t": "source.powershell meta.group.simple.subexpression.powershell"
+},
+{
+"c": "\"",
+"t": "source.powershell meta.group.simple.subexpression.powershell string.quoted.double.powershell punctuation.definition.string.begin.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.group.simple.subexpression.powershell string.quoted.double.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "env:",
+"t": "source.powershell meta.group.simple.subexpression.powershell string.quoted.double.powershell variable.other.readwrite.powershell support.variable.drive.powershell"
+},
+{
+"c": "ADXSDKProgramFiles",
+"t": "source.powershell meta.group.simple.subexpression.powershell string.quoted.double.powershell variable.other.readwrite.powershell"
+},
+{
+"c": "\\Microsoft Visual Studio 12.0",
+"t": "source.powershell meta.group.simple.subexpression.powershell string.quoted.double.powershell"
+},
+{
+"c": "\"",
+"t": "source.powershell meta.group.simple.subexpression.powershell string.quoted.double.powershell punctuation.definition.string.end.powershell"
+},
+{
+"c": ")",
+"t": "source.powershell meta.group.simple.subexpression.powershell punctuation.section.group.end.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "{",
+"t": "source.powershell meta.scriptblock.powershell punctuation.section.braces.begin.powershell"
+},
+{
+"c": "    ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "vsVersion",
+"t": "source.powershell meta.scriptblock.powershell variable.other.readwrite.powershell"
+},
+{
+"c": "=",
+"t": "source.powershell meta.scriptblock.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": "\"",
+"t": "source.powershell meta.scriptblock.powershell string.quoted.double.powershell punctuation.definition.string.begin.powershell"
+},
+{
+"c": "12.0",
+"t": "source.powershell meta.scriptblock.powershell string.quoted.double.powershell"
+},
+{
+"c": "\"",
+"t": "source.powershell meta.scriptblock.powershell string.quoted.double.powershell punctuation.definition.string.end.powershell"
+},
+{
+"c": "}",
+"t": "source.powershell meta.scriptblock.powershell punctuation.section.braces.end.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "else",
+"t": "source.powershell keyword.control.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "{",
+"t": "source.powershell meta.scriptblock.powershell punctuation.section.braces.begin.powershell"
+},
+{
+"c": "    ",
+"t": "source.powershell meta.scriptblock.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell meta.scriptblock.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "vsVersion",
+"t": "source.powershell meta.scriptblock.powershell variable.other.readwrite.powershell"
+},
+{
+"c": "=",
+"t": "source.powershell meta.scriptblock.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": "\"",
+"t": "source.powershell meta.scriptblock.powershell string.quoted.double.powershell punctuation.definition.string.begin.powershell"
+},
+{
+"c": "11.0",
+"t": "source.powershell meta.scriptblock.powershell string.quoted.double.powershell"
+},
+{
+"c": "\"",
+"t": "source.powershell meta.scriptblock.powershell string.quoted.double.powershell punctuation.definition.string.end.powershell"
+},
+{
+"c": "}",
+"t": "source.powershell meta.scriptblock.powershell punctuation.section.braces.end.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "setVSEnv",
+"t": "source.powershell variable.other.readwrite.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "=",
+"t": "source.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "'",
+"t": "source.powershell string.quoted.single.powershell punctuation.definition.string.begin.powershell"
+},
+{
+"c": "\"{0}\\Microsoft Visual Studio {1}\\VC\\vcvarsall.bat\" x64",
+"t": "source.powershell string.quoted.single.powershell"
+},
+{
+"c": "'",
+"t": "source.powershell string.quoted.single.powershell punctuation.definition.string.end.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "-f",
+"t": "source.powershell keyword.operator.string-format.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "env:",
+"t": "source.powershell variable.other.readwrite.powershell support.variable.drive.powershell"
+},
+{
+"c": "ADXSDKProgramFiles",
+"t": "source.powershell variable.other.readwrite.powershell"
+},
+{
+"c": ",",
+"t": "source.powershell keyword.operator.other.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "vsVersion",
+"t": "source.powershell variable.other.readwrite.powershell"
+},
+{
+"c": ";",
+"t": "source.powershell punctuation.terminator.statement.powershell"
+},
+{
+"c": "Invoke-Environment",
+"t": "source.powershell support.function.powershell"
+},
+{
+"c": " ",
+"t": "source.powershell"
+},
+{
+"c": "-",
+"t": "source.powershell keyword.operator.assignment.powershell"
+},
+{
+"c": "Command ",
+"t": "source.powershell"
+},
+{
+"c": "$",
+"t": "source.powershell variable.other.readwrite.powershell punctuation.definition.variable.powershell"
+},
+{
+"c": "setVSEnv",
+"t": "source.powershell variable.other.readwrite.powershell"
+},
+{
+"c": ";",
+"t": "source.powershell punctuation.terminator.statement.powershell"
+}
+]

@@ -1,0 +1,1018 @@
+[
+{
+"c": "/*",
+"t": "source.c comment.block.c punctuation.definition.comment.begin.c"
+},
+{
+"c": " C Program to find roots of a quadratic equation when coefficients are entered by user. ",
+"t": "source.c comment.block.c"
+},
+{
+"c": "*/",
+"t": "source.c comment.block.c punctuation.definition.comment.end.c"
+},
+{
+"c": "/*",
+"t": "source.c comment.block.c punctuation.definition.comment.begin.c"
+},
+{
+"c": " Library function sqrt() computes the square root. ",
+"t": "source.c comment.block.c"
+},
+{
+"c": "*/",
+"t": "source.c comment.block.c punctuation.definition.comment.end.c"
+},
+{
+"c": "#",
+"t": "source.c meta.preprocessor.include.c keyword.control.directive.include.c punctuation.definition.directive.c"
+},
+{
+"c": "include",
+"t": "source.c meta.preprocessor.include.c keyword.control.directive.include.c"
+},
+{
+"c": " ",
+"t": "source.c meta.preprocessor.include.c"
+},
+{
+"c": "<",
+"t": "source.c meta.preprocessor.include.c string.quoted.other.lt-gt.include.c punctuation.definition.string.begin.c"
+},
+{
+"c": "stdio.h",
+"t": "source.c meta.preprocessor.include.c string.quoted.other.lt-gt.include.c"
+},
+{
+"c": ">",
+"t": "source.c meta.preprocessor.include.c string.quoted.other.lt-gt.include.c punctuation.definition.string.end.c"
+},
+{
+"c": "#",
+"t": "source.c meta.preprocessor.include.c keyword.control.directive.include.c punctuation.definition.directive.c"
+},
+{
+"c": "include",
+"t": "source.c meta.preprocessor.include.c keyword.control.directive.include.c"
+},
+{
+"c": " ",
+"t": "source.c meta.preprocessor.include.c"
+},
+{
+"c": "<",
+"t": "source.c meta.preprocessor.include.c string.quoted.other.lt-gt.include.c punctuation.definition.string.begin.c"
+},
+{
+"c": "math.h",
+"t": "source.c meta.preprocessor.include.c string.quoted.other.lt-gt.include.c"
+},
+{
+"c": ">",
+"t": "source.c meta.preprocessor.include.c string.quoted.other.lt-gt.include.c punctuation.definition.string.end.c"
+},
+{
+"c": " ",
+"t": "source.c meta.preprocessor.include.c"
+},
+{
+"c": "/*",
+"t": "source.c comment.block.c punctuation.definition.comment.begin.c"
+},
+{
+"c": " This is needed to use sqrt() function.",
+"t": "source.c comment.block.c"
+},
+{
+"c": "*/",
+"t": "source.c comment.block.c punctuation.definition.comment.end.c"
+},
+{
+"c": "int",
+"t": "source.c storage.type.built-in.primitive.c"
+},
+{
+"c": " ",
+"t": "source.c"
+},
+{
+"c": "main",
+"t": "source.c meta.function.c meta.function.definition.parameters.c entity.name.function.c"
+},
+{
+"c": "(",
+"t": "source.c meta.function.c meta.function.definition.parameters.c punctuation.section.parameters.begin.bracket.round.c"
+},
+{
+"c": ")",
+"t": "source.c meta.function.c meta.function.definition.parameters.c punctuation.section.parameters.end.bracket.round.c"
+},
+{
+"c": "{",
+"t": "source.c meta.block.c punctuation.section.block.begin.bracket.curly.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "float",
+"t": "source.c meta.block.c storage.type.built-in.primitive.c"
+},
+{
+"c": " a",
+"t": "source.c meta.block.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c punctuation.separator.delimiter.c"
+},
+{
+"c": " b",
+"t": "source.c meta.block.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c punctuation.separator.delimiter.c"
+},
+{
+"c": " c",
+"t": "source.c meta.block.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c punctuation.separator.delimiter.c"
+},
+{
+"c": " determinant",
+"t": "source.c meta.block.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c punctuation.separator.delimiter.c"
+},
+{
+"c": " r1",
+"t": "source.c meta.block.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c punctuation.separator.delimiter.c"
+},
+{
+"c": "r2",
+"t": "source.c meta.block.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c punctuation.separator.delimiter.c"
+},
+{
+"c": " real",
+"t": "source.c meta.block.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c punctuation.separator.delimiter.c"
+},
+{
+"c": " imag",
+"t": "source.c meta.block.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "printf",
+"t": "source.c meta.block.c meta.function-call.c entity.name.function.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.function-call.c punctuation.section.arguments.begin.bracket.round.c"
+},
+{
+"c": "\"",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c punctuation.definition.string.begin.c"
+},
+{
+"c": "Enter coefficients a, b and c: ",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c"
+},
+{
+"c": "\"",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c punctuation.definition.string.end.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.function-call.c punctuation.section.arguments.end.bracket.round.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "scanf",
+"t": "source.c meta.block.c meta.function-call.c entity.name.function.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.function-call.c punctuation.section.arguments.begin.bracket.round.c"
+},
+{
+"c": "\"",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c punctuation.definition.string.begin.c"
+},
+{
+"c": "%f%f%f",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c constant.other.placeholder.c"
+},
+{
+"c": "\"",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c punctuation.definition.string.end.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c meta.function-call.c punctuation.separator.delimiter.c"
+},
+{
+"c": "&",
+"t": "source.c meta.block.c meta.function-call.c keyword.operator.c"
+},
+{
+"c": "a",
+"t": "source.c meta.block.c meta.function-call.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c meta.function-call.c punctuation.separator.delimiter.c"
+},
+{
+"c": "&",
+"t": "source.c meta.block.c meta.function-call.c keyword.operator.c"
+},
+{
+"c": "b",
+"t": "source.c meta.block.c meta.function-call.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c meta.function-call.c punctuation.separator.delimiter.c"
+},
+{
+"c": "&",
+"t": "source.c meta.block.c meta.function-call.c keyword.operator.c"
+},
+{
+"c": "c",
+"t": "source.c meta.block.c meta.function-call.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.function-call.c punctuation.section.arguments.end.bracket.round.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "  determinant",
+"t": "source.c meta.block.c"
+},
+{
+"c": "=",
+"t": "source.c meta.block.c keyword.operator.assignment.c"
+},
+{
+"c": "b",
+"t": "source.c meta.block.c"
+},
+{
+"c": "*",
+"t": "source.c meta.block.c keyword.operator.c"
+},
+{
+"c": "b",
+"t": "source.c meta.block.c"
+},
+{
+"c": "-",
+"t": "source.c meta.block.c keyword.operator.c"
+},
+{
+"c": "4",
+"t": "source.c meta.block.c constant.numeric.decimal.c"
+},
+{
+"c": "*",
+"t": "source.c meta.block.c keyword.operator.c"
+},
+{
+"c": "a",
+"t": "source.c meta.block.c"
+},
+{
+"c": "*",
+"t": "source.c meta.block.c keyword.operator.c"
+},
+{
+"c": "c",
+"t": "source.c meta.block.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "if",
+"t": "source.c meta.block.c keyword.control.c"
+},
+{
+"c": " ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.begin.bracket.round.c"
+},
+{
+"c": "determinant",
+"t": "source.c meta.block.c meta.parens.block.c"
+},
+{
+"c": ">",
+"t": "source.c meta.block.c meta.parens.block.c keyword.operator.comparison.c"
+},
+{
+"c": "0",
+"t": "source.c meta.block.c meta.parens.block.c constant.numeric.decimal.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.end.bracket.round.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "{",
+"t": "source.c meta.block.c punctuation.section.block.begin.bracket.curly.c"
+},
+{
+"c": "      r1",
+"t": "source.c meta.block.c"
+},
+{
+"c": "=",
+"t": "source.c meta.block.c keyword.operator.assignment.c"
+},
+{
+"c": " ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.begin.bracket.round.c"
+},
+{
+"c": "-",
+"t": "source.c meta.block.c meta.parens.block.c keyword.operator.c"
+},
+{
+"c": "b",
+"t": "source.c meta.block.c meta.parens.block.c"
+},
+{
+"c": "+",
+"t": "source.c meta.block.c meta.parens.block.c keyword.operator.c"
+},
+{
+"c": "sqrt",
+"t": "source.c meta.block.c meta.parens.block.c meta.function-call.c entity.name.function.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.parens.block.c meta.function-call.c punctuation.section.arguments.begin.bracket.round.c"
+},
+{
+"c": "determinant",
+"t": "source.c meta.block.c meta.parens.block.c meta.function-call.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.parens.block.c meta.function-call.c punctuation.section.arguments.end.bracket.round.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.end.bracket.round.c"
+},
+{
+"c": "/",
+"t": "source.c meta.block.c keyword.operator.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.begin.bracket.round.c"
+},
+{
+"c": "2",
+"t": "source.c meta.block.c meta.parens.block.c constant.numeric.decimal.c"
+},
+{
+"c": "*",
+"t": "source.c meta.block.c meta.parens.block.c keyword.operator.c"
+},
+{
+"c": "a",
+"t": "source.c meta.block.c meta.parens.block.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.end.bracket.round.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "      r2",
+"t": "source.c meta.block.c"
+},
+{
+"c": "=",
+"t": "source.c meta.block.c keyword.operator.assignment.c"
+},
+{
+"c": " ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.begin.bracket.round.c"
+},
+{
+"c": "-",
+"t": "source.c meta.block.c meta.parens.block.c keyword.operator.c"
+},
+{
+"c": "b",
+"t": "source.c meta.block.c meta.parens.block.c"
+},
+{
+"c": "-",
+"t": "source.c meta.block.c meta.parens.block.c keyword.operator.c"
+},
+{
+"c": "sqrt",
+"t": "source.c meta.block.c meta.parens.block.c meta.function-call.c entity.name.function.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.parens.block.c meta.function-call.c punctuation.section.arguments.begin.bracket.round.c"
+},
+{
+"c": "determinant",
+"t": "source.c meta.block.c meta.parens.block.c meta.function-call.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.parens.block.c meta.function-call.c punctuation.section.arguments.end.bracket.round.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.end.bracket.round.c"
+},
+{
+"c": "/",
+"t": "source.c meta.block.c keyword.operator.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.begin.bracket.round.c"
+},
+{
+"c": "2",
+"t": "source.c meta.block.c meta.parens.block.c constant.numeric.decimal.c"
+},
+{
+"c": "*",
+"t": "source.c meta.block.c meta.parens.block.c keyword.operator.c"
+},
+{
+"c": "a",
+"t": "source.c meta.block.c meta.parens.block.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.end.bracket.round.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "      ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "printf",
+"t": "source.c meta.block.c meta.function-call.c entity.name.function.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.function-call.c punctuation.section.arguments.begin.bracket.round.c"
+},
+{
+"c": "\"",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c punctuation.definition.string.begin.c"
+},
+{
+"c": "Roots are: ",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c"
+},
+{
+"c": "%.2f",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c constant.other.placeholder.c"
+},
+{
+"c": " and ",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c"
+},
+{
+"c": "%.2f",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c constant.other.placeholder.c"
+},
+{
+"c": "\"",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c punctuation.definition.string.end.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c meta.function-call.c punctuation.separator.delimiter.c"
+},
+{
+"c": "r1 ",
+"t": "source.c meta.block.c meta.function-call.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c meta.function-call.c punctuation.separator.delimiter.c"
+},
+{
+"c": " r2",
+"t": "source.c meta.block.c meta.function-call.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.function-call.c punctuation.section.arguments.end.bracket.round.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "}",
+"t": "source.c meta.block.c punctuation.section.block.end.bracket.curly.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "else",
+"t": "source.c meta.block.c keyword.control.c"
+},
+{
+"c": " ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "if",
+"t": "source.c meta.block.c keyword.control.c"
+},
+{
+"c": " ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.begin.bracket.round.c"
+},
+{
+"c": "determinant",
+"t": "source.c meta.block.c meta.parens.block.c"
+},
+{
+"c": "==",
+"t": "source.c meta.block.c meta.parens.block.c keyword.operator.comparison.c"
+},
+{
+"c": "0",
+"t": "source.c meta.block.c meta.parens.block.c constant.numeric.decimal.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.end.bracket.round.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "{",
+"t": "source.c meta.block.c punctuation.section.block.begin.bracket.curly.c"
+},
+{
+"c": "    r1 ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "=",
+"t": "source.c meta.block.c keyword.operator.assignment.c"
+},
+{
+"c": " r2 ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "=",
+"t": "source.c meta.block.c keyword.operator.assignment.c"
+},
+{
+"c": " ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "-",
+"t": "source.c meta.block.c keyword.operator.c"
+},
+{
+"c": "b",
+"t": "source.c meta.block.c"
+},
+{
+"c": "/",
+"t": "source.c meta.block.c keyword.operator.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.begin.bracket.round.c"
+},
+{
+"c": "2",
+"t": "source.c meta.block.c meta.parens.block.c constant.numeric.decimal.c"
+},
+{
+"c": "*",
+"t": "source.c meta.block.c meta.parens.block.c keyword.operator.c"
+},
+{
+"c": "a",
+"t": "source.c meta.block.c meta.parens.block.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.end.bracket.round.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "    ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "printf",
+"t": "source.c meta.block.c meta.function-call.c entity.name.function.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.function-call.c punctuation.section.arguments.begin.bracket.round.c"
+},
+{
+"c": "\"",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c punctuation.definition.string.begin.c"
+},
+{
+"c": "Roots are: ",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c"
+},
+{
+"c": "%.2f",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c constant.other.placeholder.c"
+},
+{
+"c": " and ",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c"
+},
+{
+"c": "%.2f",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c constant.other.placeholder.c"
+},
+{
+"c": "\"",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c punctuation.definition.string.end.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c meta.function-call.c punctuation.separator.delimiter.c"
+},
+{
+"c": " r1",
+"t": "source.c meta.block.c meta.function-call.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c meta.function-call.c punctuation.separator.delimiter.c"
+},
+{
+"c": " r2",
+"t": "source.c meta.block.c meta.function-call.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.function-call.c punctuation.section.arguments.end.bracket.round.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "}",
+"t": "source.c meta.block.c punctuation.section.block.end.bracket.curly.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "else",
+"t": "source.c meta.block.c keyword.control.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "{",
+"t": "source.c meta.block.c punctuation.section.block.begin.bracket.curly.c"
+},
+{
+"c": "    real",
+"t": "source.c meta.block.c"
+},
+{
+"c": "=",
+"t": "source.c meta.block.c keyword.operator.assignment.c"
+},
+{
+"c": " ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "-",
+"t": "source.c meta.block.c keyword.operator.c"
+},
+{
+"c": "b",
+"t": "source.c meta.block.c"
+},
+{
+"c": "/",
+"t": "source.c meta.block.c keyword.operator.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.begin.bracket.round.c"
+},
+{
+"c": "2",
+"t": "source.c meta.block.c meta.parens.block.c constant.numeric.decimal.c"
+},
+{
+"c": "*",
+"t": "source.c meta.block.c meta.parens.block.c keyword.operator.c"
+},
+{
+"c": "a",
+"t": "source.c meta.block.c meta.parens.block.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.end.bracket.round.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "    imag ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "=",
+"t": "source.c meta.block.c keyword.operator.assignment.c"
+},
+{
+"c": " ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "sqrt",
+"t": "source.c meta.block.c meta.function-call.c entity.name.function.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.function-call.c punctuation.section.arguments.begin.bracket.round.c"
+},
+{
+"c": "-",
+"t": "source.c meta.block.c meta.function-call.c keyword.operator.c"
+},
+{
+"c": "determinant",
+"t": "source.c meta.block.c meta.function-call.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.function-call.c punctuation.section.arguments.end.bracket.round.c"
+},
+{
+"c": "/",
+"t": "source.c meta.block.c keyword.operator.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.begin.bracket.round.c"
+},
+{
+"c": "2",
+"t": "source.c meta.block.c meta.parens.block.c constant.numeric.decimal.c"
+},
+{
+"c": "*",
+"t": "source.c meta.block.c meta.parens.block.c keyword.operator.c"
+},
+{
+"c": "a",
+"t": "source.c meta.block.c meta.parens.block.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.parens.block.c punctuation.section.parens.end.bracket.round.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "    ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "printf",
+"t": "source.c meta.block.c meta.function-call.c entity.name.function.c"
+},
+{
+"c": "(",
+"t": "source.c meta.block.c meta.function-call.c punctuation.section.arguments.begin.bracket.round.c"
+},
+{
+"c": "\"",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c punctuation.definition.string.begin.c"
+},
+{
+"c": "Roots are: ",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c"
+},
+{
+"c": "%.2f",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c constant.other.placeholder.c"
+},
+{
+"c": "+",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c"
+},
+{
+"c": "%.2f",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c constant.other.placeholder.c"
+},
+{
+"c": "i and ",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c"
+},
+{
+"c": "%.2f",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c constant.other.placeholder.c"
+},
+{
+"c": "-",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c"
+},
+{
+"c": "%.2f",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c constant.other.placeholder.c"
+},
+{
+"c": "i",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c"
+},
+{
+"c": "\"",
+"t": "source.c meta.block.c meta.function-call.c string.quoted.double.c punctuation.definition.string.end.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c meta.function-call.c punctuation.separator.delimiter.c"
+},
+{
+"c": " real",
+"t": "source.c meta.block.c meta.function-call.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c meta.function-call.c punctuation.separator.delimiter.c"
+},
+{
+"c": " imag",
+"t": "source.c meta.block.c meta.function-call.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c meta.function-call.c punctuation.separator.delimiter.c"
+},
+{
+"c": " real",
+"t": "source.c meta.block.c meta.function-call.c"
+},
+{
+"c": ",",
+"t": "source.c meta.block.c meta.function-call.c punctuation.separator.delimiter.c"
+},
+{
+"c": " imag",
+"t": "source.c meta.block.c meta.function-call.c"
+},
+{
+"c": ")",
+"t": "source.c meta.block.c meta.function-call.c punctuation.section.arguments.end.bracket.round.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "}",
+"t": "source.c meta.block.c punctuation.section.block.end.bracket.curly.c"
+},
+{
+"c": "  ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "return",
+"t": "source.c meta.block.c keyword.control.c"
+},
+{
+"c": " ",
+"t": "source.c meta.block.c"
+},
+{
+"c": "0",
+"t": "source.c meta.block.c constant.numeric.decimal.c"
+},
+{
+"c": ";",
+"t": "source.c meta.block.c punctuation.terminator.statement.c"
+},
+{
+"c": "}",
+"t": "source.c meta.block.c punctuation.section.block.end.bracket.curly.c"
+}
+]

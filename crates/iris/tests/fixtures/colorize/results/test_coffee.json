@@ -1,0 +1,586 @@
+[
+{
+"c": "\"\"\"",
+"t": "source.coffee string.quoted.double.heredoc.coffee punctuation.definition.string.begin.coffee"
+},
+{
+"c": "A CoffeeScript sample.",
+"t": "source.coffee string.quoted.double.heredoc.coffee"
+},
+{
+"c": "\"\"\"",
+"t": "source.coffee string.quoted.double.heredoc.coffee punctuation.definition.string.end.coffee"
+},
+{
+"c": "class",
+"t": "source.coffee meta.class.coffee storage.type.class.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.class.coffee"
+},
+{
+"c": "Vehicle",
+"t": "source.coffee meta.class.coffee entity.name.type.class.coffee"
+},
+{
+"c": "  ",
+"t": "source.coffee"
+},
+{
+"c": "constructor",
+"t": "source.coffee meta.function.coffee entity.name.function.coffee"
+},
+{
+"c": ":",
+"t": "source.coffee meta.function.coffee keyword.operator.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.function.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee meta.function.coffee meta.parameters.coffee punctuation.definition.parameters.begin.bracket.round.coffee"
+},
+{
+"c": "@name",
+"t": "source.coffee meta.function.coffee meta.parameters.coffee variable.parameter.function.readwrite.instance.coffee"
+},
+{
+"c": ")",
+"t": "source.coffee meta.function.coffee meta.parameters.coffee punctuation.definition.parameters.end.bracket.round.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.function.coffee"
+},
+{
+"c": "=>",
+"t": "source.coffee meta.function.coffee storage.type.function.coffee"
+},
+{
+"c": "  ",
+"t": "source.coffee"
+},
+{
+"c": "drive",
+"t": "source.coffee meta.function.coffee entity.name.function.coffee"
+},
+{
+"c": ":",
+"t": "source.coffee meta.function.coffee keyword.operator.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.function.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee meta.function.coffee meta.parameters.coffee punctuation.definition.parameters.begin.bracket.round.coffee"
+},
+{
+"c": ")",
+"t": "source.coffee meta.function.coffee meta.parameters.coffee punctuation.definition.parameters.end.bracket.round.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.function.coffee"
+},
+{
+"c": "=>",
+"t": "source.coffee meta.function.coffee storage.type.function.coffee"
+},
+{
+"c": "    ",
+"t": "source.coffee"
+},
+{
+"c": "alert",
+"t": "source.coffee meta.function-call.coffee entity.name.function.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.function-call.coffee"
+},
+{
+"c": "\"",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee string.quoted.double.coffee punctuation.definition.string.begin.coffee"
+},
+{
+"c": "Drive ",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee string.quoted.double.coffee"
+},
+{
+"c": "#{",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee string.quoted.double.coffee source.coffee.embedded.source punctuation.section.embedded.coffee"
+},
+{
+"c": "@name",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee string.quoted.double.coffee source.coffee.embedded.source variable.other.readwrite.instance.coffee"
+},
+{
+"c": "}",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee string.quoted.double.coffee source.coffee.embedded.source punctuation.section.embedded.coffee"
+},
+{
+"c": "\"",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee string.quoted.double.coffee punctuation.definition.string.end.coffee"
+},
+{
+"c": "class",
+"t": "source.coffee meta.class.coffee storage.type.class.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.class.coffee"
+},
+{
+"c": "Car",
+"t": "source.coffee meta.class.coffee entity.name.type.class.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.class.coffee"
+},
+{
+"c": "extends",
+"t": "source.coffee meta.class.coffee keyword.control.inheritance.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.class.coffee"
+},
+{
+"c": "Vehicle",
+"t": "source.coffee meta.class.coffee entity.other.inherited-class.coffee"
+},
+{
+"c": "  ",
+"t": "source.coffee"
+},
+{
+"c": "drive",
+"t": "source.coffee meta.function.coffee entity.name.function.coffee"
+},
+{
+"c": ":",
+"t": "source.coffee meta.function.coffee keyword.operator.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.function.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee meta.function.coffee meta.parameters.coffee punctuation.definition.parameters.begin.bracket.round.coffee"
+},
+{
+"c": ")",
+"t": "source.coffee meta.function.coffee meta.parameters.coffee punctuation.definition.parameters.end.bracket.round.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.function.coffee"
+},
+{
+"c": "=>",
+"t": "source.coffee meta.function.coffee storage.type.function.coffee"
+},
+{
+"c": "    ",
+"t": "source.coffee"
+},
+{
+"c": "alert",
+"t": "source.coffee meta.function-call.coffee entity.name.function.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.function-call.coffee"
+},
+{
+"c": "\"",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee string.quoted.double.coffee punctuation.definition.string.begin.coffee"
+},
+{
+"c": "Driving ",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee string.quoted.double.coffee"
+},
+{
+"c": "#{",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee string.quoted.double.coffee source.coffee.embedded.source punctuation.section.embedded.coffee"
+},
+{
+"c": "@name",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee string.quoted.double.coffee source.coffee.embedded.source variable.other.readwrite.instance.coffee"
+},
+{
+"c": "}",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee string.quoted.double.coffee source.coffee.embedded.source punctuation.section.embedded.coffee"
+},
+{
+"c": "\"",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee string.quoted.double.coffee punctuation.definition.string.end.coffee"
+},
+{
+"c": "c",
+"t": "source.coffee variable.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "=",
+"t": "source.coffee keyword.operator.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "new",
+"t": "source.coffee meta.class.instance.constructor.coffee keyword.operator.new.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.class.instance.constructor.coffee"
+},
+{
+"c": "Car",
+"t": "source.coffee meta.class.instance.constructor.coffee entity.name.type.instance.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "\"",
+"t": "source.coffee string.quoted.double.coffee punctuation.definition.string.begin.coffee"
+},
+{
+"c": "Volvo",
+"t": "source.coffee string.quoted.double.coffee"
+},
+{
+"c": "\"",
+"t": "source.coffee string.quoted.double.coffee punctuation.definition.string.end.coffee"
+},
+{
+"c": "while",
+"t": "source.coffee keyword.control.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "onTheRoad",
+"t": "source.coffee meta.function-call.coffee entity.name.function.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee punctuation.definition.arguments.begin.bracket.round.coffee"
+},
+{
+"c": ")",
+"t": "source.coffee meta.function-call.coffee meta.arguments.coffee punctuation.definition.arguments.end.bracket.round.coffee"
+},
+{
+"c": "  ",
+"t": "source.coffee"
+},
+{
+"c": "c",
+"t": "source.coffee variable.other.object.coffee"
+},
+{
+"c": ".",
+"t": "source.coffee meta.method-call.coffee punctuation.separator.method.period.coffee"
+},
+{
+"c": "drive",
+"t": "source.coffee meta.method-call.coffee entity.name.function.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee meta.method-call.coffee meta.arguments.coffee punctuation.definition.arguments.begin.bracket.round.coffee"
+},
+{
+"c": ")",
+"t": "source.coffee meta.method-call.coffee meta.arguments.coffee punctuation.definition.arguments.end.bracket.round.coffee"
+},
+{
+"c": "vehicles",
+"t": "source.coffee variable.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "=",
+"t": "source.coffee keyword.operator.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee meta.brace.round.coffee"
+},
+{
+"c": "new",
+"t": "source.coffee meta.class.instance.constructor.coffee keyword.operator.new.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.class.instance.constructor.coffee"
+},
+{
+"c": "Car",
+"t": "source.coffee meta.class.instance.constructor.coffee entity.name.type.instance.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "for",
+"t": "source.coffee keyword.control.coffee"
+},
+{
+"c": " i ",
+"t": "source.coffee"
+},
+{
+"c": "in",
+"t": "source.coffee keyword.control.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "[",
+"t": "source.coffee punctuation.definition.array.begin.bracket.square.coffee"
+},
+{
+"c": "1",
+"t": "source.coffee constant.numeric.decimal.coffee"
+},
+{
+"c": "..",
+"t": "source.coffee keyword.operator.slice.inclusive.coffee"
+},
+{
+"c": "100",
+"t": "source.coffee constant.numeric.decimal.coffee"
+},
+{
+"c": "]",
+"t": "source.coffee punctuation.definition.array.end.bracket.square.coffee"
+},
+{
+"c": ")",
+"t": "source.coffee meta.brace.round.coffee"
+},
+{
+"c": "startRace",
+"t": "source.coffee meta.function.coffee entity.name.function.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.function.coffee"
+},
+{
+"c": "=",
+"t": "source.coffee meta.function.coffee keyword.operator.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.function.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee meta.function.coffee meta.parameters.coffee punctuation.definition.parameters.begin.bracket.round.coffee"
+},
+{
+"c": "vehicles",
+"t": "source.coffee meta.function.coffee meta.parameters.coffee variable.parameter.function.coffee"
+},
+{
+"c": ")",
+"t": "source.coffee meta.function.coffee meta.parameters.coffee punctuation.definition.parameters.end.bracket.round.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee meta.function.coffee"
+},
+{
+"c": "->",
+"t": "source.coffee meta.function.coffee storage.type.function.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "[",
+"t": "source.coffee punctuation.definition.array.begin.bracket.square.coffee"
+},
+{
+"c": "vehicle",
+"t": "source.coffee variable.other.object.coffee"
+},
+{
+"c": ".",
+"t": "source.coffee meta.method-call.coffee punctuation.separator.method.period.coffee"
+},
+{
+"c": "drive",
+"t": "source.coffee meta.method-call.coffee entity.name.function.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee meta.method-call.coffee meta.arguments.coffee punctuation.definition.arguments.begin.bracket.round.coffee"
+},
+{
+"c": ")",
+"t": "source.coffee meta.method-call.coffee meta.arguments.coffee punctuation.definition.arguments.end.bracket.round.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "for",
+"t": "source.coffee keyword.control.coffee"
+},
+{
+"c": " vehicle ",
+"t": "source.coffee"
+},
+{
+"c": "in",
+"t": "source.coffee keyword.control.coffee"
+},
+{
+"c": " vehicles",
+"t": "source.coffee"
+},
+{
+"c": "]",
+"t": "source.coffee punctuation.definition.array.end.bracket.square.coffee"
+},
+{
+"c": "fancyRegExp",
+"t": "source.coffee variable.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "=",
+"t": "source.coffee keyword.operator.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "///",
+"t": "source.coffee string.regexp.multiline.coffee punctuation.definition.string.begin.coffee"
+},
+{
+"c": "\t",
+"t": "source.coffee string.regexp.multiline.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee string.regexp.multiline.coffee meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "\\d",
+"t": "source.coffee string.regexp.multiline.coffee meta.group.regexp constant.character.character-class.regexp"
+},
+{
+"c": "+",
+"t": "source.coffee string.regexp.multiline.coffee meta.group.regexp keyword.operator.quantifier.regexp"
+},
+{
+"c": ")",
+"t": "source.coffee string.regexp.multiline.coffee meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "\t",
+"t": "source.coffee string.regexp.multiline.coffee"
+},
+{
+"c": "#",
+"t": "source.coffee string.regexp.multiline.coffee comment.line.number-sign.coffee punctuation.definition.comment.coffee"
+},
+{
+"c": " numbers",
+"t": "source.coffee string.regexp.multiline.coffee comment.line.number-sign.coffee"
+},
+{
+"c": "\t",
+"t": "source.coffee string.regexp.multiline.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee string.regexp.multiline.coffee meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "\\w",
+"t": "source.coffee string.regexp.multiline.coffee meta.group.regexp constant.character.character-class.regexp"
+},
+{
+"c": "*",
+"t": "source.coffee string.regexp.multiline.coffee meta.group.regexp keyword.operator.quantifier.regexp"
+},
+{
+"c": ")",
+"t": "source.coffee string.regexp.multiline.coffee meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "\t",
+"t": "source.coffee string.regexp.multiline.coffee"
+},
+{
+"c": "#",
+"t": "source.coffee string.regexp.multiline.coffee comment.line.number-sign.coffee punctuation.definition.comment.coffee"
+},
+{
+"c": " letters",
+"t": "source.coffee string.regexp.multiline.coffee comment.line.number-sign.coffee"
+},
+{
+"c": "\t",
+"t": "source.coffee string.regexp.multiline.coffee"
+},
+{
+"c": "$",
+"t": "source.coffee string.regexp.multiline.coffee keyword.control.anchor.regexp"
+},
+{
+"c": "\t\t",
+"t": "source.coffee string.regexp.multiline.coffee"
+},
+{
+"c": "#",
+"t": "source.coffee string.regexp.multiline.coffee comment.line.number-sign.coffee punctuation.definition.comment.coffee"
+},
+{
+"c": " the end",
+"t": "source.coffee string.regexp.multiline.coffee comment.line.number-sign.coffee"
+},
+{
+"c": "///",
+"t": "source.coffee string.regexp.multiline.coffee punctuation.definition.string.end.coffee"
+}
+]

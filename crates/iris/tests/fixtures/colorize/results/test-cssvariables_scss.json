@@ -1,0 +1,202 @@
+[
+{
+"c": ":",
+"t": "source.css.scss entity.other.attribute-name.pseudo-class.css punctuation.definition.entity.css"
+},
+{
+"c": "root",
+"t": "source.css.scss entity.other.attribute-name.pseudo-class.css"
+},
+{
+"c": " ",
+"t": "source.css.scss"
+},
+{
+"c": "{",
+"t": "source.css.scss meta.property-list.scss punctuation.section.property-list.begin.bracket.curly.scss"
+},
+{
+"c": "    ",
+"t": "source.css.scss meta.property-list.scss"
+},
+{
+"c": "--spacing-unit",
+"t": "source.css.scss meta.property-list.scss variable.scss"
+},
+{
+"c": ":",
+"t": "source.css.scss meta.property-list.scss punctuation.separator.key-value.scss"
+},
+{
+"c": " ",
+"t": "source.css.scss meta.property-list.scss"
+},
+{
+"c": "6",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": ";",
+"t": "source.css.scss meta.property-list.scss punctuation.terminator.rule.scss"
+},
+{
+"c": "    ",
+"t": "source.css.scss meta.property-list.scss"
+},
+{
+"c": "--cell-padding",
+"t": "source.css.scss meta.property-list.scss variable.scss"
+},
+{
+"c": ":",
+"t": "source.css.scss meta.property-list.scss punctuation.separator.key-value.scss"
+},
+{
+"c": " ",
+"t": "source.css.scss meta.property-list.scss"
+},
+{
+"c": "(",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss punctuation.definition.begin.bracket.round.scss"
+},
+{
+"c": "4",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss constant.numeric.css"
+},
+{
+"c": " ",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss"
+},
+{
+"c": "*",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss keyword.operator.css"
+},
+{
+"c": " ",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss"
+},
+{
+"c": "var",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss support.function.misc.scss"
+},
+{
+"c": "(",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss punctuation.section.function.scss"
+},
+{
+"c": "--spacing-unit",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss variable.scss"
+},
+{
+"c": ")",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss punctuation.section.function.scss"
+},
+{
+"c": ")",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss punctuation.definition.end.bracket.round.scss"
+},
+{
+"c": ";",
+"t": "source.css.scss meta.property-list.scss punctuation.terminator.rule.scss"
+},
+{
+"c": "}",
+"t": "source.css.scss meta.property-list.scss punctuation.section.property-list.end.bracket.curly.scss"
+},
+{
+"c": "body",
+"t": "source.css.scss entity.name.tag.css"
+},
+{
+"c": " ",
+"t": "source.css.scss"
+},
+{
+"c": "{",
+"t": "source.css.scss meta.property-list.scss punctuation.section.property-list.begin.bracket.curly.scss"
+},
+{
+"c": "    ",
+"t": "source.css.scss meta.property-list.scss"
+},
+{
+"c": "padding-left",
+"t": "source.css.scss meta.property-list.scss meta.property-name.scss meta.property-name.css support.type.property-name.css"
+},
+{
+"c": ":",
+"t": "source.css.scss meta.property-list.scss punctuation.separator.key-value.scss"
+},
+{
+"c": " ",
+"t": "source.css.scss meta.property-list.scss"
+},
+{
+"c": "calc",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss support.function.misc.scss"
+},
+{
+"c": "(",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss punctuation.section.function.scss"
+},
+{
+"c": "4",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss constant.numeric.css"
+},
+{
+"c": " ",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss"
+},
+{
+"c": "*",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss keyword.operator.css"
+},
+{
+"c": " ",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss"
+},
+{
+"c": "var",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss support.function.misc.scss"
+},
+{
+"c": "(",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss punctuation.section.function.scss"
+},
+{
+"c": "--spacing-unit",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss variable.scss"
+},
+{
+"c": ",",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss punctuation.separator.delimiter.scss"
+},
+{
+"c": " ",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss"
+},
+{
+"c": "5",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss constant.numeric.css"
+},
+{
+"c": "px",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss constant.numeric.css keyword.other.unit.px.css"
+},
+{
+"c": "))",
+"t": "source.css.scss meta.property-list.scss meta.property-value.scss punctuation.section.function.scss"
+},
+{
+"c": ";",
+"t": "source.css.scss meta.property-list.scss punctuation.terminator.rule.scss"
+},
+{
+"c": "}",
+"t": "source.css.scss meta.property-list.scss punctuation.section.property-list.end.bracket.curly.scss"
+}
+]

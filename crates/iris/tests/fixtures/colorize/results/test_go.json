@@ -1,0 +1,562 @@
+[
+{
+"c": "package",
+"t": "source.go keyword.package.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "main",
+"t": "source.go entity.name.type.package.go"
+},
+{
+"c": "import",
+"t": "source.go keyword.control.import.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "(",
+"t": "source.go punctuation.definition.imports.begin.bracket.round.go"
+},
+{
+"c": "    ",
+"t": "source.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.begin.go"
+},
+{
+"c": "encoding/base64",
+"t": "source.go string.quoted.double.go entity.name.import.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.end.go"
+},
+{
+"c": "    ",
+"t": "source.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.begin.go"
+},
+{
+"c": "fmt",
+"t": "source.go string.quoted.double.go entity.name.import.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.end.go"
+},
+{
+"c": ")",
+"t": "source.go punctuation.definition.imports.end.bracket.round.go"
+},
+{
+"c": "func",
+"t": "source.go keyword.function.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "main",
+"t": "source.go entity.name.function.go"
+},
+{
+"c": "(",
+"t": "source.go punctuation.definition.begin.bracket.round.go"
+},
+{
+"c": ")",
+"t": "source.go punctuation.definition.end.bracket.round.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "{",
+"t": "source.go punctuation.definition.begin.bracket.curly.go"
+},
+{
+"c": "    ",
+"t": "source.go"
+},
+{
+"c": "dnsName",
+"t": "source.go variable.other.assignment.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": ":=",
+"t": "source.go keyword.operator.assignment.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.begin.go"
+},
+{
+"c": "test-vm-from-go",
+"t": "source.go string.quoted.double.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.end.go"
+},
+{
+"c": "    ",
+"t": "source.go"
+},
+{
+"c": "storageAccount",
+"t": "source.go variable.other.assignment.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": ":=",
+"t": "source.go keyword.operator.assignment.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.begin.go"
+},
+{
+"c": "mystorageaccount",
+"t": "source.go string.quoted.double.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.end.go"
+},
+{
+"c": "    ",
+"t": "source.go"
+},
+{
+"c": "c",
+"t": "source.go variable.other.assignment.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": ":=",
+"t": "source.go keyword.operator.assignment.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "make",
+"t": "source.go entity.name.function.support.builtin.go"
+},
+{
+"c": "(",
+"t": "source.go punctuation.definition.begin.bracket.round.go"
+},
+{
+"c": "chan",
+"t": "source.go keyword.channel.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "int",
+"t": "source.go storage.type.numeric.go"
+},
+{
+"c": ")",
+"t": "source.go punctuation.definition.end.bracket.round.go"
+},
+{
+"c": "    ",
+"t": "source.go"
+},
+{
+"c": "client",
+"t": "source.go variable.other.assignment.go"
+},
+{
+"c": ",",
+"t": "source.go punctuation.other.comma.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "err",
+"t": "source.go variable.other.assignment.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": ":=",
+"t": "source.go keyword.operator.assignment.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "management",
+"t": "source.go variable.other.go"
+},
+{
+"c": ".",
+"t": "source.go punctuation.other.period.go"
+},
+{
+"c": "ClientFromPublishSettingsFile",
+"t": "source.go entity.name.function.support.go"
+},
+{
+"c": "(",
+"t": "source.go punctuation.definition.begin.bracket.round.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.begin.go"
+},
+{
+"c": "path/to/downloaded.publishsettings",
+"t": "source.go string.quoted.double.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.end.go"
+},
+{
+"c": ",",
+"t": "source.go punctuation.other.comma.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.begin.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.end.go"
+},
+{
+"c": ")",
+"t": "source.go punctuation.definition.end.bracket.round.go"
+},
+{
+"c": "    ",
+"t": "source.go"
+},
+{
+"c": "if",
+"t": "source.go keyword.control.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "err",
+"t": "source.go variable.other.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "!=",
+"t": "source.go keyword.operator.comparison.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "nil",
+"t": "source.go constant.language.null.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "{",
+"t": "source.go punctuation.definition.begin.bracket.curly.go"
+},
+{
+"c": "        ",
+"t": "source.go"
+},
+{
+"c": "panic",
+"t": "source.go entity.name.function.support.builtin.go"
+},
+{
+"c": "(",
+"t": "source.go punctuation.definition.begin.bracket.round.go"
+},
+{
+"c": "err",
+"t": "source.go variable.other.go"
+},
+{
+"c": ")",
+"t": "source.go punctuation.definition.end.bracket.round.go"
+},
+{
+"c": "    ",
+"t": "source.go"
+},
+{
+"c": "}",
+"t": "source.go punctuation.definition.end.bracket.curly.go"
+},
+{
+"c": "    ",
+"t": "source.go"
+},
+{
+"c": "//",
+"t": "source.go comment.line.double-slash.go punctuation.definition.comment.go"
+},
+{
+"c": " create virtual machine",
+"t": "source.go comment.line.double-slash.go"
+},
+{
+"c": "    ",
+"t": "source.go"
+},
+{
+"c": "role",
+"t": "source.go variable.other.assignment.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": ":=",
+"t": "source.go keyword.operator.assignment.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "vmutils",
+"t": "source.go variable.other.go"
+},
+{
+"c": ".",
+"t": "source.go punctuation.other.period.go"
+},
+{
+"c": "NewVMConfiguration",
+"t": "source.go entity.name.function.support.go"
+},
+{
+"c": "(",
+"t": "source.go punctuation.definition.begin.bracket.round.go"
+},
+{
+"c": "dnsName",
+"t": "source.go variable.other.go"
+},
+{
+"c": ",",
+"t": "source.go punctuation.other.comma.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "vmSize",
+"t": "source.go variable.other.go"
+},
+{
+"c": ")",
+"t": "source.go punctuation.definition.end.bracket.round.go"
+},
+{
+"c": "    ",
+"t": "source.go"
+},
+{
+"c": "vmutils",
+"t": "source.go variable.other.go"
+},
+{
+"c": ".",
+"t": "source.go punctuation.other.period.go"
+},
+{
+"c": "ConfigureDeploymentFromPlatformImage",
+"t": "source.go entity.name.function.support.go"
+},
+{
+"c": "(",
+"t": "source.go punctuation.definition.begin.bracket.round.go"
+},
+{
+"c": "        ",
+"t": "source.go"
+},
+{
+"c": "&",
+"t": "source.go keyword.operator.address.go"
+},
+{
+"c": "role",
+"t": "source.go variable.other.go"
+},
+{
+"c": ",",
+"t": "source.go punctuation.other.comma.go"
+},
+{
+"c": "        ",
+"t": "source.go"
+},
+{
+"c": "vmImage",
+"t": "source.go variable.other.go"
+},
+{
+"c": ",",
+"t": "source.go punctuation.other.comma.go"
+},
+{
+"c": "        ",
+"t": "source.go"
+},
+{
+"c": "fmt",
+"t": "source.go variable.other.go"
+},
+{
+"c": ".",
+"t": "source.go punctuation.other.period.go"
+},
+{
+"c": "Sprintf",
+"t": "source.go entity.name.function.support.go"
+},
+{
+"c": "(",
+"t": "source.go punctuation.definition.begin.bracket.round.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.begin.go"
+},
+{
+"c": "http://",
+"t": "source.go string.quoted.double.go"
+},
+{
+"c": "%s",
+"t": "source.go string.quoted.double.go constant.other.placeholder.go"
+},
+{
+"c": ".blob.core.windows.net/sdktest/",
+"t": "source.go string.quoted.double.go"
+},
+{
+"c": "%s",
+"t": "source.go string.quoted.double.go constant.other.placeholder.go"
+},
+{
+"c": ".vhd",
+"t": "source.go string.quoted.double.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.end.go"
+},
+{
+"c": ",",
+"t": "source.go punctuation.other.comma.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "storageAccount",
+"t": "source.go variable.other.go"
+},
+{
+"c": ",",
+"t": "source.go punctuation.other.comma.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "dnsName",
+"t": "source.go variable.other.go"
+},
+{
+"c": ")",
+"t": "source.go punctuation.definition.end.bracket.round.go"
+},
+{
+"c": ",",
+"t": "source.go punctuation.other.comma.go"
+},
+{
+"c": "        ",
+"t": "source.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.begin.go"
+},
+{
+"c": "\"",
+"t": "source.go string.quoted.double.go punctuation.definition.string.end.go"
+},
+{
+"c": ")",
+"t": "source.go punctuation.definition.end.bracket.round.go"
+},
+{
+"c": "}",
+"t": "source.go punctuation.definition.end.bracket.curly.go"
+}
+]

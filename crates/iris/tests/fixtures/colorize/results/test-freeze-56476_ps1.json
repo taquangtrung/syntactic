@@ -1,0 +1,14 @@
+[
+{
+"c": "<#",
+"t": "source.powershell comment.block.powershell punctuation.definition.comment.block.begin.powershell"
+},
+{
+"c": "                        .",
+"t": "source.powershell comment.block.powershell"
+},
+{
+"c": "#>",
+"t": "source.powershell comment.block.powershell punctuation.definition.comment.block.end.powershell"
+}
+]

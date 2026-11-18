@@ -1,0 +1,658 @@
+[
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "project",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "    ",
+"t": "text.xml"
+},
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "target",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": " ",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "name",
+"t": "text.xml meta.tag.xml entity.other.attribute-name.localname.xml"
+},
+{
+"c": "=",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.begin.xml"
+},
+{
+"c": "jar",
+"t": "text.xml meta.tag.xml string.quoted.double.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.end.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "        ",
+"t": "text.xml"
+},
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "mkdir",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": " ",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "dir",
+"t": "text.xml meta.tag.xml entity.other.attribute-name.localname.xml"
+},
+{
+"c": "=",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.begin.xml"
+},
+{
+"c": "build/jar",
+"t": "text.xml meta.tag.xml string.quoted.double.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.end.xml"
+},
+{
+"c": "/>",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "        ",
+"t": "text.xml"
+},
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "jar",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": " ",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "destfile",
+"t": "text.xml meta.tag.xml entity.other.attribute-name.localname.xml"
+},
+{
+"c": "=",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.begin.xml"
+},
+{
+"c": "build/jar/HelloWorld.jar",
+"t": "text.xml meta.tag.xml string.quoted.double.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.end.xml"
+},
+{
+"c": " ",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "basedir",
+"t": "text.xml meta.tag.xml entity.other.attribute-name.localname.xml"
+},
+{
+"c": "=",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.begin.xml"
+},
+{
+"c": "build/classes",
+"t": "text.xml meta.tag.xml string.quoted.double.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.end.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "            ",
+"t": "text.xml"
+},
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "manifest",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "                ",
+"t": "text.xml"
+},
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "attribute",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": " ",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "name",
+"t": "text.xml meta.tag.xml entity.other.attribute-name.localname.xml"
+},
+{
+"c": "=",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.begin.xml"
+},
+{
+"c": "Main-Class",
+"t": "text.xml meta.tag.xml string.quoted.double.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.end.xml"
+},
+{
+"c": " ",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "value",
+"t": "text.xml meta.tag.xml entity.other.attribute-name.localname.xml"
+},
+{
+"c": "=",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.begin.xml"
+},
+{
+"c": "oata.HelloWorld",
+"t": "text.xml meta.tag.xml string.quoted.double.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.end.xml"
+},
+{
+"c": "/>",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "            ",
+"t": "text.xml"
+},
+{
+"c": "</",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "manifest",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "        ",
+"t": "text.xml"
+},
+{
+"c": "</",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "jar",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "    ",
+"t": "text.xml"
+},
+{
+"c": "</",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "target",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "    ",
+"t": "text.xml"
+},
+{
+"c": "<!--",
+"t": "text.xml comment.block.xml punctuation.definition.comment.xml"
+},
+{
+"c": " The stuff below was added for extra tokenizer testing ",
+"t": "text.xml comment.block.xml"
+},
+{
+"c": "-->",
+"t": "text.xml comment.block.xml punctuation.definition.comment.xml"
+},
+{
+"c": "   ",
+"t": "text.xml"
+},
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "character",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": " ",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "id",
+"t": "text.xml meta.tag.xml entity.other.attribute-name.localname.xml"
+},
+{
+"c": "=",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.begin.xml"
+},
+{
+"c": "Lucy",
+"t": "text.xml meta.tag.xml string.quoted.double.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.end.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "        ",
+"t": "text.xml"
+},
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "hr",
+"t": "text.xml meta.tag.xml entity.name.tag.namespace.xml"
+},
+{
+"c": ":",
+"t": "text.xml meta.tag.xml entity.name.tag.xml punctuation.separator.namespace.xml"
+},
+{
+"c": "name",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "Lucy",
+"t": "text.xml"
+},
+{
+"c": "</",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "hr",
+"t": "text.xml meta.tag.xml entity.name.tag.namespace.xml"
+},
+{
+"c": ":",
+"t": "text.xml meta.tag.xml entity.name.tag.xml punctuation.separator.namespace.xml"
+},
+{
+"c": "name",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "        ",
+"t": "text.xml"
+},
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "hr",
+"t": "text.xml meta.tag.xml entity.name.tag.namespace.xml"
+},
+{
+"c": ":",
+"t": "text.xml meta.tag.xml entity.name.tag.xml punctuation.separator.namespace.xml"
+},
+{
+"c": "born",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "1952-03-03",
+"t": "text.xml"
+},
+{
+"c": "</",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "hr",
+"t": "text.xml meta.tag.xml entity.name.tag.namespace.xml"
+},
+{
+"c": ":",
+"t": "text.xml meta.tag.xml entity.name.tag.xml punctuation.separator.namespace.xml"
+},
+{
+"c": "born",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "        ",
+"t": "text.xml"
+},
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "qualification",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "bossy, crabby and selfish",
+"t": "text.xml"
+},
+{
+"c": "</",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "qualification",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "   ",
+"t": "text.xml"
+},
+{
+"c": "</",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "character",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "    ",
+"t": "text.xml"
+},
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "VisualState.Setters",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "        ",
+"t": "text.xml"
+},
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "Setter",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": " ",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "Target",
+"t": "text.xml meta.tag.xml entity.other.attribute-name.localname.xml"
+},
+{
+"c": "=",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.begin.xml"
+},
+{
+"c": "inputPanel.Orientation",
+"t": "text.xml meta.tag.xml string.quoted.double.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.end.xml"
+},
+{
+"c": " ",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "Value",
+"t": "text.xml meta.tag.xml entity.other.attribute-name.localname.xml"
+},
+{
+"c": "=",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.begin.xml"
+},
+{
+"c": "Vertical",
+"t": "text.xml meta.tag.xml string.quoted.double.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.end.xml"
+},
+{
+"c": "/>",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "        ",
+"t": "text.xml"
+},
+{
+"c": "<",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "Setter",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": " ",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "Target",
+"t": "text.xml meta.tag.xml entity.other.attribute-name.localname.xml"
+},
+{
+"c": "=",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.begin.xml"
+},
+{
+"c": "inputButton.Margin",
+"t": "text.xml meta.tag.xml string.quoted.double.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.end.xml"
+},
+{
+"c": " ",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "Value",
+"t": "text.xml meta.tag.xml entity.other.attribute-name.localname.xml"
+},
+{
+"c": "=",
+"t": "text.xml meta.tag.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.begin.xml"
+},
+{
+"c": "0,4,0,0",
+"t": "text.xml meta.tag.xml string.quoted.double.xml"
+},
+{
+"c": "\"",
+"t": "text.xml meta.tag.xml string.quoted.double.xml punctuation.definition.string.end.xml"
+},
+{
+"c": "/>",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "    ",
+"t": "text.xml"
+},
+{
+"c": "</",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "VisualState.Setters",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "</",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+},
+{
+"c": "project",
+"t": "text.xml meta.tag.xml entity.name.tag.localname.xml"
+},
+{
+"c": ">",
+"t": "text.xml meta.tag.xml punctuation.definition.tag.xml"
+}
+]

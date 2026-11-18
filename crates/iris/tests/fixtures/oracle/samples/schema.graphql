@@ -1,0 +1,32 @@
+# The schema
+schema {
+  query: Query
+}
+
+"""A point in the plane."""
+type Point implements Node {
+  id: ID!
+  x: Float!
+  y: Float!
+  labels(first: Int = 10): [String!]
+}
+
+interface Node {
+  id: ID!
+}
+
+enum Kind {
+  CIRCLE
+  SQUARE
+}
+
+type Query {
+  point(id: ID!): Point @deprecated(reason: "use points")
+  points(kind: Kind): [Point!]!
+}
+
+query Points($kind: Kind) {
+  points(kind: $kind) { id ...Coordinates }
+}
+
+fragment Coordinates on Point { x y }

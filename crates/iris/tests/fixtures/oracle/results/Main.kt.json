@@ -1,0 +1,719 @@
+{
+ "scope": "source.kotlin",
+ "lines": [
+  [
+   [
+    0,
+    "source.kotlin meta.package.kotlin keyword.hard.package.kotlin"
+   ],
+   [
+    7,
+    "source.kotlin meta.package.kotlin"
+   ],
+   [
+    8,
+    "source.kotlin meta.package.kotlin entity.name.package.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin meta.import.kotlin keyword.soft.kotlin"
+   ],
+   [
+    6,
+    "source.kotlin meta.import.kotlin"
+   ],
+   [
+    7,
+    "source.kotlin meta.import.kotlin entity.name.package.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin comment.block.javadoc.kotlin"
+   ],
+   [
+    3,
+    "source.kotlin comment.block.javadoc.kotlin"
+   ],
+   [
+    26,
+    "source.kotlin comment.block.javadoc.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin storage.modifier.other.kotlin"
+   ],
+   [
+    4,
+    "source.kotlin"
+   ],
+   [
+    5,
+    "source.kotlin keyword.hard.class.kotlin"
+   ],
+   [
+    10,
+    "source.kotlin"
+   ],
+   [
+    11,
+    "source.kotlin entity.name.type.class.kotlin"
+   ],
+   [
+    16,
+    "source.kotlin"
+   ],
+   [
+    17,
+    "source.kotlin keyword.hard.kotlin"
+   ],
+   [
+    20,
+    "source.kotlin"
+   ],
+   [
+    21,
+    "source.kotlin"
+   ],
+   [
+    22,
+    "source.kotlin"
+   ],
+   [
+    24,
+    "source.kotlin entity.name.type.kotlin"
+   ],
+   [
+    30,
+    "source.kotlin"
+   ],
+   [
+    32,
+    "source.kotlin keyword.hard.kotlin"
+   ],
+   [
+    35,
+    "source.kotlin"
+   ],
+   [
+    36,
+    "source.kotlin"
+   ],
+   [
+    37,
+    "source.kotlin"
+   ],
+   [
+    39,
+    "source.kotlin entity.name.type.kotlin"
+   ],
+   [
+    45,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ],
+   [
+    4,
+    "source.kotlin keyword.hard.fun.kotlin"
+   ],
+   [
+    7,
+    "source.kotlin"
+   ],
+   [
+    8,
+    "source.kotlin entity.name.function.declaration.kotlin"
+   ],
+   [
+    18,
+    "source.kotlin"
+   ],
+   [
+    24,
+    "source.kotlin"
+   ],
+   [
+    26,
+    "source.kotlin entity.name.type.kotlin"
+   ],
+   [
+    31,
+    "source.kotlin"
+   ],
+   [
+    32,
+    "source.kotlin"
+   ],
+   [
+    34,
+    "source.kotlin entity.name.type.kotlin"
+   ],
+   [
+    40,
+    "source.kotlin"
+   ],
+   [
+    41,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ],
+   [
+    8,
+    "source.kotlin keyword.hard.kotlin"
+   ],
+   [
+    11,
+    "source.kotlin"
+   ],
+   [
+    12,
+    "source.kotlin"
+   ],
+   [
+    15,
+    "source.kotlin keyword.operator.assignment.kotlin"
+   ],
+   [
+    16,
+    "source.kotlin"
+   ],
+   [
+    19,
+    "source.kotlin keyword.operator.arithmetic.kotlin"
+   ],
+   [
+    20,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ],
+   [
+    8,
+    "source.kotlin keyword.hard.kotlin"
+   ],
+   [
+    11,
+    "source.kotlin"
+   ],
+   [
+    12,
+    "source.kotlin"
+   ],
+   [
+    15,
+    "source.kotlin keyword.operator.assignment.kotlin"
+   ],
+   [
+    16,
+    "source.kotlin"
+   ],
+   [
+    19,
+    "source.kotlin keyword.operator.arithmetic.kotlin"
+   ],
+   [
+    20,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ],
+   [
+    8,
+    "source.kotlin keyword.control.kotlin"
+   ],
+   [
+    14,
+    "source.kotlin"
+   ],
+   [
+    15,
+    "source.kotlin entity.name.function.call.kotlin"
+   ],
+   [
+    19,
+    "source.kotlin"
+   ],
+   [
+    23,
+    "source.kotlin keyword.operator.arithmetic.kotlin"
+   ],
+   [
+    24,
+    "source.kotlin"
+   ],
+   [
+    28,
+    "source.kotlin keyword.operator.arithmetic.kotlin"
+   ],
+   [
+    29,
+    "source.kotlin"
+   ],
+   [
+    33,
+    "source.kotlin keyword.operator.arithmetic.kotlin"
+   ],
+   [
+    34,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin storage.modifier.other.kotlin"
+   ],
+   [
+    6,
+    "source.kotlin"
+   ],
+   [
+    7,
+    "source.kotlin keyword.hard.class.kotlin"
+   ],
+   [
+    16,
+    "source.kotlin"
+   ],
+   [
+    17,
+    "source.kotlin entity.name.type.class.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin keyword.hard.object.kotlin"
+   ],
+   [
+    6,
+    "source.kotlin"
+   ],
+   [
+    7,
+    "source.kotlin entity.name.type.object.kotlin"
+   ],
+   [
+    13,
+    "source.kotlin"
+   ],
+   [
+    14,
+    "source.kotlin"
+   ],
+   [
+    16,
+    "source.kotlin entity.name.type.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin keyword.hard.fun.kotlin"
+   ],
+   [
+    3,
+    "source.kotlin"
+   ],
+   [
+    4,
+    "source.kotlin entity.name.function.declaration.kotlin"
+   ],
+   [
+    8,
+    "source.kotlin"
+   ],
+   [
+    13,
+    "source.kotlin"
+   ],
+   [
+    15,
+    "source.kotlin entity.name.type.kotlin"
+   ],
+   [
+    20,
+    "source.kotlin"
+   ],
+   [
+    21,
+    "source.kotlin entity.name.type.kotlin"
+   ],
+   [
+    27,
+    "source.kotlin"
+   ],
+   [
+    28,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ],
+   [
+    4,
+    "source.kotlin keyword.hard.kotlin"
+   ],
+   [
+    7,
+    "source.kotlin"
+   ],
+   [
+    8,
+    "source.kotlin"
+   ],
+   [
+    15,
+    "source.kotlin keyword.operator.assignment.kotlin"
+   ],
+   [
+    16,
+    "source.kotlin"
+   ],
+   [
+    17,
+    "source.kotlin entity.name.function.call.kotlin"
+   ],
+   [
+    23,
+    "source.kotlin"
+   ],
+   [
+    24,
+    "source.kotlin entity.name.function.call.kotlin"
+   ],
+   [
+    29,
+    "source.kotlin"
+   ],
+   [
+    30,
+    "source.kotlin constant.numeric.decimal.kotlin"
+   ],
+   [
+    33,
+    "source.kotlin"
+   ],
+   [
+    35,
+    "source.kotlin constant.numeric.decimal.kotlin"
+   ],
+   [
+    38,
+    "source.kotlin"
+   ],
+   [
+    41,
+    "source.kotlin entity.name.function.call.kotlin"
+   ],
+   [
+    46,
+    "source.kotlin"
+   ],
+   [
+    47,
+    "source.kotlin constant.numeric.decimal.kotlin"
+   ],
+   [
+    50,
+    "source.kotlin"
+   ],
+   [
+    52,
+    "source.kotlin constant.numeric.decimal.kotlin"
+   ],
+   [
+    55,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ],
+   [
+    4,
+    "source.kotlin comment.line.double-slash.kotlin"
+   ],
+   [
+    6,
+    "source.kotlin comment.line.double-slash.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ],
+   [
+    4,
+    "source.kotlin entity.name.function.call.kotlin"
+   ],
+   [
+    11,
+    "source.kotlin"
+   ],
+   [
+    12,
+    "source.kotlin string.quoted.double.kotlin"
+   ],
+   [
+    13,
+    "source.kotlin string.quoted.double.kotlin"
+   ],
+   [
+    23,
+    "source.kotlin string.quoted.double.kotlin meta.template.expression.kotlin punctuation.definition.template-expression.begin"
+   ],
+   [
+    25,
+    "source.kotlin string.quoted.double.kotlin meta.template.expression.kotlin"
+   ],
+   [
+    32,
+    "source.kotlin string.quoted.double.kotlin meta.template.expression.kotlin constant.numeric.decimal.kotlin"
+   ],
+   [
+    33,
+    "source.kotlin string.quoted.double.kotlin meta.template.expression.kotlin"
+   ],
+   [
+    34,
+    "source.kotlin string.quoted.double.kotlin meta.template.expression.kotlin"
+   ],
+   [
+    35,
+    "source.kotlin string.quoted.double.kotlin meta.template.expression.kotlin entity.name.function.call.kotlin"
+   ],
+   [
+    45,
+    "source.kotlin string.quoted.double.kotlin meta.template.expression.kotlin"
+   ],
+   [
+    53,
+    "source.kotlin string.quoted.double.kotlin meta.template.expression.kotlin constant.numeric.decimal.kotlin"
+   ],
+   [
+    54,
+    "source.kotlin string.quoted.double.kotlin meta.template.expression.kotlin"
+   ],
+   [
+    56,
+    "source.kotlin string.quoted.double.kotlin meta.template.expression.kotlin punctuation.definition.template-expression.end"
+   ],
+   [
+    57,
+    "source.kotlin string.quoted.double.kotlin"
+   ],
+   [
+    58,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ],
+   [
+    4,
+    "source.kotlin keyword.control.kotlin"
+   ],
+   [
+    8,
+    "source.kotlin"
+   ],
+   [
+    10,
+    "source.kotlin keyword.hard.kotlin"
+   ],
+   [
+    13,
+    "source.kotlin"
+   ],
+   [
+    14,
+    "source.kotlin"
+   ],
+   [
+    16,
+    "source.kotlin keyword.operator.assignment.kotlin"
+   ],
+   [
+    17,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ],
+   [
+    8,
+    "source.kotlin constant.numeric.decimal.kotlin"
+   ],
+   [
+    9,
+    "source.kotlin"
+   ],
+   [
+    10,
+    "source.kotlin storage.type.function.arrow.kotlin"
+   ],
+   [
+    12,
+    "source.kotlin"
+   ],
+   [
+    13,
+    "source.kotlin entity.name.function.call.kotlin"
+   ],
+   [
+    20,
+    "source.kotlin"
+   ],
+   [
+    21,
+    "source.kotlin string.quoted.double.kotlin"
+   ],
+   [
+    22,
+    "source.kotlin string.quoted.double.kotlin"
+   ],
+   [
+    34,
+    "source.kotlin string.quoted.double.kotlin"
+   ],
+   [
+    35,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ],
+   [
+    8,
+    "source.kotlin keyword.control.kotlin"
+   ],
+   [
+    12,
+    "source.kotlin"
+   ],
+   [
+    13,
+    "source.kotlin storage.type.function.arrow.kotlin"
+   ],
+   [
+    15,
+    "source.kotlin"
+   ],
+   [
+    16,
+    "source.kotlin entity.name.function.call.kotlin"
+   ],
+   [
+    23,
+    "source.kotlin"
+   ],
+   [
+    24,
+    "source.kotlin string.quoted.double.kotlin"
+   ],
+   [
+    25,
+    "source.kotlin string.quoted.double.kotlin variable.string-escape.kotlin"
+   ],
+   [
+    27,
+    "source.kotlin string.quoted.double.kotlin"
+   ],
+   [
+    37,
+    "source.kotlin string.quoted.double.kotlin"
+   ],
+   [
+    38,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.kotlin"
+   ]
+  ]
+ ]
+}

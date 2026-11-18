@@ -1,0 +1,765 @@
+{
+ "scope": "source.terraform",
+ "lines": [
+  [
+   [
+    0,
+    "source.terraform comment.line.terraform punctuation.definition.comment.terraform"
+   ],
+   [
+    1,
+    "source.terraform comment.line.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.type.terraform storage.type.terraform"
+   ],
+   [
+    9,
+    "source.terraform meta.type.terraform"
+   ],
+   [
+    10,
+    "source.terraform meta.braces.terraform punctuation.section.braces.begin.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    2,
+    "source.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    18,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    19,
+    "source.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    20,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    21,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform punctuation.definition.string.begin.terraform"
+   ],
+   [
+    22,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform"
+   ],
+   [
+    28,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform punctuation.definition.string.end.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    2,
+    "source.terraform meta.braces.terraform meta.type.terraform entity.name.type.terraform"
+   ],
+   [
+    20,
+    "source.terraform meta.braces.terraform meta.type.terraform"
+   ],
+   [
+    21,
+    "source.terraform meta.braces.terraform meta.braces.terraform punctuation.section.braces.begin.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    4,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    7,
+    "source.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    8,
+    "source.terraform meta.braces.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    9,
+    "source.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    10,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform punctuation.section.braces.begin.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    6,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    12,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    14,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    15,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    16,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform string.quoted.double.terraform punctuation.definition.string.begin.terraform"
+   ],
+   [
+    17,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform string.quoted.double.terraform"
+   ],
+   [
+    30,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform string.quoted.double.terraform punctuation.definition.string.end.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    6,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    13,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    14,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    15,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    16,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform string.quoted.double.terraform punctuation.definition.string.begin.terraform"
+   ],
+   [
+    17,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform string.quoted.double.terraform"
+   ],
+   [
+    23,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform string.quoted.double.terraform punctuation.definition.string.end.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    4,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.braces.terraform punctuation.section.braces.end.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    2,
+    "source.terraform meta.braces.terraform meta.braces.terraform punctuation.section.braces.end.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform punctuation.section.braces.end.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.type.terraform storage.type.terraform"
+   ],
+   [
+    8,
+    "source.terraform meta.type.terraform"
+   ],
+   [
+    9,
+    "source.terraform meta.type.terraform string.quoted.double.terraform punctuation.definition.string.begin.terraform"
+   ],
+   [
+    10,
+    "source.terraform meta.type.terraform string.quoted.double.terraform"
+   ],
+   [
+    16,
+    "source.terraform meta.type.terraform string.quoted.double.terraform punctuation.definition.string.end.terraform"
+   ],
+   [
+    17,
+    "source.terraform meta.type.terraform"
+   ],
+   [
+    18,
+    "source.terraform meta.braces.terraform punctuation.section.braces.begin.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    2,
+    "source.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    6,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    10,
+    "source.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    11,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    12,
+    "source.terraform meta.braces.terraform storage.type.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    2,
+    "source.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    9,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    10,
+    "source.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    11,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    12,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform punctuation.definition.string.begin.terraform"
+   ],
+   [
+    13,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform"
+   ],
+   [
+    22,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform punctuation.definition.string.end.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform punctuation.section.braces.end.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.type.terraform storage.type.terraform"
+   ],
+   [
+    6,
+    "source.terraform meta.type.terraform"
+   ],
+   [
+    7,
+    "source.terraform meta.braces.terraform punctuation.section.braces.begin.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    2,
+    "source.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    6,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    7,
+    "source.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    8,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    9,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform punctuation.definition.string.begin.terraform"
+   ],
+   [
+    10,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform"
+   ],
+   [
+    16,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform meta.interpolation.terraform keyword.other.interpolation.begin.terraform"
+   ],
+   [
+    18,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform meta.interpolation.terraform support.constant.terraform"
+   ],
+   [
+    21,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform meta.interpolation.terraform keyword.operator.accessor.terraform"
+   ],
+   [
+    22,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform meta.interpolation.terraform variable.other.member.terraform"
+   ],
+   [
+    28,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform meta.interpolation.terraform keyword.other.interpolation.end.terraform"
+   ],
+   [
+    29,
+    "source.terraform meta.braces.terraform string.quoted.double.terraform punctuation.definition.string.end.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    2,
+    "source.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    6,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    7,
+    "source.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    8,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    9,
+    "source.terraform meta.braces.terraform meta.braces.terraform punctuation.section.braces.begin.terraform"
+   ],
+   [
+    10,
+    "source.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    11,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    16,
+    "source.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    17,
+    "source.terraform meta.braces.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    18,
+    "source.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    19,
+    "source.terraform meta.braces.terraform meta.braces.terraform string.quoted.double.terraform punctuation.definition.string.begin.terraform"
+   ],
+   [
+    20,
+    "source.terraform meta.braces.terraform meta.braces.terraform string.quoted.double.terraform"
+   ],
+   [
+    23,
+    "source.terraform meta.braces.terraform meta.braces.terraform string.quoted.double.terraform punctuation.definition.string.end.terraform"
+   ],
+   [
+    24,
+    "source.terraform meta.braces.terraform meta.braces.terraform punctuation.separator.terraform"
+   ],
+   [
+    25,
+    "source.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    26,
+    "source.terraform meta.braces.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    31,
+    "source.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    32,
+    "source.terraform meta.braces.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    33,
+    "source.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    34,
+    "source.terraform meta.braces.terraform meta.braces.terraform constant.numeric.integer.terraform"
+   ],
+   [
+    35,
+    "source.terraform meta.braces.terraform meta.braces.terraform"
+   ],
+   [
+    36,
+    "source.terraform meta.braces.terraform meta.braces.terraform punctuation.section.braces.end.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform punctuation.section.braces.end.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.type.terraform storage.type.terraform"
+   ],
+   [
+    8,
+    "source.terraform meta.type.terraform"
+   ],
+   [
+    9,
+    "source.terraform meta.type.terraform string.quoted.double.terraform punctuation.definition.string.begin.terraform"
+   ],
+   [
+    10,
+    "source.terraform meta.type.terraform string.quoted.double.terraform"
+   ],
+   [
+    23,
+    "source.terraform meta.type.terraform string.quoted.double.terraform punctuation.definition.string.end.terraform"
+   ],
+   [
+    24,
+    "source.terraform meta.type.terraform"
+   ],
+   [
+    25,
+    "source.terraform meta.type.terraform string.quoted.double.terraform punctuation.definition.string.begin.terraform"
+   ],
+   [
+    26,
+    "source.terraform meta.type.terraform string.quoted.double.terraform"
+   ],
+   [
+    30,
+    "source.terraform meta.type.terraform string.quoted.double.terraform punctuation.definition.string.end.terraform"
+   ],
+   [
+    31,
+    "source.terraform meta.type.terraform"
+   ],
+   [
+    32,
+    "source.terraform meta.braces.terraform punctuation.section.braces.begin.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    2,
+    "source.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    8,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    9,
+    "source.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    10,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    11,
+    "source.terraform meta.braces.terraform support.constant.terraform"
+   ],
+   [
+    16,
+    "source.terraform meta.braces.terraform keyword.operator.accessor.terraform"
+   ],
+   [
+    17,
+    "source.terraform meta.braces.terraform variable.other.member.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    2,
+    "source.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    7,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    9,
+    "source.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    10,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    11,
+    "source.terraform meta.braces.terraform support.constant.terraform"
+   ],
+   [
+    14,
+    "source.terraform meta.braces.terraform keyword.operator.accessor.terraform"
+   ],
+   [
+    15,
+    "source.terraform meta.braces.terraform variable.other.member.terraform"
+   ],
+   [
+    22,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    23,
+    "source.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    24,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    25,
+    "source.terraform meta.braces.terraform constant.numeric.integer.terraform"
+   ],
+   [
+    26,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    27,
+    "source.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    28,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    29,
+    "source.terraform meta.braces.terraform constant.numeric.integer.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    2,
+    "source.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    6,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    9,
+    "source.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    10,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    11,
+    "source.terraform meta.braces.terraform support.constant.terraform"
+   ],
+   [
+    16,
+    "source.terraform meta.braces.terraform keyword.operator.accessor.terraform"
+   ],
+   [
+    17,
+    "source.terraform meta.braces.terraform variable.other.member.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform punctuation.section.braces.end.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.type.terraform storage.type.terraform"
+   ],
+   [
+    6,
+    "source.terraform meta.type.terraform"
+   ],
+   [
+    7,
+    "source.terraform meta.type.terraform string.quoted.double.terraform punctuation.definition.string.begin.terraform"
+   ],
+   [
+    8,
+    "source.terraform meta.type.terraform string.quoted.double.terraform"
+   ],
+   [
+    14,
+    "source.terraform meta.type.terraform string.quoted.double.terraform punctuation.definition.string.end.terraform"
+   ],
+   [
+    15,
+    "source.terraform meta.type.terraform"
+   ],
+   [
+    16,
+    "source.terraform meta.braces.terraform punctuation.section.braces.begin.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    2,
+    "source.terraform meta.braces.terraform meta.mapping.key.terraform string.unquoted.terraform"
+   ],
+   [
+    7,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    8,
+    "source.terraform meta.braces.terraform keyword.operator.terraform"
+   ],
+   [
+    9,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    10,
+    "source.terraform meta.braces.terraform"
+   ],
+   [
+    23,
+    "source.terraform meta.braces.terraform keyword.operator.accessor.terraform"
+   ],
+   [
+    24,
+    "source.terraform meta.braces.terraform variable.other.member.terraform"
+   ],
+   [
+    28,
+    "source.terraform meta.braces.terraform punctuation.section.brackets.begin.terraform"
+   ],
+   [
+    29,
+    "source.terraform meta.braces.terraform constant.numeric.integer.terraform"
+   ],
+   [
+    30,
+    "source.terraform meta.braces.terraform punctuation.section.brackets.end.terraform"
+   ],
+   [
+    31,
+    "source.terraform meta.braces.terraform keyword.operator.accessor.terraform"
+   ],
+   [
+    32,
+    "source.terraform meta.braces.terraform variable.other.member.terraform"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.terraform meta.braces.terraform punctuation.section.braces.end.terraform"
+   ]
+  ]
+ ]
+}

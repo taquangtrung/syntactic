@@ -1,0 +1,18 @@
+[package]
+name = "iris-grammars"
+description = "VS Code's TextMate grammars, and those of languages it has none for, under permissive licenses, bundled for iris."
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+# Changes iris makes are MIT or Apache-2.0, as iris is; each grammar's
+# upstream license is permissive and asks only that its notice be kept,
+# which `THIRD-PARTY-NOTICES.txt` does.
+license = "MIT OR Apache-2.0"
+rust-version.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["syntax-highlighting", "textmate", "grammars", "vscode"]
+categories = ["text-processing"]
+
+[lints]
+workspace = true

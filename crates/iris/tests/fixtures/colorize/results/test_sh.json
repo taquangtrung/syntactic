@@ -1,0 +1,958 @@
+[
+{
+"c": "#!",
+"t": "source.shell comment.line.number-sign.shell meta.shebang.shell punctuation.definition.comment.shebang.shell"
+},
+{
+"c": "/usr/bin/env bash",
+"t": "source.shell comment.line.number-sign.shell meta.shebang.shell"
+},
+{
+"c": "if",
+"t": "source.shell meta.scope.if-block.shell keyword.control.if.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell"
+},
+{
+"c": "[[",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell punctuation.definition.logical-expression.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell punctuation.definition.variable.shell variable.other.normal.shell"
+},
+{
+"c": "OSTYPE",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell variable.other.normal.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell"
+},
+{
+"c": "==",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell keyword.operator.logical.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "darwin",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+},
+{
+"c": "*",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell keyword.operator.glob.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell"
+},
+{
+"c": "]]",
+"t": "source.shell meta.scope.if-block.shell meta.scope.logical-expression.shell punctuation.definition.logical-expression.shell"
+},
+{
+"c": ";",
+"t": "source.shell meta.scope.if-block.shell punctuation.terminator.statement.semicolon.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell"
+},
+{
+"c": "then",
+"t": "source.shell meta.scope.if-block.shell keyword.control.then.shell"
+},
+{
+"c": "\t",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell"
+},
+{
+"c": "realpath",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell entity.name.function.shell"
+},
+{
+"c": "()",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell punctuation.definition.arguments.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell"
+},
+{
+"c": "{",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell punctuation.definition.group.shell punctuation.section.function.definition.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell"
+},
+{
+"c": "[",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.scope.logical-expression.shell punctuation.definition.logical-expression.shell"
+},
+{
+"c": "[",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.scope.logical-expression.shell meta.scope.logical-expression.shell punctuation.definition.logical-expression.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.scope.logical-expression.shell meta.scope.logical-expression.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.scope.logical-expression.shell meta.scope.logical-expression.shell punctuation.definition.variable.shell variable.parameter.positional.shell"
+},
+{
+"c": "1",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.scope.logical-expression.shell meta.scope.logical-expression.shell variable.parameter.positional.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.scope.logical-expression.shell meta.scope.logical-expression.shell"
+},
+{
+"c": "=",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.scope.logical-expression.shell meta.scope.logical-expression.shell keyword.operator.logical.shell"
+},
+{
+"c": " /",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.scope.logical-expression.shell meta.scope.logical-expression.shell"
+},
+{
+"c": "*",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.scope.logical-expression.shell meta.scope.logical-expression.shell keyword.operator.glob.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.scope.logical-expression.shell meta.scope.logical-expression.shell"
+},
+{
+"c": "]",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.scope.logical-expression.shell meta.scope.logical-expression.shell punctuation.definition.logical-expression.shell"
+},
+{
+"c": "]",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.scope.logical-expression.shell punctuation.definition.logical-expression.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell"
+},
+{
+"c": "&&",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell punctuation.separator.statement.and.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell"
+},
+{
+"c": "echo",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell support.function.builtin.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.variable.shell variable.parameter.positional.shell"
+},
+{
+"c": "1",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell variable.parameter.positional.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell"
+},
+{
+"c": "||",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell keyword.operator.pipe.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell"
+},
+{
+"c": "echo",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell support.function.builtin.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.variable.shell variable.other.normal.shell"
+},
+{
+"c": "PWD",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell variable.other.normal.shell"
+},
+{
+"c": "/",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.variable.shell variable.parameter.positional.shell"
+},
+{
+"c": "{",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.section.bracket.curly.variable.begin.shell punctuation.definition.variable.shell variable.parameter.positional.shell"
+},
+{
+"c": "1",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell meta.parameter-expansion variable.parameter.positional.shell"
+},
+{
+"c": "#",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell meta.parameter-expansion keyword.operator.expansion.shell"
+},
+{
+"c": ".",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell meta.parameter-expansion"
+},
+{
+"c": "/",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell meta.parameter-expansion keyword.operator.expansion.shell"
+},
+{
+"c": "}",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.section.bracket.curly.variable.end.shell punctuation.definition.variable.shell variable.parameter.positional.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+},
+{
+"c": ";",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell punctuation.terminator.statement.semicolon.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell meta.statement.shell"
+},
+{
+"c": "}",
+"t": "source.shell meta.scope.if-block.shell meta.function.shell meta.function.body.shell punctuation.definition.group.shell punctuation.section.function.definition.shell"
+},
+{
+"c": "\t",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell"
+},
+{
+"c": "ROOT",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell variable.other.assignment.shell"
+},
+{
+"c": "=",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell keyword.operator.assignment.shell"
+},
+{
+"c": "$(",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": "dirname",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "$(",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": "dirname",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "$(",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": "realpath",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.variable.shell variable.parameter.positional.shell"
+},
+{
+"c": "0",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell variable.parameter.positional.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+},
+{
+"c": ")",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": ")",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": ")",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": "else",
+"t": "source.shell meta.scope.if-block.shell keyword.control.else.shell"
+},
+{
+"c": "\t",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell"
+},
+{
+"c": "ROOT",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell variable.other.assignment.shell"
+},
+{
+"c": "=",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell keyword.operator.assignment.shell"
+},
+{
+"c": "$(",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": "dirname",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "$(",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": "dirname",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "$(",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": "readlink",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell"
+},
+{
+"c": "-",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell string.unquoted.argument.shell constant.other.option.dash.shell"
+},
+{
+"c": "f",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell string.unquoted.argument constant.other.option"
+},
+{
+"c": " ",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell punctuation.definition.variable.shell variable.parameter.positional.shell"
+},
+{
+"c": "0",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell variable.parameter.positional.shell"
+},
+{
+"c": ")",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": ")",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": ")",
+"t": "source.shell meta.scope.if-block.shell meta.expression.assignment.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": "fi",
+"t": "source.shell meta.scope.if-block.shell keyword.control.fi.shell"
+},
+{
+"c": "DEVELOPER",
+"t": "source.shell meta.expression.assignment.shell variable.other.assignment.shell"
+},
+{
+"c": "=",
+"t": "source.shell meta.expression.assignment.shell keyword.operator.assignment.shell"
+},
+{
+"c": "$(",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": "xcode-select",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell"
+},
+{
+"c": "-",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell string.unquoted.argument.shell constant.other.option.dash.shell"
+},
+{
+"c": "print-path",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell string.unquoted.argument constant.other.option"
+},
+{
+"c": ")",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": "LIPO",
+"t": "source.shell meta.expression.assignment.shell variable.other.assignment.shell"
+},
+{
+"c": "=",
+"t": "source.shell meta.expression.assignment.shell keyword.operator.assignment.shell"
+},
+{
+"c": "$(",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": "xcrun",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell"
+},
+{
+"c": "-",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell string.unquoted.argument.shell constant.other.option.dash.shell"
+},
+{
+"c": "sdk",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell string.unquoted.argument constant.other.option"
+},
+{
+"c": " ",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "iphoneos",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.argument.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell"
+},
+{
+"c": "-",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell string.unquoted.argument.shell constant.other.option.dash.shell"
+},
+{
+"c": "find",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell string.unquoted.argument constant.other.option"
+},
+{
+"c": " ",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "lipo",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.argument.shell"
+},
+{
+"c": ")",
+"t": "source.shell meta.expression.assignment.shell meta.scope.subshell punctuation.definition.subshell.single.shell"
+},
+{
+"c": "cat",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "<<-",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell keyword.operator.heredoc.shell"
+},
+{
+"c": "EOF",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell punctuation.definition.string.heredoc.delimiter.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": ">",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell keyword.operator.redirect.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "/path/file",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.argument.shell"
+},
+{
+"c": "\t# A heredoc with a variable ",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.heredoc.indent.EOF"
+},
+{
+"c": "$",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.heredoc.indent.EOF punctuation.definition.variable.shell variable.other.normal.shell"
+},
+{
+"c": "DEVELOPER",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.heredoc.indent.EOF variable.other.normal.shell"
+},
+{
+"c": "\tsome more file",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.heredoc.indent.EOF"
+},
+{
+"c": "EOF",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell punctuation.definition.string.heredoc.delimiter.shell"
+},
+{
+"c": "function",
+"t": "source.shell meta.function.shell storage.type.function.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell"
+},
+{
+"c": "code",
+"t": "source.shell meta.function.shell entity.name.function.shell"
+},
+{
+"c": "()",
+"t": "source.shell meta.function.shell punctuation.definition.arguments.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell"
+},
+{
+"c": "{",
+"t": "source.shell meta.function.shell meta.function.body.shell punctuation.definition.group.shell punctuation.section.function.definition.shell"
+},
+{
+"c": "\t",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell"
+},
+{
+"c": "cd",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell support.function.builtin.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell punctuation.definition.variable.shell variable.other.normal.shell"
+},
+{
+"c": "ROOT",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell variable.other.normal.shell"
+},
+{
+"c": "\t",
+"t": "source.shell meta.function.shell meta.function.body.shell"
+},
+{
+"c": "#",
+"t": "source.shell meta.function.shell meta.function.body.shell comment.line.number-sign.shell punctuation.definition.comment.shell"
+},
+{
+"c": " Node modules",
+"t": "source.shell meta.function.shell meta.function.body.shell comment.line.number-sign.shell"
+},
+{
+"c": "\t",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell"
+},
+{
+"c": "test",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell support.function.builtin.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell"
+},
+{
+"c": "-",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell string.unquoted.argument.shell constant.other.option.dash.shell"
+},
+{
+"c": "d",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell string.unquoted.argument constant.other.option"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "node_modules",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.argument.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell"
+},
+{
+"c": "||",
+"t": "source.shell meta.function.shell meta.function.body.shell keyword.operator.pipe.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell"
+},
+{
+"c": "npm",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "i",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.argument.shell"
+},
+{
+"c": "\t",
+"t": "source.shell meta.function.shell meta.function.body.shell"
+},
+{
+"c": "#",
+"t": "source.shell meta.function.shell meta.function.body.shell comment.line.number-sign.shell punctuation.definition.comment.shell"
+},
+{
+"c": " Configuration",
+"t": "source.shell meta.function.shell meta.function.body.shell comment.line.number-sign.shell"
+},
+{
+"c": "\t",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell"
+},
+{
+"c": "export",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.shell meta.expression.assignment.modified.shell storage.modifier.export.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.shell meta.expression.assignment.modified.shell"
+},
+{
+"c": "NODE_ENV",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.shell meta.expression.assignment.modified.shell variable.other.assignment.shell"
+},
+{
+"c": "=",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.shell meta.expression.assignment.modified.shell keyword.operator.assignment.shell"
+},
+{
+"c": "development",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.statement.shell meta.statement.shell meta.expression.assignment.modified.shell variable.other.assignment.shell"
+},
+{
+"c": "\t",
+"t": "source.shell meta.function.shell meta.function.body.shell"
+},
+{
+"c": "#",
+"t": "source.shell meta.function.shell meta.function.body.shell comment.line.number-sign.shell punctuation.definition.comment.shell"
+},
+{
+"c": " Launch Code",
+"t": "source.shell meta.function.shell meta.function.body.shell comment.line.number-sign.shell"
+},
+{
+"c": "\t",
+"t": "source.shell meta.function.shell meta.function.body.shell"
+},
+{
+"c": "if",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell keyword.control.if.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell"
+},
+{
+"c": "[[",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell punctuation.definition.logical-expression.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell punctuation.definition.variable.shell variable.other.normal.shell"
+},
+{
+"c": "OSTYPE",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell variable.other.normal.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell"
+},
+{
+"c": "==",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell keyword.operator.logical.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "darwin",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+},
+{
+"c": "*",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell keyword.operator.glob.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell"
+},
+{
+"c": "]]",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.scope.logical-expression.shell punctuation.definition.logical-expression.shell"
+},
+{
+"c": ";",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell punctuation.terminator.statement.semicolon.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell"
+},
+{
+"c": "then",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell keyword.control.then.shell"
+},
+{
+"c": "\t\t",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell"
+},
+{
+"c": "exec",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell support.function.builtin.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "./.build/electron/Electron.app/Contents/MacOS/Electron",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.argument.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": ".",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.argument.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.variable.shell variable.parameter.positional.all.shell"
+},
+{
+"c": "@",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell variable.parameter.positional.all.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+},
+{
+"c": "\t",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell"
+},
+{
+"c": "else",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell keyword.control.else.shell"
+},
+{
+"c": "\t\t",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell"
+},
+{
+"c": "exec",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell support.function.builtin.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "./.build/electron/electron",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.argument.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": ".",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.unquoted.argument.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.variable.shell variable.parameter.positional.all.shell"
+},
+{
+"c": "@",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell variable.parameter.positional.all.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+},
+{
+"c": "\t",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell"
+},
+{
+"c": "fi",
+"t": "source.shell meta.function.shell meta.function.body.shell meta.scope.if-block.shell keyword.control.fi.shell"
+},
+{
+"c": "}",
+"t": "source.shell meta.function.shell meta.function.body.shell punctuation.definition.group.shell punctuation.section.function.definition.shell"
+},
+{
+"c": "code",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.variable.shell variable.parameter.positional.all.shell"
+},
+{
+"c": "@",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell variable.parameter.positional.all.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+}
+]

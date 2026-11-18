@@ -1,0 +1,21 @@
+// Variables
+$primary: #3366ff
+$gap: 8px
+
+@mixin card($padding: $gap)
+  padding: $padding
+  border-radius: 4px
+
+.card
+  +card(12px)
+  color: $primary
+  &:hover
+    color: darken($primary, 10%)
+
+  .title
+    font-weight: bold
+    margin: 0 auto
+
+@media (max-width: 600px)
+  .card
+    padding: $gap / 2

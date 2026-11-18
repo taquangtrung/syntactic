@@ -1,0 +1,621 @@
+{
+ "scope": "source.scheme",
+ "lines": [
+  [
+   [
+    0,
+    "source.scheme comment.line.semicolon.scheme punctuation.definition.comment.scheme"
+   ],
+   [
+    1,
+    "source.scheme comment.line.semicolon.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    1,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme keyword.control.scheme"
+   ],
+   [
+    7,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme"
+   ],
+   [
+    8,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme punctuation.definition.function.scheme"
+   ],
+   [
+    9,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme entity.name.function.scheme"
+   ],
+   [
+    15,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme variable.parameter.function.scheme"
+   ],
+   [
+    17,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme punctuation.definition.function.scheme"
+   ],
+   [
+    18,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme"
+   ],
+   [
+    19,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    20,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme keyword.operator.arithmetic.scheme"
+   ],
+   [
+    21,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme"
+   ],
+   [
+    25,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    26,
+    "source.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    1,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme keyword.control.scheme"
+   ],
+   [
+    7,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme"
+   ],
+   [
+    8,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme punctuation.definition.function.scheme"
+   ],
+   [
+    9,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme entity.name.function.scheme"
+   ],
+   [
+    17,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme variable.parameter.function.scheme"
+   ],
+   [
+    29,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme punctuation.definition.function.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme"
+   ],
+   [
+    2,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    3,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme support.function.general.scheme"
+   ],
+   [
+    7,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme"
+   ],
+   [
+    8,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    9,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme keyword.operator.arithmetic.scheme"
+   ],
+   [
+    10,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    11,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    12,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    19,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    20,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme keyword.operator.arithmetic.scheme"
+   ],
+   [
+    21,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    27,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    28,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    29,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    30,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    31,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    38,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    39,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme keyword.operator.arithmetic.scheme"
+   ],
+   [
+    40,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    46,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    47,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    48,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    49,
+    "source.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    50,
+    "source.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    1,
+    "source.scheme meta.expression.scheme support.function.general.scheme"
+   ],
+   [
+    14,
+    "source.scheme meta.expression.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme meta.expression.scheme"
+   ],
+   [
+    2,
+    "source.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    3,
+    "source.scheme meta.expression.scheme meta.expression.scheme support.function.general.scheme"
+   ],
+   [
+    15,
+    "source.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    16,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    17,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    4,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    5,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    6,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    11,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    12,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    13,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    14,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme keyword.control.scheme"
+   ],
+   [
+    17,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    18,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    19,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    20,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    25,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    26,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    27,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    28,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    29,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme keyword.control.scheme"
+   ],
+   [
+    33,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    37,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    38,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    39,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    40,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme keyword.control.scheme"
+   ],
+   [
+    44,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    50,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    51,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    52,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    53,
+    "source.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    54,
+    "source.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    1,
+    "source.scheme meta.expression.scheme keyword.control.scheme"
+   ],
+   [
+    4,
+    "source.scheme meta.expression.scheme"
+   ],
+   [
+    10,
+    "source.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    11,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    12,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    14,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme constant.numeric.scheme"
+   ],
+   [
+    15,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    16,
+    "source.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    17,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    18,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    24,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme constant.numeric.scheme"
+   ],
+   [
+    25,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    26,
+    "source.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme meta.expression.scheme"
+   ],
+   [
+    2,
+    "source.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    3,
+    "source.scheme meta.expression.scheme meta.expression.scheme keyword.control.scheme"
+   ],
+   [
+    5,
+    "source.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    6,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    7,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme keyword.operator.arithmetic.scheme"
+   ],
+   [
+    8,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    11,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme constant.numeric.scheme"
+   ],
+   [
+    13,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    6,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    7,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    12,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    13,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme keyword.operator.arithmetic.scheme"
+   ],
+   [
+    14,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    17,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme constant.numeric.scheme"
+   ],
+   [
+    18,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    19,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    20,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    21,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme keyword.operator.arithmetic.scheme"
+   ],
+   [
+    22,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    30,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    31,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    6,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    7,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme support.function.general.scheme"
+   ],
+   [
+    14,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme"
+   ],
+   [
+    20,
+    "source.scheme meta.expression.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    21,
+    "source.scheme meta.expression.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    22,
+    "source.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    1,
+    "source.scheme meta.expression.scheme support.function.general.scheme"
+   ],
+   [
+    8,
+    "source.scheme meta.expression.scheme"
+   ],
+   [
+    9,
+    "source.scheme meta.expression.scheme string.quoted.double.scheme punctuation.definition.string.begin.scheme"
+   ],
+   [
+    10,
+    "source.scheme meta.expression.scheme string.quoted.double.scheme"
+   ],
+   [
+    14,
+    "source.scheme meta.expression.scheme string.quoted.double.scheme constant.character.escape.scheme"
+   ],
+   [
+    16,
+    "source.scheme meta.expression.scheme string.quoted.double.scheme punctuation.definition.string.end.scheme"
+   ],
+   [
+    17,
+    "source.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    1,
+    "source.scheme meta.expression.scheme meta.declaration.variable.scheme keyword.control.scheme"
+   ],
+   [
+    7,
+    "source.scheme meta.expression.scheme meta.declaration.variable.scheme"
+   ],
+   [
+    8,
+    "source.scheme meta.expression.scheme meta.declaration.variable.scheme variable.other.scheme"
+   ],
+   [
+    12,
+    "source.scheme meta.expression.scheme meta.declaration.variable.scheme"
+   ],
+   [
+    13,
+    "source.scheme meta.expression.scheme meta.declaration.variable.scheme"
+   ],
+   [
+    15,
+    "source.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ]
+  ]
+ ]
+}

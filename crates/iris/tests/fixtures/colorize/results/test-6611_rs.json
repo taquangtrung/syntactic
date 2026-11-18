@@ -1,0 +1,562 @@
+[
+{
+"c": "impl",
+"t": "source.rust keyword.other.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "Foo",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": "<",
+"t": "source.rust punctuation.brackets.angle.rust"
+},
+{
+"c": "A",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ",",
+"t": "source.rust punctuation.comma.rust"
+},
+{
+"c": "B",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ">",
+"t": "source.rust punctuation.brackets.angle.rust"
+},
+{
+"c": "    ",
+"t": "source.rust"
+},
+{
+"c": "where",
+"t": "source.rust keyword.other.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "A",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ":",
+"t": "source.rust keyword.operator.key-value.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "B",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": "{",
+"t": "source.rust punctuation.brackets.curly.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "}",
+"t": "source.rust punctuation.brackets.curly.rust"
+},
+{
+"c": "impl",
+"t": "source.rust keyword.other.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "Foo",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": "<",
+"t": "source.rust punctuation.brackets.angle.rust"
+},
+{
+"c": "A",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ",",
+"t": "source.rust punctuation.comma.rust"
+},
+{
+"c": "B",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ">",
+"t": "source.rust punctuation.brackets.angle.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "for",
+"t": "source.rust keyword.control.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "C",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": "    ",
+"t": "source.rust"
+},
+{
+"c": "where",
+"t": "source.rust keyword.other.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "A",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ":",
+"t": "source.rust keyword.operator.key-value.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "B",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": "{",
+"t": "source.rust punctuation.brackets.curly.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "}",
+"t": "source.rust punctuation.brackets.curly.rust"
+},
+{
+"c": "impl",
+"t": "source.rust keyword.other.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "Foo",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": "<",
+"t": "source.rust punctuation.brackets.angle.rust"
+},
+{
+"c": "A",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ",",
+"t": "source.rust punctuation.comma.rust"
+},
+{
+"c": "B",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ">",
+"t": "source.rust punctuation.brackets.angle.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "for",
+"t": "source.rust keyword.control.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "C",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": "{",
+"t": "source.rust punctuation.brackets.curly.rust"
+},
+{
+"c": "    ",
+"t": "source.rust"
+},
+{
+"c": "fn",
+"t": "source.rust meta.function.definition.rust keyword.other.fn.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "foo",
+"t": "source.rust meta.function.definition.rust entity.name.function.rust"
+},
+{
+"c": "<",
+"t": "source.rust meta.function.definition.rust punctuation.brackets.angle.rust"
+},
+{
+"c": "A",
+"t": "source.rust meta.function.definition.rust entity.name.type.rust"
+},
+{
+"c": ",",
+"t": "source.rust meta.function.definition.rust punctuation.comma.rust"
+},
+{
+"c": "B",
+"t": "source.rust meta.function.definition.rust entity.name.type.rust"
+},
+{
+"c": ">",
+"t": "source.rust meta.function.definition.rust punctuation.brackets.angle.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "->",
+"t": "source.rust meta.function.definition.rust keyword.operator.arrow.skinny.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "C",
+"t": "source.rust meta.function.definition.rust entity.name.type.rust"
+},
+{
+"c": "        ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "where",
+"t": "source.rust meta.function.definition.rust keyword.other.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "A",
+"t": "source.rust meta.function.definition.rust entity.name.type.rust"
+},
+{
+"c": ":",
+"t": "source.rust meta.function.definition.rust keyword.operator.key-value.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "B",
+"t": "source.rust meta.function.definition.rust entity.name.type.rust"
+},
+{
+"c": "    ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "{",
+"t": "source.rust meta.function.definition.rust punctuation.brackets.curly.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "}",
+"t": "source.rust punctuation.brackets.curly.rust"
+},
+{
+"c": "}",
+"t": "source.rust punctuation.brackets.curly.rust"
+},
+{
+"c": "fn",
+"t": "source.rust meta.function.definition.rust keyword.other.fn.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "foo",
+"t": "source.rust meta.function.definition.rust entity.name.function.rust"
+},
+{
+"c": "<",
+"t": "source.rust meta.function.definition.rust punctuation.brackets.angle.rust"
+},
+{
+"c": "A",
+"t": "source.rust meta.function.definition.rust entity.name.type.rust"
+},
+{
+"c": ",",
+"t": "source.rust meta.function.definition.rust punctuation.comma.rust"
+},
+{
+"c": "B",
+"t": "source.rust meta.function.definition.rust entity.name.type.rust"
+},
+{
+"c": ">",
+"t": "source.rust meta.function.definition.rust punctuation.brackets.angle.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "->",
+"t": "source.rust meta.function.definition.rust keyword.operator.arrow.skinny.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "C",
+"t": "source.rust meta.function.definition.rust entity.name.type.rust"
+},
+{
+"c": "    ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "where",
+"t": "source.rust meta.function.definition.rust keyword.other.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "A",
+"t": "source.rust meta.function.definition.rust entity.name.type.rust"
+},
+{
+"c": ":",
+"t": "source.rust meta.function.definition.rust keyword.operator.key-value.rust"
+},
+{
+"c": " ",
+"t": "source.rust meta.function.definition.rust"
+},
+{
+"c": "B",
+"t": "source.rust meta.function.definition.rust entity.name.type.rust"
+},
+{
+"c": "{",
+"t": "source.rust meta.function.definition.rust punctuation.brackets.curly.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "}",
+"t": "source.rust punctuation.brackets.curly.rust"
+},
+{
+"c": "struct",
+"t": "source.rust keyword.declaration.struct.rust storage.type.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "Foo",
+"t": "source.rust entity.name.type.struct.rust"
+},
+{
+"c": "<",
+"t": "source.rust punctuation.brackets.angle.rust"
+},
+{
+"c": "A",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ",",
+"t": "source.rust punctuation.comma.rust"
+},
+{
+"c": "B",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ">",
+"t": "source.rust punctuation.brackets.angle.rust"
+},
+{
+"c": "    ",
+"t": "source.rust"
+},
+{
+"c": "where",
+"t": "source.rust keyword.other.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "A",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ":",
+"t": "source.rust keyword.operator.key-value.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "B",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": "{",
+"t": "source.rust punctuation.brackets.curly.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "}",
+"t": "source.rust punctuation.brackets.curly.rust"
+},
+{
+"c": "trait",
+"t": "source.rust keyword.declaration.trait.rust storage.type.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "Foo",
+"t": "source.rust entity.name.type.trait.rust"
+},
+{
+"c": "<",
+"t": "source.rust punctuation.brackets.angle.rust"
+},
+{
+"c": "A",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ",",
+"t": "source.rust punctuation.comma.rust"
+},
+{
+"c": "B",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ">",
+"t": "source.rust punctuation.brackets.angle.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": ":",
+"t": "source.rust keyword.operator.key-value.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "C",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": "    ",
+"t": "source.rust"
+},
+{
+"c": "where",
+"t": "source.rust keyword.other.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "A",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": ":",
+"t": "source.rust keyword.operator.key-value.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "B",
+"t": "source.rust entity.name.type.rust"
+},
+{
+"c": "{",
+"t": "source.rust punctuation.brackets.curly.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "}",
+"t": "source.rust punctuation.brackets.curly.rust"
+}
+]

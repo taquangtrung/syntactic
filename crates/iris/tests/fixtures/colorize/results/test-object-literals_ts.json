@@ -1,0 +1,110 @@
+[
+{
+"c": "let",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "s1",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "{",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts punctuation.definition.block.ts"
+},
+{
+"c": "\t",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts"
+},
+{
+"c": "k",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.object-literal.key.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.object-literal.key.ts punctuation.separator.key-value.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts"
+},
+{
+"c": "{",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts punctuation.definition.block.ts"
+},
+{
+"c": "\t\t",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts"
+},
+{
+"c": "k1",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts meta.object.member.ts meta.object-literal.key.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts meta.object.member.ts meta.object-literal.key.ts punctuation.separator.key-value.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts meta.object.member.ts"
+},
+{
+"c": "s",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts meta.object.member.ts variable.other.readwrite.ts"
+},
+{
+"c": ",",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts punctuation.separator.comma.ts"
+},
+{
+"c": "\t\t",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts"
+},
+{
+"c": "k2",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts meta.object.member.ts meta.object-literal.key.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts meta.object.member.ts meta.object-literal.key.ts punctuation.separator.key-value.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts meta.object.member.ts"
+},
+{
+"c": "1",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts meta.object.member.ts constant.numeric.decimal.ts"
+},
+{
+"c": "\t",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts meta.object.member.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts meta.object.member.ts meta.objectliteral.ts punctuation.definition.block.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.var.expr.ts meta.objectliteral.ts punctuation.definition.block.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+}
+]

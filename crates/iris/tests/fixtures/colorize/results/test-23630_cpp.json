@@ -1,0 +1,46 @@
+[
+{
+"c": "#",
+"t": "source.cpp keyword.control.directive.conditional.ifndef.cpp punctuation.definition.directive.cpp"
+},
+{
+"c": "ifndef",
+"t": "source.cpp keyword.control.directive.conditional.ifndef.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.preprocessor.conditional"
+},
+{
+"c": "_UCRT",
+"t": "source.cpp meta.preprocessor.conditional entity.name.function.preprocessor.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.preprocessor.macro.cpp"
+},
+{
+"c": "#",
+"t": "source.cpp meta.preprocessor.macro.cpp keyword.control.directive.define.cpp punctuation.definition.directive.cpp"
+},
+{
+"c": "define",
+"t": "source.cpp meta.preprocessor.macro.cpp keyword.control.directive.define.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.preprocessor.macro.cpp"
+},
+{
+"c": "_UCRT",
+"t": "source.cpp meta.preprocessor.macro.cpp entity.name.function.preprocessor.cpp"
+},
+{
+"c": "#",
+"t": "source.cpp keyword.control.directive.endif.cpp punctuation.definition.directive.cpp"
+},
+{
+"c": "endif",
+"t": "source.cpp keyword.control.directive.endif.cpp"
+}
+]

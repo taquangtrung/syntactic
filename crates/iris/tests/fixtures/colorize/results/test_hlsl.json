@@ -1,0 +1,102 @@
+[
+{
+"c": "struct",
+"t": "source.hlsl storage.type.structured.hlsl"
+},
+{
+"c": " VS_OUTPUT",
+"t": "source.hlsl"
+},
+{
+"c": "{",
+"t": "source.hlsl"
+},
+{
+"c": "    ",
+"t": "source.hlsl"
+},
+{
+"c": "float4",
+"t": "source.hlsl storage.type.basic.hlsl"
+},
+{
+"c": " Position : ",
+"t": "source.hlsl"
+},
+{
+"c": "SV_Position",
+"t": "source.hlsl support.variable.semantic.sm4.hlsl"
+},
+{
+"c": ";",
+"t": "source.hlsl"
+},
+{
+"c": "};",
+"t": "source.hlsl"
+},
+{
+"c": "VS_OUTPUT ",
+"t": "source.hlsl"
+},
+{
+"c": "main",
+"t": "source.hlsl support.function.hlsl"
+},
+{
+"c": "(",
+"t": "source.hlsl"
+},
+{
+"c": "in",
+"t": "source.hlsl storage.modifier.hlsl"
+},
+{
+"c": " ",
+"t": "source.hlsl"
+},
+{
+"c": "float4",
+"t": "source.hlsl storage.type.basic.hlsl"
+},
+{
+"c": " vPosition : ",
+"t": "source.hlsl"
+},
+{
+"c": "POSITION",
+"t": "source.hlsl support.variable.semantic.hlsl"
+},
+{
+"c": ")",
+"t": "source.hlsl"
+},
+{
+"c": "{",
+"t": "source.hlsl"
+},
+{
+"c": "    VS_OUTPUT Output;",
+"t": "source.hlsl"
+},
+{
+"c": "    Output.Position = vPosition;",
+"t": "source.hlsl"
+},
+{
+"c": "    ",
+"t": "source.hlsl"
+},
+{
+"c": "return",
+"t": "source.hlsl keyword.control.hlsl"
+},
+{
+"c": " Output;",
+"t": "source.hlsl"
+},
+{
+"c": "}",
+"t": "source.hlsl"
+}
+]

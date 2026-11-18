@@ -1,0 +1,434 @@
+[
+{
+"c": "*italics*",
+"t": "source.rst markup.italic"
+},
+{
+"c": ", ",
+"t": "source.rst"
+},
+{
+"c": "**bold**",
+"t": "source.rst markup.bold"
+},
+{
+"c": ", ",
+"t": "source.rst"
+},
+{
+"c": "``literal``",
+"t": "source.rst string.interpolated"
+},
+{
+"c": ".",
+"t": "source.rst"
+},
+{
+"c": "1. ",
+"t": "source.rst keyword.control"
+},
+{
+"c": "A list",
+"t": "source.rst"
+},
+{
+"c": "2. ",
+"t": "source.rst keyword.control"
+},
+{
+"c": "With items",
+"t": "source.rst"
+},
+{
+"c": "   - ",
+"t": "source.rst keyword.control"
+},
+{
+"c": "With sub-lists ...",
+"t": "source.rst"
+},
+{
+"c": "   - ",
+"t": "source.rst keyword.control"
+},
+{
+"c": "... of things.",
+"t": "source.rst"
+},
+{
+"c": "3. ",
+"t": "source.rst keyword.control"
+},
+{
+"c": "Other things",
+"t": "source.rst"
+},
+{
+"c": "definition list",
+"t": "source.rst"
+},
+{
+"c": "  A list of terms and their definition",
+"t": "source.rst"
+},
+{
+"c": "Literal block",
+"t": "source.rst"
+},
+{
+"c": "::",
+"t": "source.rst keyword.control"
+},
+{
+"c": "    x = 2 + 3",
+"t": "source.rst"
+},
+{
+"c": "Section separators are all interchangeable.",
+"t": "source.rst"
+},
+{
+"c": "=====",
+"t": "source.rst markup.heading"
+},
+{
+"c": "Title",
+"t": "source.rst"
+},
+{
+"c": "=====",
+"t": "source.rst markup.heading"
+},
+{
+"c": "--------",
+"t": "source.rst markup.heading"
+},
+{
+"c": "Subtitle",
+"t": "source.rst"
+},
+{
+"c": "--------",
+"t": "source.rst markup.heading"
+},
+{
+"c": "Section 1",
+"t": "source.rst"
+},
+{
+"c": "=========",
+"t": "source.rst markup.heading"
+},
+{
+"c": "Section 2",
+"t": "source.rst"
+},
+{
+"c": "---------",
+"t": "source.rst markup.heading"
+},
+{
+"c": "Section 3",
+"t": "source.rst"
+},
+{
+"c": "~~~~~~~~~",
+"t": "source.rst markup.heading"
+},
+{
+"c": "| ",
+"t": "source.rst keyword.control"
+},
+{
+"c": "Keeping line",
+"t": "source.rst"
+},
+{
+"c": "| ",
+"t": "source.rst keyword.control"
+},
+{
+"c": "breaks.",
+"t": "source.rst"
+},
+{
+"c": "+-------------+--------------+",
+"t": "source.rst keyword.control.table"
+},
+{
+"c": "|",
+"t": "source.rst keyword.control.table"
+},
+{
+"c": " Fancy table ",
+"t": "source.rst"
+},
+{
+"c": "|",
+"t": "source.rst keyword.control.table"
+},
+{
+"c": " with columns ",
+"t": "source.rst"
+},
+{
+"c": "|",
+"t": "source.rst keyword.control.table"
+},
+{
+"c": "+=============+==============+",
+"t": "source.rst keyword.control.table"
+},
+{
+"c": "|",
+"t": "source.rst keyword.control.table"
+},
+{
+"c": " row 1, col 1",
+"t": "source.rst"
+},
+{
+"c": "|",
+"t": "source.rst keyword.control.table"
+},
+{
+"c": " row 1, col 2 ",
+"t": "source.rst"
+},
+{
+"c": "|",
+"t": "source.rst keyword.control.table"
+},
+{
+"c": "+-------------+--------------+",
+"t": "source.rst keyword.control.table"
+},
+{
+"c": "============ ============",
+"t": "source.rst keyword.control.table"
+},
+{
+"c": "Simple table with columns",
+"t": "source.rst"
+},
+{
+"c": "============ ============",
+"t": "source.rst keyword.control.table"
+},
+{
+"c": "row 1, col1  row 1, col 2",
+"t": "source.rst"
+},
+{
+"c": "============ ============",
+"t": "source.rst keyword.control.table"
+},
+{
+"c": "Block quote is indented.",
+"t": "source.rst"
+},
+{
+"c": "  This space intentionally not important.",
+"t": "source.rst"
+},
+{
+"c": "Doctest block",
+"t": "source.rst"
+},
+{
+"c": ">>>",
+"t": "source.rst keyword.control"
+},
+{
+"c": " ",
+"t": "source.rst"
+},
+{
+"c": "2",
+"t": "source.rst constant.numeric.dec.python"
+},
+{
+"c": " ",
+"t": "source.rst"
+},
+{
+"c": "+",
+"t": "source.rst keyword.operator.arithmetic.python"
+},
+{
+"c": "3",
+"t": "source.rst constant.numeric.dec.python"
+},
+{
+"c": "5",
+"t": "source.rst"
+},
+{
+"c": "A footnote [#note]_.",
+"t": "source.rst"
+},
+{
+"c": ".. [#note]  ",
+"t": "source.rst entity.name.tag"
+},
+{
+"c": "https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#footnotes",
+"t": "source.rst"
+},
+{
+"c": "Citation ",
+"t": "source.rst"
+},
+{
+"c": "[cite]_",
+"t": "source.rst entity.name.tag"
+},
+{
+"c": ".",
+"t": "source.rst"
+},
+{
+"c": ".. [cite] ",
+"t": "source.rst entity.name.tag"
+},
+{
+"c": "https://bing.com",
+"t": "source.rst"
+},
+{
+"c": "a simple ",
+"t": "source.rst"
+},
+{
+"c": "link_",
+"t": "source.rst entity.name.tag"
+},
+{
+"c": ".",
+"t": "source.rst"
+},
+{
+"c": "A ",
+"t": "source.rst"
+},
+{
+"c": "`fancier link`_",
+"t": "source.rst entity.name.tag"
+},
+{
+"c": " .",
+"t": "source.rst"
+},
+{
+"c": ".. _link: ",
+"t": "source.rst entity.name.tag.anchor"
+},
+{
+"c": "https://docutils.sourceforge.io/",
+"t": "source.rst"
+},
+{
+"c": ".. _fancier link: ",
+"t": "source.rst entity.name.tag.anchor"
+},
+{
+"c": "https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html",
+"t": "source.rst"
+},
+{
+"c": "An ",
+"t": "source.rst"
+},
+{
+"c": "`inline link <https://code.visualstudio.com>`__",
+"t": "source.rst entity.name.tag"
+},
+{
+"c": " .",
+"t": "source.rst"
+},
+{
+"c": ".. image::",
+"t": "source.rst keyword.control"
+},
+{
+"c": " https://code.visualstudio.com/assets/images/code-stable.png",
+"t": "source.rst variable"
+},
+{
+"c": ".. function: example()",
+"t": "source.rst comment.block"
+},
+{
+"c": "   :module: mod",
+"t": "source.rst comment.block comment.block"
+},
+{
+"c": ":sub:",
+"t": "source.rst keyword.control"
+},
+{
+"c": "`subscript`",
+"t": "source.rst entity.name.tag"
+},
+{
+"c": ":sup:",
+"t": "source.rst keyword.control"
+},
+{
+"c": "`superscript`",
+"t": "source.rst entity.name.tag"
+},
+{
+"c": ".. This is a comment.",
+"t": "source.rst comment.block"
+},
+{
+"c": "..",
+"t": "source.rst comment.block"
+},
+{
+"c": "  And a bigger,",
+"t": "source.rst comment.block"
+},
+{
+"c": "  longer comment.",
+"t": "source.rst comment.block"
+},
+{
+"c": "A ",
+"t": "source.rst"
+},
+{
+"c": "|subst|",
+"t": "source.rst entity.name.tag"
+},
+{
+"c": " of something.",
+"t": "source.rst"
+},
+{
+"c": "..",
+"t": "source.rst keyword.control"
+},
+{
+"c": " ",
+"t": "source.rst"
+},
+{
+"c": "|subst|",
+"t": "source.rst entity.name.tag"
+},
+{
+"c": " ",
+"t": "source.rst"
+},
+{
+"c": "replace::",
+"t": "source.rst keyword.control"
+},
+{
+"c": " substitution",
+"t": "source.rst"
+}
+]

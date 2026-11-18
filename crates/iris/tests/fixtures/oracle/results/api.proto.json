@@ -1,0 +1,613 @@
+{
+ "scope": "source.proto",
+ "lines": [
+  [
+   [
+    0,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    6,
+    "source.proto"
+   ],
+   [
+    7,
+    "source.proto keyword.operator.assignment.proto"
+   ],
+   [
+    8,
+    "source.proto"
+   ],
+   [
+    9,
+    "source.proto string.quoted.double.proto.syntax"
+   ],
+   [
+    17,
+    "source.proto punctuation.terminator.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    7,
+    "source.proto"
+   ],
+   [
+    8,
+    "source.proto string.unquoted.proto.package"
+   ],
+   [
+    16,
+    "source.proto punctuation.terminator.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    6,
+    "source.proto"
+   ],
+   [
+    7,
+    "source.proto string.quoted.double.proto.import"
+   ],
+   [
+    40,
+    "source.proto punctuation.terminator.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    6,
+    "source.proto"
+   ],
+   [
+    7,
+    "source.proto support.other.proto"
+   ],
+   [
+    17,
+    "source.proto"
+   ],
+   [
+    18,
+    "source.proto keyword.operator.assignment.proto"
+   ],
+   [
+    19,
+    "source.proto"
+   ],
+   [
+    20,
+    "source.proto string.quoted.double.proto"
+   ],
+   [
+    42,
+    "source.proto punctuation.terminator.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto comment.line.double-slash.proto"
+   ],
+   [
+    2,
+    "source.proto comment.line.double-slash.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    7,
+    "source.proto"
+   ],
+   [
+    8,
+    "source.proto entity.name.class.message.proto"
+   ],
+   [
+    13,
+    "source.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ],
+   [
+    2,
+    "source.proto storage.type.proto"
+   ],
+   [
+    8,
+    "source.proto"
+   ],
+   [
+    9,
+    "source.proto variable.other.proto"
+   ],
+   [
+    10,
+    "source.proto"
+   ],
+   [
+    11,
+    "source.proto keyword.operator.assignment.proto"
+   ],
+   [
+    12,
+    "source.proto"
+   ],
+   [
+    13,
+    "source.proto constant.numeric.proto"
+   ],
+   [
+    14,
+    "source.proto punctuation.terminator.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ],
+   [
+    2,
+    "source.proto storage.type.proto"
+   ],
+   [
+    8,
+    "source.proto"
+   ],
+   [
+    9,
+    "source.proto variable.other.proto"
+   ],
+   [
+    10,
+    "source.proto"
+   ],
+   [
+    11,
+    "source.proto keyword.operator.assignment.proto"
+   ],
+   [
+    12,
+    "source.proto"
+   ],
+   [
+    13,
+    "source.proto constant.numeric.proto"
+   ],
+   [
+    14,
+    "source.proto punctuation.terminator.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ],
+   [
+    2,
+    "source.proto storage.modifier.proto"
+   ],
+   [
+    10,
+    "source.proto"
+   ],
+   [
+    11,
+    "source.proto storage.type.proto"
+   ],
+   [
+    17,
+    "source.proto"
+   ],
+   [
+    18,
+    "source.proto variable.other.proto"
+   ],
+   [
+    24,
+    "source.proto"
+   ],
+   [
+    25,
+    "source.proto keyword.operator.assignment.proto"
+   ],
+   [
+    26,
+    "source.proto"
+   ],
+   [
+    27,
+    "source.proto constant.numeric.proto"
+   ],
+   [
+    28,
+    "source.proto punctuation.terminator.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ],
+   [
+    2,
+    "source.proto storage.type.proto"
+   ],
+   [
+    5,
+    "source.proto punctuation.definition.typeparameters.begin.proto"
+   ],
+   [
+    6,
+    "source.proto storage.type.proto"
+   ],
+   [
+    12,
+    "source.proto"
+   ],
+   [
+    14,
+    "source.proto storage.type.proto"
+   ],
+   [
+    19,
+    "source.proto punctuation.definition.typeparameters.end.proto"
+   ],
+   [
+    20,
+    "source.proto"
+   ],
+   [
+    21,
+    "source.proto variable.other.proto"
+   ],
+   [
+    27,
+    "source.proto"
+   ],
+   [
+    28,
+    "source.proto keyword.operator.assignment.proto"
+   ],
+   [
+    29,
+    "source.proto"
+   ],
+   [
+    30,
+    "source.proto constant.numeric.proto"
+   ],
+   [
+    31,
+    "source.proto punctuation.terminator.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ],
+   [
+    2,
+    "source.proto storage.type.proto"
+   ],
+   [
+    27,
+    "source.proto"
+   ],
+   [
+    28,
+    "source.proto variable.other.proto"
+   ],
+   [
+    32,
+    "source.proto"
+   ],
+   [
+    33,
+    "source.proto keyword.operator.assignment.proto"
+   ],
+   [
+    34,
+    "source.proto"
+   ],
+   [
+    35,
+    "source.proto constant.numeric.proto"
+   ],
+   [
+    36,
+    "source.proto punctuation.terminator.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    4,
+    "source.proto"
+   ],
+   [
+    5,
+    "source.proto entity.name.class.proto"
+   ],
+   [
+    9,
+    "source.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ],
+   [
+    2,
+    "source.proto variable.other.proto"
+   ],
+   [
+    18,
+    "source.proto"
+   ],
+   [
+    19,
+    "source.proto keyword.operator.assignment.proto"
+   ],
+   [
+    20,
+    "source.proto"
+   ],
+   [
+    21,
+    "source.proto constant.numeric.proto"
+   ],
+   [
+    22,
+    "source.proto punctuation.terminator.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ],
+   [
+    2,
+    "source.proto variable.other.proto"
+   ],
+   [
+    13,
+    "source.proto"
+   ],
+   [
+    14,
+    "source.proto keyword.operator.assignment.proto"
+   ],
+   [
+    15,
+    "source.proto"
+   ],
+   [
+    16,
+    "source.proto constant.numeric.proto"
+   ],
+   [
+    17,
+    "source.proto punctuation.terminator.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    7,
+    "source.proto"
+   ],
+   [
+    8,
+    "source.proto entity.name.class.message.proto"
+   ],
+   [
+    14,
+    "source.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ],
+   [
+    2,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    5,
+    "source.proto"
+   ],
+   [
+    6,
+    "source.proto entity.name.function"
+   ],
+   [
+    14,
+    "source.proto"
+   ],
+   [
+    15,
+    "source.proto entity.name.class.proto"
+   ],
+   [
+    30,
+    "source.proto"
+   ],
+   [
+    32,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    39,
+    "source.proto"
+   ],
+   [
+    41,
+    "source.proto entity.name.class.proto"
+   ],
+   [
+    46,
+    "source.proto"
+   ],
+   [
+    47,
+    "source.proto punctuation.terminator.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ],
+   [
+    2,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    5,
+    "source.proto"
+   ],
+   [
+    6,
+    "source.proto entity.name.function"
+   ],
+   [
+    11,
+    "source.proto"
+   ],
+   [
+    12,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    18,
+    "source.proto"
+   ],
+   [
+    19,
+    "source.proto entity.name.class.proto"
+   ],
+   [
+    24,
+    "source.proto"
+   ],
+   [
+    26,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    33,
+    "source.proto"
+   ],
+   [
+    35,
+    "source.proto keyword.other.proto"
+   ],
+   [
+    41,
+    "source.proto"
+   ],
+   [
+    42,
+    "source.proto entity.name.class.proto"
+   ],
+   [
+    47,
+    "source.proto"
+   ],
+   [
+    50,
+    "source.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.proto"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,198 @@
+[
+{
+"c": "<",
+"t": "text.html.php meta.embedded.block.html meta.tag.metadata.script.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "script",
+"t": "text.html.php meta.embedded.block.html meta.tag.metadata.script.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.php meta.embedded.block.html meta.tag.metadata.script.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "    ",
+"t": "text.html.php meta.embedded.block.html source.js"
+},
+{
+"c": "...",
+"t": "text.html.php meta.embedded.block.html source.js keyword.operator.spread.js"
+},
+{
+"c": "        ",
+"t": "text.html.php meta.embedded.block.html source.js"
+},
+{
+"c": "<?php",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php punctuation.section.embedded.begin.php"
+},
+{
+"c": "            ",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php"
+},
+{
+"c": "foreach",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php keyword.control.foreach.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php punctuation.definition.begin.bracket.round.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "actID",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php"
+},
+{
+"c": "AS",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php keyword.operator.as.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "act",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php punctuation.definition.end.bracket.round.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php"
+},
+{
+"c": "{",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php punctuation.definition.begin.bracket.curly.php"
+},
+{
+"c": "                ",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php"
+},
+{
+"c": "echo",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php support.function.construct.output.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php"
+},
+{
+"c": "'",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php string.quoted.single.php punctuation.definition.string.begin.php"
+},
+{
+"c": "divNames.push(",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php string.quoted.single.php"
+},
+{
+"c": "\\'",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php string.quoted.single.php constant.character.escape.php"
+},
+{
+"c": "[nid=",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php string.quoted.single.php"
+},
+{
+"c": "'",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php string.quoted.single.php punctuation.definition.string.end.php"
+},
+{
+"c": ".",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php keyword.operator.string.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "act",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": ".",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php keyword.operator.string.php"
+},
+{
+"c": "'",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php string.quoted.single.php punctuation.definition.string.begin.php"
+},
+{
+"c": "]",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php string.quoted.single.php"
+},
+{
+"c": "\\'",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php string.quoted.single.php constant.character.escape.php"
+},
+{
+"c": ");",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php string.quoted.single.php"
+},
+{
+"c": "'",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php string.quoted.single.php punctuation.definition.string.end.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "             ",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php"
+},
+{
+"c": "}",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php punctuation.definition.end.bracket.curly.php"
+},
+{
+"c": "        ",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php source.php"
+},
+{
+"c": "?",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php punctuation.section.embedded.end.php source.php"
+},
+{
+"c": ">",
+"t": "text.html.php meta.embedded.block.html source.js meta.embedded.block.php punctuation.section.embedded.end.php"
+},
+{
+"c": "    ",
+"t": "text.html.php meta.embedded.block.html source.js"
+},
+{
+"c": "...",
+"t": "text.html.php meta.embedded.block.html source.js keyword.operator.spread.js"
+},
+{
+"c": "<",
+"t": "text.html.php meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.begin.html source.js-ignored-vscode"
+},
+{
+"c": "/",
+"t": "text.html.php meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "script",
+"t": "text.html.php meta.embedded.block.html meta.tag.metadata.script.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.php meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.end.html"
+}
+]

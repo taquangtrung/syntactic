@@ -1,0 +1,82 @@
+[
+{
+"c": "rowData",
+"t": "source.ts meta.function-call.ts variable.other.object.ts"
+},
+{
+"c": ".",
+"t": "source.ts meta.function-call.ts punctuation.accessor.ts"
+},
+{
+"c": "push",
+"t": "source.ts meta.function-call.ts entity.name.function.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": "callback",
+"t": "source.ts meta.function-call.ts entity.name.function.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": "new",
+"t": "source.ts new.expr.ts keyword.operator.new.ts"
+},
+{
+"c": " ",
+"t": "source.ts new.expr.ts"
+},
+{
+"c": "Cell",
+"t": "source.ts new.expr.ts meta.function-call.ts entity.name.function.ts"
+},
+{
+"c": "(",
+"t": "source.ts new.expr.ts meta.brace.round.ts"
+},
+{
+"c": "row",
+"t": "source.ts new.expr.ts variable.other.readwrite.ts"
+},
+{
+"c": ",",
+"t": "source.ts new.expr.ts punctuation.separator.comma.ts"
+},
+{
+"c": " ",
+"t": "source.ts new.expr.ts"
+},
+{
+"c": "col",
+"t": "source.ts new.expr.ts variable.other.readwrite.ts"
+},
+{
+"c": ",",
+"t": "source.ts new.expr.ts punctuation.separator.comma.ts"
+},
+{
+"c": " ",
+"t": "source.ts new.expr.ts"
+},
+{
+"c": "false",
+"t": "source.ts new.expr.ts constant.language.boolean.false.ts"
+},
+{
+"c": ")",
+"t": "source.ts new.expr.ts meta.brace.round.ts"
+},
+{
+"c": "))",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+}
+]

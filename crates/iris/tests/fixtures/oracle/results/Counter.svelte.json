@@ -1,0 +1,967 @@
+{
+ "scope": "source.svelte",
+ "lines": [
+  [
+   [
+    0,
+    "source.svelte meta.script.svelte meta.tag.start.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    1,
+    "source.svelte meta.script.svelte meta.tag.start.svelte entity.name.tag.svelte"
+   ],
+   [
+    7,
+    "source.svelte meta.script.svelte meta.tag.start.svelte punctuation.definition.tag.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js"
+   ],
+   [
+    2,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js keyword.control.import.js"
+   ],
+   [
+    8,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js"
+   ],
+   [
+    9,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js meta.block.js punctuation.definition.block.js"
+   ],
+   [
+    10,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js meta.block.js"
+   ],
+   [
+    11,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js meta.block.js variable.other.readwrite.alias.js"
+   ],
+   [
+    18,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js meta.block.js"
+   ],
+   [
+    19,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js meta.block.js punctuation.definition.block.js"
+   ],
+   [
+    20,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js"
+   ],
+   [
+    21,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js keyword.control.from.js"
+   ],
+   [
+    25,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js"
+   ],
+   [
+    26,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js string.quoted.double.js punctuation.definition.string.begin.js"
+   ],
+   [
+    27,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js string.quoted.double.js"
+   ],
+   [
+    33,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.import.js string.quoted.double.js punctuation.definition.string.end.js"
+   ],
+   [
+    34,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js punctuation.terminator.statement.js"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js"
+   ],
+   [
+    2,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js keyword.control.export.js"
+   ],
+   [
+    8,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js"
+   ],
+   [
+    9,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js storage.type.js"
+   ],
+   [
+    12,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js"
+   ],
+   [
+    13,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+   ],
+   [
+    18,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js meta.var-single-variable.expr.js"
+   ],
+   [
+    19,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js keyword.operator.assignment.js"
+   ],
+   [
+    20,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js"
+   ],
+   [
+    21,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js constant.numeric.decimal.js"
+   ],
+   [
+    22,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js punctuation.terminator.statement.js"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js"
+   ],
+   [
+    2,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js storage.type.js"
+   ],
+   [
+    5,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js"
+   ],
+   [
+    6,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+   ],
+   [
+    11,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js meta.var-single-variable.expr.js"
+   ],
+   [
+    12,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js keyword.operator.assignment.js"
+   ],
+   [
+    13,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js"
+   ],
+   [
+    14,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.var.expr.js variable.other.readwrite.js"
+   ],
+   [
+    19,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js punctuation.terminator.statement.js"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js"
+   ],
+   [
+    2,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js entity.name.label.js"
+   ],
+   [
+    3,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js punctuation.separator.label.js"
+   ],
+   [
+    4,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js"
+   ],
+   [
+    5,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js variable.other.readwrite.js"
+   ],
+   [
+    12,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js"
+   ],
+   [
+    13,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js keyword.operator.assignment.js"
+   ],
+   [
+    14,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js"
+   ],
+   [
+    15,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js variable.other.readwrite.js"
+   ],
+   [
+    20,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js"
+   ],
+   [
+    21,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js keyword.operator.arithmetic.js"
+   ],
+   [
+    22,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js"
+   ],
+   [
+    23,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js constant.numeric.decimal.js"
+   ],
+   [
+    24,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js punctuation.terminator.statement.js"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js"
+   ],
+   [
+    2,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.function-call.js entity.name.function.js"
+   ],
+   [
+    9,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.brace.round.js"
+   ],
+   [
+    10,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.arrow.js meta.parameters.js punctuation.definition.parameters.begin.js"
+   ],
+   [
+    11,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.arrow.js meta.parameters.js punctuation.definition.parameters.end.js"
+   ],
+   [
+    12,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.arrow.js"
+   ],
+   [
+    13,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.arrow.js storage.type.function.arrow.js"
+   ],
+   [
+    15,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.arrow.js"
+   ],
+   [
+    16,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.function-call.js variable.other.object.js"
+   ],
+   [
+    23,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.function-call.js punctuation.accessor.js"
+   ],
+   [
+    24,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.function-call.js entity.name.function.js"
+   ],
+   [
+    27,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.brace.round.js"
+   ],
+   [
+    28,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js string.quoted.double.js punctuation.definition.string.begin.js"
+   ],
+   [
+    29,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js string.quoted.double.js"
+   ],
+   [
+    36,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js string.quoted.double.js punctuation.definition.string.end.js"
+   ],
+   [
+    37,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.brace.round.js"
+   ],
+   [
+    38,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js meta.brace.round.js"
+   ],
+   [
+    39,
+    "source.svelte meta.script.svelte meta.embedded.block.svelte source.js punctuation.terminator.statement.js"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.script.svelte meta.tag.end.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    2,
+    "source.svelte meta.script.svelte meta.tag.end.svelte entity.name.tag.svelte"
+   ],
+   [
+    8,
+    "source.svelte meta.script.svelte meta.tag.end.svelte punctuation.definition.tag.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte text.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    1,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte entity.name.tag.svelte"
+   ],
+   [
+    7,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte"
+   ],
+   [
+    8,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte keyword.control.svelte"
+   ],
+   [
+    10,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte punctuation.definition.keyword.svelte"
+   ],
+   [
+    11,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte entity.name.type.svelte"
+   ],
+   [
+    16,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte punctuation.separator.key-value.svelte"
+   ],
+   [
+    17,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte punctuation.section.embedded.begin.svelte"
+   ],
+   [
+    18,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte meta.embedded.expression.svelte source.ts meta.arrow.ts meta.parameters.ts punctuation.definition.parameters.begin.ts"
+   ],
+   [
+    19,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte meta.embedded.expression.svelte source.ts meta.arrow.ts meta.parameters.ts punctuation.definition.parameters.end.ts"
+   ],
+   [
+    20,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte meta.embedded.expression.svelte source.ts meta.arrow.ts"
+   ],
+   [
+    21,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte meta.embedded.expression.svelte source.ts meta.arrow.ts storage.type.function.arrow.ts"
+   ],
+   [
+    23,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte meta.embedded.expression.svelte source.ts meta.arrow.ts"
+   ],
+   [
+    24,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte meta.embedded.expression.svelte source.ts variable.other.readwrite.ts"
+   ],
+   [
+    29,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    30,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte meta.embedded.expression.svelte source.ts keyword.operator.assignment.compound.ts"
+   ],
+   [
+    32,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    33,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte meta.embedded.expression.svelte source.ts constant.numeric.decimal.ts"
+   ],
+   [
+    34,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.on.svelte punctuation.section.embedded.end.svelte"
+   ],
+   [
+    35,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte"
+   ],
+   [
+    36,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.class.svelte entity.other.attribute-name.svelte"
+   ],
+   [
+    41,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.class.svelte punctuation.definition.keyword.svelte"
+   ],
+   [
+    42,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.class.svelte entity.other.attribute-name.class.svelte"
+   ],
+   [
+    45,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.class.svelte punctuation.separator.key-value.svelte"
+   ],
+   [
+    46,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.class.svelte punctuation.section.embedded.begin.svelte"
+   ],
+   [
+    47,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.class.svelte meta.embedded.expression.svelte source.ts variable.other.readwrite.ts"
+   ],
+   [
+    52,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.class.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    53,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.class.svelte meta.embedded.expression.svelte source.ts keyword.operator.relational.ts"
+   ],
+   [
+    54,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.class.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    55,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.class.svelte meta.embedded.expression.svelte source.ts constant.numeric.decimal.ts"
+   ],
+   [
+    56,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte meta.directive.class.svelte punctuation.section.embedded.end.svelte"
+   ],
+   [
+    57,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.start.svelte punctuation.definition.tag.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte text.svelte"
+   ],
+   [
+    10,
+    "source.svelte punctuation.section.embedded.begin.svelte"
+   ],
+   [
+    11,
+    "source.svelte meta.embedded.expression.svelte source.ts variable.other.readwrite.ts"
+   ],
+   [
+    16,
+    "source.svelte punctuation.section.embedded.end.svelte"
+   ],
+   [
+    17,
+    "source.svelte text.svelte"
+   ],
+   [
+    18,
+    "source.svelte punctuation.section.embedded.begin.svelte"
+   ],
+   [
+    19,
+    "source.svelte meta.embedded.expression.svelte source.ts variable.other.readwrite.ts"
+   ],
+   [
+    24,
+    "source.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    25,
+    "source.svelte meta.embedded.expression.svelte source.ts keyword.operator.comparison.ts"
+   ],
+   [
+    28,
+    "source.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    29,
+    "source.svelte meta.embedded.expression.svelte source.ts constant.numeric.decimal.ts"
+   ],
+   [
+    30,
+    "source.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    31,
+    "source.svelte meta.embedded.expression.svelte source.ts keyword.operator.ternary.ts"
+   ],
+   [
+    32,
+    "source.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    33,
+    "source.svelte meta.embedded.expression.svelte source.ts string.quoted.double.ts punctuation.definition.string.begin.ts"
+   ],
+   [
+    34,
+    "source.svelte meta.embedded.expression.svelte source.ts string.quoted.double.ts"
+   ],
+   [
+    38,
+    "source.svelte meta.embedded.expression.svelte source.ts string.quoted.double.ts punctuation.definition.string.end.ts"
+   ],
+   [
+    39,
+    "source.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    40,
+    "source.svelte meta.embedded.expression.svelte source.ts keyword.operator.ternary.ts"
+   ],
+   [
+    41,
+    "source.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    42,
+    "source.svelte meta.embedded.expression.svelte source.ts string.quoted.double.ts punctuation.definition.string.begin.ts"
+   ],
+   [
+    43,
+    "source.svelte meta.embedded.expression.svelte source.ts string.quoted.double.ts"
+   ],
+   [
+    48,
+    "source.svelte meta.embedded.expression.svelte source.ts string.quoted.double.ts punctuation.definition.string.end.ts"
+   ],
+   [
+    49,
+    "source.svelte punctuation.section.embedded.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.end.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    2,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.end.svelte entity.name.tag.svelte"
+   ],
+   [
+    8,
+    "source.svelte meta.scope.tag.button.svelte meta.tag.end.svelte punctuation.definition.tag.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte text.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.special.if.svelte meta.special.start.svelte punctuation.definition.block.begin.svelte"
+   ],
+   [
+    1,
+    "source.svelte meta.special.if.svelte meta.special.start.svelte punctuation.definition.keyword.svelte"
+   ],
+   [
+    2,
+    "source.svelte meta.special.if.svelte meta.special.start.svelte keyword.control.conditional.svelte"
+   ],
+   [
+    4,
+    "source.svelte meta.special.if.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    5,
+    "source.svelte meta.special.if.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts variable.other.readwrite.ts"
+   ],
+   [
+    12,
+    "source.svelte meta.special.if.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    13,
+    "source.svelte meta.special.if.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts keyword.operator.relational.ts"
+   ],
+   [
+    14,
+    "source.svelte meta.special.if.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    15,
+    "source.svelte meta.special.if.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts constant.numeric.decimal.ts"
+   ],
+   [
+    17,
+    "source.svelte meta.special.if.svelte meta.special.start.svelte punctuation.definition.block.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte text.svelte"
+   ],
+   [
+    2,
+    "source.svelte meta.scope.tag.p.svelte meta.tag.start.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    3,
+    "source.svelte meta.scope.tag.p.svelte meta.tag.start.svelte entity.name.tag.svelte"
+   ],
+   [
+    4,
+    "source.svelte meta.scope.tag.p.svelte meta.tag.start.svelte punctuation.definition.tag.end.svelte"
+   ],
+   [
+    5,
+    "source.svelte text.svelte"
+   ],
+   [
+    10,
+    "source.svelte punctuation.section.embedded.begin.svelte"
+   ],
+   [
+    11,
+    "source.svelte meta.embedded.expression.svelte source.ts variable.other.readwrite.ts"
+   ],
+   [
+    18,
+    "source.svelte punctuation.section.embedded.end.svelte"
+   ],
+   [
+    19,
+    "source.svelte meta.scope.tag.p.svelte meta.tag.end.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    21,
+    "source.svelte meta.scope.tag.p.svelte meta.tag.end.svelte entity.name.tag.svelte"
+   ],
+   [
+    22,
+    "source.svelte meta.scope.tag.p.svelte meta.tag.end.svelte punctuation.definition.tag.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.special.else.svelte punctuation.definition.block.begin.svelte"
+   ],
+   [
+    1,
+    "source.svelte meta.special.else.svelte punctuation.definition.keyword.svelte"
+   ],
+   [
+    2,
+    "source.svelte meta.special.else.svelte keyword.control.conditional.svelte"
+   ],
+   [
+    6,
+    "source.svelte meta.special.else.svelte punctuation.definition.block.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte text.svelte"
+   ],
+   [
+    2,
+    "source.svelte meta.scope.tag.p.svelte meta.tag.start.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    3,
+    "source.svelte meta.scope.tag.p.svelte meta.tag.start.svelte entity.name.tag.svelte"
+   ],
+   [
+    4,
+    "source.svelte meta.scope.tag.p.svelte meta.tag.start.svelte punctuation.definition.tag.end.svelte"
+   ],
+   [
+    5,
+    "source.svelte text.svelte"
+   ],
+   [
+    10,
+    "source.svelte meta.scope.tag.p.svelte meta.tag.end.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    12,
+    "source.svelte meta.scope.tag.p.svelte meta.tag.end.svelte entity.name.tag.svelte"
+   ],
+   [
+    13,
+    "source.svelte meta.scope.tag.p.svelte meta.tag.end.svelte punctuation.definition.tag.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.special.if.svelte meta.special.end.svelte punctuation.definition.block.begin.svelte"
+   ],
+   [
+    1,
+    "source.svelte meta.special.if.svelte meta.special.end.svelte punctuation.definition.keyword.svelte"
+   ],
+   [
+    2,
+    "source.svelte meta.special.if.svelte meta.special.end.svelte keyword.control.conditional.svelte"
+   ],
+   [
+    4,
+    "source.svelte meta.special.if.svelte meta.special.end.svelte punctuation.definition.block.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte text.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte punctuation.definition.block.begin.svelte"
+   ],
+   [
+    1,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte punctuation.definition.keyword.svelte"
+   ],
+   [
+    2,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte keyword.control.svelte"
+   ],
+   [
+    6,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte"
+   ],
+   [
+    7,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts meta.array.literal.ts meta.brace.square.ts"
+   ],
+   [
+    8,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts meta.array.literal.ts constant.numeric.decimal.ts"
+   ],
+   [
+    9,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts meta.array.literal.ts punctuation.separator.comma.ts"
+   ],
+   [
+    10,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts meta.array.literal.ts"
+   ],
+   [
+    11,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts meta.array.literal.ts constant.numeric.decimal.ts"
+   ],
+   [
+    12,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts meta.array.literal.ts punctuation.separator.comma.ts"
+   ],
+   [
+    13,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts meta.array.literal.ts"
+   ],
+   [
+    14,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts meta.array.literal.ts constant.numeric.decimal.ts"
+   ],
+   [
+    15,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts meta.array.literal.ts meta.brace.square.ts"
+   ],
+   [
+    16,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte"
+   ],
+   [
+    17,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte keyword.control.as.svelte"
+   ],
+   [
+    19,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    20,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts variable.other.readwrite.ts"
+   ],
+   [
+    21,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts"
+   ],
+   [
+    22,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.brace.round.svelte"
+   ],
+   [
+    23,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.embedded.expression.svelte source.ts variable.other.readwrite.ts"
+   ],
+   [
+    24,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte meta.brace.round.svelte"
+   ],
+   [
+    25,
+    "source.svelte meta.special.each.svelte meta.special.start.svelte punctuation.definition.block.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte text.svelte"
+   ],
+   [
+    2,
+    "source.svelte meta.scope.tag.span.svelte meta.tag.start.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    3,
+    "source.svelte meta.scope.tag.span.svelte meta.tag.start.svelte entity.name.tag.svelte"
+   ],
+   [
+    7,
+    "source.svelte meta.scope.tag.span.svelte meta.tag.start.svelte punctuation.definition.tag.end.svelte"
+   ],
+   [
+    8,
+    "source.svelte punctuation.section.embedded.begin.svelte"
+   ],
+   [
+    9,
+    "source.svelte meta.embedded.expression.svelte source.ts variable.other.readwrite.ts"
+   ],
+   [
+    10,
+    "source.svelte punctuation.section.embedded.end.svelte"
+   ],
+   [
+    11,
+    "source.svelte meta.scope.tag.span.svelte meta.tag.end.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    13,
+    "source.svelte meta.scope.tag.span.svelte meta.tag.end.svelte entity.name.tag.svelte"
+   ],
+   [
+    17,
+    "source.svelte meta.scope.tag.span.svelte meta.tag.end.svelte punctuation.definition.tag.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.special.each.svelte meta.special.end.svelte punctuation.definition.block.begin.svelte"
+   ],
+   [
+    1,
+    "source.svelte meta.special.each.svelte meta.special.end.svelte punctuation.definition.keyword.svelte"
+   ],
+   [
+    2,
+    "source.svelte meta.special.each.svelte meta.special.end.svelte keyword.control.svelte"
+   ],
+   [
+    6,
+    "source.svelte meta.special.each.svelte meta.special.end.svelte punctuation.definition.block.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte text.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.style.svelte meta.tag.start.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    1,
+    "source.svelte meta.style.svelte meta.tag.start.svelte entity.name.tag.svelte"
+   ],
+   [
+    6,
+    "source.svelte meta.style.svelte meta.tag.start.svelte punctuation.definition.tag.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css"
+   ],
+   [
+    2,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css meta.selector.css entity.name.tag.css"
+   ],
+   [
+    8,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css"
+   ],
+   [
+    9,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+   ],
+   [
+    10,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css meta.property-list.css"
+   ],
+   [
+    11,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+   ],
+   [
+    20,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css meta.property-list.css punctuation.separator.key-value.css"
+   ],
+   [
+    21,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css meta.property-list.css"
+   ],
+   [
+    22,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+   ],
+   [
+    23,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css meta.property-list.css meta.property-value.css constant.numeric.css keyword.other.unit.em.css"
+   ],
+   [
+    25,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css meta.property-list.css punctuation.terminator.rule.css"
+   ],
+   [
+    26,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css meta.property-list.css"
+   ],
+   [
+    27,
+    "source.svelte meta.style.svelte meta.embedded.block.svelte source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.svelte meta.style.svelte meta.tag.end.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    2,
+    "source.svelte meta.style.svelte meta.tag.end.svelte entity.name.tag.svelte"
+   ],
+   [
+    7,
+    "source.svelte meta.style.svelte meta.tag.end.svelte punctuation.definition.tag.end.svelte"
+   ]
+  ]
+ ]
+}

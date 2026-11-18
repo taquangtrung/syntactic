@@ -1,0 +1,18 @@
+// A build configuration
+package {
+    name "orbit"
+    version "0.3.1"
+    authors "Ada" "Lin"
+}
+
+dependencies {
+    serde "1.0" features="derive" optional=#false
+    tokio version="1.38"
+}
+
+/- disabled {
+    flag #true
+}
+
+numbers 1 2.5 -3 0x1F 1e10
+raw r#"a "raw" string"#

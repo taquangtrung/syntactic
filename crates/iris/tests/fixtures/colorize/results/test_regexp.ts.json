@@ -1,0 +1,782 @@
+[
+{
+"c": "const",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "a",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts string.regexp.ts"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.begin.ts"
+},
+{
+"c": "\\\\",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.character.escape.backslash.regexp"
+},
+{
+"c": "\\xFF",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.character.numeric.regexp"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.end.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "const",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "b",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts string.regexp.ts"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.begin.ts"
+},
+{
+"c": "[",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": ".",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.set.regexp constant.other.character-class.regexp"
+},
+{
+"c": "*+",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.set.regexp"
+},
+{
+"c": "\\-?",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.set.regexp constant.other.character-class.range.regexp"
+},
+{
+"c": "^${}()|[",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.set.regexp"
+},
+{
+"c": "\\]\\\\",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.set.regexp constant.character.escape.backslash.regexp"
+},
+{
+"c": "]",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.end.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "const",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "c",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts string.regexp.ts"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.begin.ts"
+},
+{
+"c": "\\r\\n",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.regexp"
+},
+{
+"c": "|",
+"t": "source.ts meta.var.expr.ts string.regexp.ts keyword.operator.or.regexp"
+},
+{
+"c": "\\r",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.regexp"
+},
+{
+"c": "|",
+"t": "source.ts meta.var.expr.ts string.regexp.ts keyword.operator.or.regexp"
+},
+{
+"c": "\\n",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.regexp"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.end.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "const",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "d",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts string.regexp.ts"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.begin.ts"
+},
+{
+"c": "\\/\\/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.character.escape.backslash.regexp"
+},
+{
+"c": "# sourceMappingURL=",
+"t": "source.ts meta.var.expr.ts string.regexp.ts"
+},
+{
+"c": "[",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": "^",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.set.regexp keyword.operator.negation.regexp"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.set.regexp"
+},
+{
+"c": "]",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": "+",
+"t": "source.ts meta.var.expr.ts string.regexp.ts keyword.operator.quantifier.regexp"
+},
+{
+"c": "$",
+"t": "source.ts meta.var.expr.ts string.regexp.ts keyword.control.anchor.regexp"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.end.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "const",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "e",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts string.regexp.ts"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.begin.ts"
+},
+{
+"c": "<%=",
+"t": "source.ts meta.var.expr.ts string.regexp.ts"
+},
+{
+"c": "\\s",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.regexp"
+},
+{
+"c": "*",
+"t": "source.ts meta.var.expr.ts string.regexp.ts keyword.operator.quantifier.regexp"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "[",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": "^",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp constant.other.character-class.set.regexp keyword.operator.negation.regexp"
+},
+{
+"c": "\\s",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp constant.other.character-class.set.regexp constant.other.character-class.regexp"
+},
+{
+"c": "]",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": "+",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp keyword.operator.quantifier.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "\\s",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.other.character-class.regexp"
+},
+{
+"c": "*",
+"t": "source.ts meta.var.expr.ts string.regexp.ts keyword.operator.quantifier.regexp"
+},
+{
+"c": "%>",
+"t": "source.ts meta.var.expr.ts string.regexp.ts"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.end.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "const",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "f",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.begin.ts"
+},
+{
+"c": "```suggestion",
+"t": "source.ts meta.var.expr.ts string.regexp.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "\\u0020",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp constant.character.numeric.regexp"
+},
+{
+"c": "*",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp keyword.operator.quantifier.regexp"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "\\r\\n",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp constant.other.character-class.regexp"
+},
+{
+"c": "|",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp keyword.operator.or.regexp"
+},
+{
+"c": "\\n",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp constant.other.character-class.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": ")(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "(?<",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "suggestion",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp punctuation.definition.group.regexp variable.other.regexp"
+},
+{
+"c": ">",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "[",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": "\\s\\S",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp constant.other.character-class.set.regexp constant.other.character-class.regexp"
+},
+{
+"c": "]",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": "*?",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp keyword.operator.quantifier.regexp"
+},
+{
+"c": ")(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "\\r\\n",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp constant.other.character-class.regexp"
+},
+{
+"c": "|",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp keyword.operator.or.regexp"
+},
+{
+"c": "\\n",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp constant.other.character-class.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "?",
+"t": "source.ts meta.var.expr.ts string.regexp.ts keyword.operator.quantifier.regexp"
+},
+{
+"c": "```",
+"t": "source.ts meta.var.expr.ts string.regexp.ts"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.end.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "const",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "g",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": "  ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.begin.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "?<=",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.assertion.regexp meta.assertion.look-behind.regexp"
+},
+{
+"c": "^",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp keyword.control.anchor.regexp"
+},
+{
+"c": "|",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp keyword.operator.or.regexp"
+},
+{
+"c": "\\s",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp constant.other.character-class.regexp"
+},
+{
+"c": ")(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "?=",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.assertion.regexp meta.assertion.look-ahead.regexp"
+},
+{
+"c": "[",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": "a-z",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp constant.other.character-class.set.regexp constant.other.character-class.range.regexp"
+},
+{
+"c": "]",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "[",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": "a-z",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp constant.other.character-class.set.regexp constant.other.character-class.range.regexp"
+},
+{
+"c": "]",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "?=",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.assertion.regexp meta.assertion.look-ahead.regexp"
+},
+{
+"c": ".",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp constant.other.character-class.regexp"
+},
+{
+"c": "*",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp keyword.operator.quantifier.regexp"
+},
+{
+"c": "\\1",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp keyword.other.back-reference.regexp"
+},
+{
+"c": "$",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp keyword.control.anchor.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "\\(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.character.escape.backslash.regexp"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "[",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": "^",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp constant.other.character-class.set.regexp keyword.operator.negation.regexp"
+},
+{
+"c": "()",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp constant.other.character-class.set.regexp"
+},
+{
+"c": "]",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp constant.other.character-class.set.regexp punctuation.definition.character-class.regexp"
+},
+{
+"c": "*",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp keyword.operator.quantifier.regexp"
+},
+{
+"c": "0",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp"
+},
+{
+"c": "+",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp keyword.operator.quantifier.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "?<!",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.assertion.regexp meta.assertion.negative-look-behind.regexp"
+},
+{
+"c": "password",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp"
+},
+{
+"c": "|",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp keyword.operator.or.regexp"
+},
+{
+"c": "token",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "\\)",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.character.escape.backslash.regexp"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "?!",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.assertion.regexp meta.assertion.negative-look-ahead.regexp"
+},
+{
+"c": ".",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp constant.other.character-class.regexp"
+},
+{
+"c": "*?",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp keyword.operator.quantifier.regexp"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "password",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp meta.group.regexp"
+},
+{
+"c": "|",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp meta.group.regexp keyword.operator.or.regexp"
+},
+{
+"c": "token",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp meta.group.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "\\p",
+"t": "source.ts meta.var.expr.ts string.regexp.ts constant.character.escape.backslash.regexp"
+},
+{
+"c": "{L}",
+"t": "source.ts meta.var.expr.ts string.regexp.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "?:",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp punctuation.definition.group.regexp punctuation.definition.group.no-capture.regexp"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "?<=",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.assertion.regexp punctuation.definition.group.assertion.regexp meta.assertion.look-behind.regexp"
+},
+{
+"c": "\\(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.assertion.regexp constant.character.escape.backslash.regexp"
+},
+{
+"c": "\\d",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.assertion.regexp constant.other.character-class.regexp"
+},
+{
+"c": "{3}",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.assertion.regexp keyword.operator.quantifier.regexp"
+},
+{
+"c": "\\)",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.assertion.regexp constant.character.escape.backslash.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "-",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp"
+},
+{
+"c": "\\1",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp keyword.other.back-reference.regexp"
+},
+{
+"c": "|",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp keyword.operator.or.regexp"
+},
+{
+"c": "-",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp"
+},
+{
+"c": "\\1",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp keyword.other.back-reference.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "?!",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.assertion.regexp meta.assertion.negative-look-ahead.regexp"
+},
+{
+"c": "\\s",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp constant.other.character-class.regexp"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts string.regexp.ts meta.group.assertion.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "/",
+"t": "source.ts meta.var.expr.ts string.regexp.ts punctuation.definition.string.end.ts"
+},
+{
+"c": "u",
+"t": "source.ts meta.var.expr.ts string.regexp.ts keyword.other.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+}
+]

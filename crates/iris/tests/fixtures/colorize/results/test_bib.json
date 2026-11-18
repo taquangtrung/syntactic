@@ -1,0 +1,402 @@
+[
+{
+"c": "%  a sample bibliography file",
+"t": "text.bibtex comment.block.bibtex"
+},
+{
+"c": "%",
+"t": "text.bibtex comment.block.bibtex"
+},
+{
+"c": "@",
+"t": "text.bibtex meta.entry.braces.bibtex keyword.other.entry-type.bibtex punctuation.definition.keyword.bibtex"
+},
+{
+"c": "article",
+"t": "text.bibtex meta.entry.braces.bibtex keyword.other.entry-type.bibtex"
+},
+{
+"c": "{",
+"t": "text.bibtex meta.entry.braces.bibtex punctuation.section.entry.begin.bibtex"
+},
+{
+"c": "small",
+"t": "text.bibtex meta.entry.braces.bibtex entity.name.type.entry-key.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "author",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex support.function.key.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "=",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.separator.key-value.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "{",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.begin.bibtex"
+},
+{
+"c": "Freely, I.P.",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "}",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.end.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "title",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex support.function.key.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "=",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.separator.key-value.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "{",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.begin.bibtex"
+},
+{
+"c": "A small paper",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "}",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.end.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "journal",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex support.function.key.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "=",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.separator.key-value.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "{",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.begin.bibtex"
+},
+{
+"c": "The journal of small papers",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "}",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.end.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "year",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex support.function.key.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "=",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.separator.key-value.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "1997",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex constant.numeric.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "volume",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex support.function.key.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "=",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.separator.key-value.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "{",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.begin.bibtex"
+},
+{
+"c": "-1",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "}",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.end.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "note",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex support.function.key.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "=",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.separator.key-value.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "{",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.begin.bibtex"
+},
+{
+"c": "to appear",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "}",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.end.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "}",
+"t": "text.bibtex meta.entry.braces.bibtex punctuation.section.entry.end.bibtex"
+},
+{
+"c": "@",
+"t": "text.bibtex meta.entry.braces.bibtex keyword.other.entry-type.bibtex punctuation.definition.keyword.bibtex"
+},
+{
+"c": "article",
+"t": "text.bibtex meta.entry.braces.bibtex keyword.other.entry-type.bibtex"
+},
+{
+"c": "{",
+"t": "text.bibtex meta.entry.braces.bibtex punctuation.section.entry.begin.bibtex"
+},
+{
+"c": "big",
+"t": "text.bibtex meta.entry.braces.bibtex entity.name.type.entry-key.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "author",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex support.function.key.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "=",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.separator.key-value.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "{",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.begin.bibtex"
+},
+{
+"c": "Jass, Hugh",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "}",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.end.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "title",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex support.function.key.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "=",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.separator.key-value.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "{",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.begin.bibtex"
+},
+{
+"c": "A big paper",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "}",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.end.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "journal",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex support.function.key.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "=",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.separator.key-value.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "{",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.begin.bibtex"
+},
+{
+"c": "The journal of big papers",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "}",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.end.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "year",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex support.function.key.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "=",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.separator.key-value.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "7991",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex constant.numeric.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "volume",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex support.function.key.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "=",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.separator.key-value.bibtex"
+},
+{
+"c": " ",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "{",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.begin.bibtex"
+},
+{
+"c": "MCMXCVII",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex"
+},
+{
+"c": "}",
+"t": "text.bibtex meta.entry.braces.bibtex meta.key-assignment.bibtex punctuation.definition.string.end.bibtex"
+},
+{
+"c": ",",
+"t": "text.bibtex meta.entry.braces.bibtex"
+},
+{
+"c": "}",
+"t": "text.bibtex meta.entry.braces.bibtex punctuation.section.entry.end.bibtex"
+},
+{
+"c": "%  The authors mentioned here are almost, but not quite,",
+"t": "text.bibtex comment.block.bibtex"
+},
+{
+"c": "%  entirely unrelated to Matt Groening.",
+"t": "text.bibtex comment.block.bibtex"
+}
+]

@@ -1,0 +1,30 @@
+[
+{
+"c": "# dev",
+"t": "source.dotenv comment.line.dotenv"
+},
+{
+"c": "HELLO",
+"t": "source.dotenv variable.key.dotenv"
+},
+{
+"c": "=",
+"t": "source.dotenv keyword.operator.assignment.dotenv"
+},
+{
+"c": "123",
+"t": "source.dotenv property.value.dotenv"
+},
+{
+"c": "GOODBYE",
+"t": "source.dotenv variable.key.dotenv"
+},
+{
+"c": "=",
+"t": "source.dotenv keyword.operator.assignment.dotenv"
+},
+{
+"c": "456",
+"t": "source.dotenv property.value.dotenv"
+}
+]

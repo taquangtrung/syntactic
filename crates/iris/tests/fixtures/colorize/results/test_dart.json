@@ -1,0 +1,246 @@
+[
+{
+"c": "// from https://flutter.dev/",
+"t": "source.dart comment.line.double-slash.dart"
+},
+{
+"c": "import",
+"t": "source.dart meta.declaration.dart keyword.other.import.dart"
+},
+{
+"c": " ",
+"t": "source.dart meta.declaration.dart"
+},
+{
+"c": "'package:flutter/material.dart'",
+"t": "source.dart meta.declaration.dart string.interpolated.single.dart"
+},
+{
+"c": ";",
+"t": "source.dart meta.declaration.dart punctuation.terminator.dart"
+},
+{
+"c": "void",
+"t": "source.dart storage.type.primitive.dart"
+},
+{
+"c": " ",
+"t": "source.dart"
+},
+{
+"c": "main",
+"t": "source.dart entity.name.function.dart"
+},
+{
+"c": "() ",
+"t": "source.dart"
+},
+{
+"c": "async",
+"t": "source.dart keyword.control.dart"
+},
+{
+"c": " {",
+"t": "source.dart"
+},
+{
+"c": "  ",
+"t": "source.dart"
+},
+{
+"c": "runApp",
+"t": "source.dart entity.name.function.dart"
+},
+{
+"c": "(",
+"t": "source.dart"
+},
+{
+"c": "    ",
+"t": "source.dart"
+},
+{
+"c": "MaterialApp",
+"t": "source.dart support.class.dart"
+},
+{
+"c": "(",
+"t": "source.dart"
+},
+{
+"c": "      debugShowCheckedModeBanner",
+"t": "source.dart"
+},
+{
+"c": ":",
+"t": "source.dart keyword.operator.ternary.dart"
+},
+{
+"c": " ",
+"t": "source.dart"
+},
+{
+"c": "false",
+"t": "source.dart constant.language.dart"
+},
+{
+"c": ",",
+"t": "source.dart punctuation.comma.dart"
+},
+{
+"c": "      home",
+"t": "source.dart"
+},
+{
+"c": ":",
+"t": "source.dart keyword.operator.ternary.dart"
+},
+{
+"c": " ",
+"t": "source.dart"
+},
+{
+"c": "Scaffold",
+"t": "source.dart support.class.dart"
+},
+{
+"c": "(",
+"t": "source.dart"
+},
+{
+"c": "        body",
+"t": "source.dart"
+},
+{
+"c": ":",
+"t": "source.dart keyword.operator.ternary.dart"
+},
+{
+"c": " ",
+"t": "source.dart"
+},
+{
+"c": "MyApp",
+"t": "source.dart support.class.dart"
+},
+{
+"c": "()",
+"t": "source.dart"
+},
+{
+"c": ",",
+"t": "source.dart punctuation.comma.dart"
+},
+{
+"c": "      )",
+"t": "source.dart"
+},
+{
+"c": ",",
+"t": "source.dart punctuation.comma.dart"
+},
+{
+"c": "    )",
+"t": "source.dart"
+},
+{
+"c": ",",
+"t": "source.dart punctuation.comma.dart"
+},
+{
+"c": "  )",
+"t": "source.dart"
+},
+{
+"c": ";",
+"t": "source.dart punctuation.terminator.dart"
+},
+{
+"c": "}",
+"t": "source.dart"
+},
+{
+"c": "class",
+"t": "source.dart keyword.declaration.dart"
+},
+{
+"c": " ",
+"t": "source.dart"
+},
+{
+"c": "MyApp",
+"t": "source.dart support.class.dart"
+},
+{
+"c": " ",
+"t": "source.dart"
+},
+{
+"c": "extends",
+"t": "source.dart keyword.declaration.dart"
+},
+{
+"c": " ",
+"t": "source.dart"
+},
+{
+"c": "StatefulWidget",
+"t": "source.dart support.class.dart"
+},
+{
+"c": " {",
+"t": "source.dart"
+},
+{
+"c": "  ",
+"t": "source.dart"
+},
+{
+"c": "@override",
+"t": "source.dart storage.type.annotation.dart"
+},
+{
+"c": "  ",
+"t": "source.dart"
+},
+{
+"c": "_MyAppState",
+"t": "source.dart support.class.dart"
+},
+{
+"c": " ",
+"t": "source.dart"
+},
+{
+"c": "createState",
+"t": "source.dart entity.name.function.dart"
+},
+{
+"c": "() ",
+"t": "source.dart"
+},
+{
+"c": "=>",
+"t": "source.dart keyword.operator.closure.dart"
+},
+{
+"c": " ",
+"t": "source.dart"
+},
+{
+"c": "_MyAppState",
+"t": "source.dart support.class.dart"
+},
+{
+"c": "()",
+"t": "source.dart"
+},
+{
+"c": ";",
+"t": "source.dart punctuation.terminator.dart"
+},
+{
+"c": "}",
+"t": "source.dart"
+}
+]

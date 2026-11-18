@@ -1,0 +1,238 @@
+[
+{
+"c": "record ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "{",
+"t": "source.python punctuation.definition.dict.begin.python"
+},
+{
+"c": "    ",
+"t": "source.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "headers",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.dict.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "{",
+"t": "source.python punctuation.definition.dict.begin.python"
+},
+{
+"c": "k",
+"t": "source.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.dict.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "str",
+"t": "source.python meta.function-call.python support.type.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": "v",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.end.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "for",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " k",
+"t": "source.python"
+},
+{
+"c": ",",
+"t": "source.python punctuation.separator.element.python"
+},
+{
+"c": " v ",
+"t": "source.python"
+},
+{
+"c": "in",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "self",
+"t": "source.python variable.language.special.self.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "request",
+"t": "source.python meta.member.access.python meta.attribute.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "META",
+"t": "source.python meta.member.access.python constant.other.caps.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "items",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.generic.python"
+},
+{
+"c": "(",
+"t": "source.python meta.member.access.python meta.function-call.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": ")",
+"t": "source.python meta.member.access.python meta.function-call.python punctuation.definition.arguments.end.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "if",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " k",
+"t": "source.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "startswith",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.generic.python"
+},
+{
+"c": "(",
+"t": "source.python meta.member.access.python meta.function-call.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": "'",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "HTTP_",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.quoted.single.python"
+},
+{
+"c": "'",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ")",
+"t": "source.python meta.member.access.python meta.function-call.python punctuation.definition.arguments.end.python"
+},
+{
+"c": "}",
+"t": "source.python punctuation.definition.dict.end.python"
+},
+{
+"c": "}",
+"t": "source.python punctuation.definition.dict.end.python"
+},
+{
+"c": "cmd ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "git-clang-format --style=",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\\\"",
+"t": "source.python string.quoted.single.python constant.character.escape.python"
+},
+{
+"c": "{{",
+"t": "source.python string.quoted.single.python meta.format.brace.python constant.character.format.placeholder.other.python"
+},
+{
+"c": "BasedOnStyle: Google, ColumnLimit: 100, IndentWidth: 2, ",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "\\",
+"t": "source.python punctuation.separator.continuation.line.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "\"AlignConsecutiveAssignments: true}}\\\" {COMMIT_SHA} -- ./**/*.proto > {OUTPUT}\".format(",
+"t": "source.python invalid.illegal.line.continuation.python"
+}
+]

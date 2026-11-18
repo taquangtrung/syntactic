@@ -1,0 +1,1322 @@
+[
+{
+"c": "<",
+"t": "text.html.php meta.tag.structure.html.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "html",
+"t": "text.html.php meta.tag.structure.html.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.php meta.tag.structure.html.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.php meta.tag.structure.head.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "head",
+"t": "text.html.php meta.tag.structure.head.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.php meta.tag.structure.head.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "\t",
+"t": "text.html.php"
+},
+{
+"c": "<",
+"t": "text.html.php meta.tag.metadata.title.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "title",
+"t": "text.html.php meta.tag.metadata.title.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.php meta.tag.metadata.title.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "Example page",
+"t": "text.html.php"
+},
+{
+"c": "</",
+"t": "text.html.php meta.tag.metadata.title.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "title",
+"t": "text.html.php meta.tag.metadata.title.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.php meta.tag.metadata.title.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.php meta.tag.structure.head.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "head",
+"t": "text.html.php meta.tag.structure.head.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.php meta.tag.structure.head.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.php meta.tag.structure.body.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "body",
+"t": "text.html.php meta.tag.structure.body.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.php meta.tag.structure.body.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<?php",
+"t": "text.html.php meta.embedded.block.php punctuation.section.embedded.begin.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "function",
+"t": "text.html.php meta.embedded.block.php source.php meta.function.php storage.type.function.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php meta.function.php"
+},
+{
+"c": "functionName",
+"t": "text.html.php meta.embedded.block.php source.php meta.function.php entity.name.function.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php meta.function.php punctuation.definition.parameters.begin.bracket.round.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php meta.function.php punctuation.definition.parameters.end.bracket.round.php"
+},
+{
+"c": "{",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.curly.php"
+},
+{
+"c": "    ",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.whitespace.comment.leading.php"
+},
+{
+"c": "//",
+"t": "text.html.php meta.embedded.block.php source.php comment.line.double-slash.php punctuation.definition.comment.php"
+},
+{
+"c": " Code to be executed",
+"t": "text.html.php meta.embedded.block.php source.php comment.line.double-slash.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "}",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.curly.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "/*",
+"t": "text.html.php meta.embedded.block.php source.php comment.block.php punctuation.definition.comment.php"
+},
+{
+"c": " Example PHP file",
+"t": "text.html.php meta.embedded.block.php source.php comment.block.php"
+},
+{
+"c": "\tmultiline comment",
+"t": "text.html.php meta.embedded.block.php source.php comment.block.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php comment.block.php"
+},
+{
+"c": "*/",
+"t": "text.html.php meta.embedded.block.php source.php comment.block.php punctuation.definition.comment.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "cards",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "=",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.assignment.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "array",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php support.function.construct.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php punctuation.definition.array.begin.bracket.round.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.begin.php"
+},
+{
+"c": "ah",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.end.php"
+},
+{
+"c": ",",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php punctuation.separator.delimiter.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.begin.php"
+},
+{
+"c": "ac",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.end.php"
+},
+{
+"c": ",",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php punctuation.separator.delimiter.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.begin.php"
+},
+{
+"c": "ad",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.end.php"
+},
+{
+"c": ",",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php punctuation.separator.delimiter.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.begin.php"
+},
+{
+"c": "as",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.end.php"
+},
+{
+"c": ",",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php punctuation.separator.delimiter.php"
+},
+{
+"c": "\t\t",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.begin.php"
+},
+{
+"c": "2h",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.end.php"
+},
+{
+"c": ",",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php punctuation.separator.delimiter.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.begin.php"
+},
+{
+"c": "2c",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.end.php"
+},
+{
+"c": ",",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php punctuation.separator.delimiter.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.begin.php"
+},
+{
+"c": "2d",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.end.php"
+},
+{
+"c": ",",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php punctuation.separator.delimiter.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.begin.php"
+},
+{
+"c": "2s",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php string.quoted.double.php punctuation.definition.string.end.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php meta.array.php punctuation.definition.array.end.bracket.round.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "srand",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php support.function.math.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.begin.bracket.round.php"
+},
+{
+"c": "time",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php meta.function-call.php support.function.datetime.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php meta.function-call.php punctuation.definition.arguments.begin.bracket.round.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php meta.function-call.php punctuation.definition.arguments.end.bracket.round.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.end.bracket.round.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "for",
+"t": "text.html.php meta.embedded.block.php source.php keyword.control.for.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.round.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "i",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "=",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.assignment.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "0",
+"t": "text.html.php meta.embedded.block.php source.php constant.numeric.decimal.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "i",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "<",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.comparison.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "52",
+"t": "text.html.php meta.embedded.block.php source.php constant.numeric.decimal.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "i",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": "++",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.increment-decrement.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.round.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "{",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.curly.php"
+},
+{
+"c": "\t\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "count",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "=",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.assignment.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "count",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php support.function.array.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.begin.bracket.round.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "cards",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php variable.other.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.end.bracket.round.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "\t\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "random",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "=",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.assignment.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.round.php"
+},
+{
+"c": "rand",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php support.function.math.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.begin.bracket.round.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.end.bracket.round.php"
+},
+{
+"c": "%",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.arithmetic.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "count",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.round.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "\t\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "if",
+"t": "text.html.php meta.embedded.block.php source.php keyword.control.if.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.round.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "cards",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": "[",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.section.array.begin.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "random",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": "]",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.section.array.end.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "==",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.comparison.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php string.quoted.double.php punctuation.definition.string.begin.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php string.quoted.double.php punctuation.definition.string.end.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.round.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "{",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.curly.php"
+},
+{
+"c": "\t\t\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "i",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": "--",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.increment-decrement.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "\t\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "}",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.curly.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "else",
+"t": "text.html.php meta.embedded.block.php source.php keyword.control.else.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "{",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.curly.php"
+},
+{
+"c": "\t\t\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "deck",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": "[",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.section.array.begin.php"
+},
+{
+"c": "]",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.section.array.end.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "=",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.assignment.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "cards",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": "[",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.section.array.begin.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "random",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": "]",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.section.array.end.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "\t\t\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "cards",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": "[",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.section.array.begin.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "random",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": "]",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.section.array.end.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "=",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.assignment.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php string.quoted.double.php punctuation.definition.string.begin.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php string.quoted.double.php punctuation.definition.string.end.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "\t\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "}",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.curly.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "}",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.curly.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "srand",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php support.function.math.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.begin.bracket.round.php"
+},
+{
+"c": "time",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php meta.function-call.php support.function.datetime.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php meta.function-call.php punctuation.definition.arguments.begin.bracket.round.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php meta.function-call.php punctuation.definition.arguments.end.bracket.round.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.end.bracket.round.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "starting_point",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "=",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.assignment.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.round.php"
+},
+{
+"c": "rand",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php support.function.math.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.begin.bracket.round.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.end.bracket.round.php"
+},
+{
+"c": "%",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.arithmetic.php"
+},
+{
+"c": "51",
+"t": "text.html.php meta.embedded.block.php source.php constant.numeric.decimal.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.round.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "print",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php support.function.construct.output.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.begin.bracket.round.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php punctuation.definition.string.begin.php"
+},
+{
+"c": "Starting point for cut cards is: ",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "starting_point",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php variable.other.php"
+},
+{
+"c": "<p>",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php punctuation.definition.string.end.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.end.bracket.round.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.whitespace.comment.leading.php"
+},
+{
+"c": "//",
+"t": "text.html.php meta.embedded.block.php source.php comment.line.double-slash.php punctuation.definition.comment.php"
+},
+{
+"c": " display shuffled cards (EXAMPLE ONLY)",
+"t": "text.html.php meta.embedded.block.php source.php comment.line.double-slash.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "for",
+"t": "text.html.php meta.embedded.block.php source.php keyword.control.for.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.round.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "index",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "=",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.assignment.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "0",
+"t": "text.html.php meta.embedded.block.php source.php constant.numeric.decimal.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "index",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "<",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.comparison.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "52",
+"t": "text.html.php meta.embedded.block.php source.php constant.numeric.decimal.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "index",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": "++",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.increment-decrement.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.round.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "{",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.curly.php"
+},
+{
+"c": "\t\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "if",
+"t": "text.html.php meta.embedded.block.php source.php keyword.control.if.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.round.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "starting_point",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "==",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.comparison.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "52",
+"t": "text.html.php meta.embedded.block.php source.php constant.numeric.decimal.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.round.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "{",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.curly.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "starting_point",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "=",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.assignment.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "0",
+"t": "text.html.php meta.embedded.block.php source.php constant.numeric.decimal.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "}",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.curly.php"
+},
+{
+"c": "\t\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "print",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php support.function.construct.output.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.begin.bracket.round.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php punctuation.definition.string.begin.php"
+},
+{
+"c": "Uncut Point: <strong>",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "deck",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php variable.other.php"
+},
+{
+"c": "[",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php punctuation.section.array.begin.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php variable.other.index.php punctuation.definition.variable.php"
+},
+{
+"c": "index",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php variable.other.index.php"
+},
+{
+"c": "]",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php punctuation.section.array.end.php"
+},
+{
+"c": "</strong> ",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php"
+},
+{
+"c": "\"",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php string.quoted.double.php punctuation.definition.string.end.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php meta.function-call.php punctuation.definition.arguments.end.bracket.round.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "\t\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "$",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php punctuation.definition.variable.php"
+},
+{
+"c": "starting_point",
+"t": "text.html.php meta.embedded.block.php source.php variable.other.php"
+},
+{
+"c": "++",
+"t": "text.html.php meta.embedded.block.php source.php keyword.operator.increment-decrement.php"
+},
+{
+"c": ";",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.terminator.expression.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "}",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.curly.php"
+},
+{
+"c": "\t",
+"t": "text.html.php meta.embedded.block.php source.php"
+},
+{
+"c": "function",
+"t": "text.html.php meta.embedded.block.php source.php meta.function.php storage.type.function.php"
+},
+{
+"c": " ",
+"t": "text.html.php meta.embedded.block.php source.php meta.function.php"
+},
+{
+"c": "foo bar",
+"t": "text.html.php meta.embedded.block.php source.php meta.function.php entity.name.function.php"
+},
+{
+"c": "(",
+"t": "text.html.php meta.embedded.block.php source.php meta.function.php punctuation.definition.parameters.begin.bracket.round.php"
+},
+{
+"c": ")",
+"t": "text.html.php meta.embedded.block.php source.php meta.function.php punctuation.definition.parameters.end.bracket.round.php"
+},
+{
+"c": "{",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.begin.bracket.curly.php"
+},
+{
+"c": "}",
+"t": "text.html.php meta.embedded.block.php source.php punctuation.definition.end.bracket.curly.php"
+},
+{
+"c": "?",
+"t": "text.html.php meta.embedded.block.php punctuation.section.embedded.end.php source.php"
+},
+{
+"c": ">",
+"t": "text.html.php meta.embedded.block.php punctuation.section.embedded.end.php"
+},
+{
+"c": "</",
+"t": "text.html.php meta.tag.structure.body.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "body",
+"t": "text.html.php meta.tag.structure.body.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.php meta.tag.structure.body.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.php meta.tag.structure.html.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "html",
+"t": "text.html.php meta.tag.structure.html.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.php meta.tag.structure.html.end.html punctuation.definition.tag.end.html"
+}
+]

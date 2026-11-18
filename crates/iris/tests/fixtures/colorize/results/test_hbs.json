@@ -1,0 +1,714 @@
+[
+{
+"c": "<",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "h1",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "Comments",
+"t": "text.html.handlebars"
+},
+{
+"c": "</",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "h1",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "<",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "div",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.tag.block.any.html"
+},
+{
+"c": "id",
+"t": "text.html.handlebars meta.tag.block.any.html meta.attribute-with-value.id.html entity.other.attribute-name.id.html"
+},
+{
+"c": "=",
+"t": "text.html.handlebars meta.tag.block.any.html meta.attribute-with-value.id.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.handlebars meta.tag.block.any.html string.quoted.double.handlebars punctuation.definition.string.begin.html"
+},
+{
+"c": "comments",
+"t": "text.html.handlebars meta.tag.block.any.html string.quoted.double.handlebars"
+},
+{
+"c": "\"",
+"t": "text.html.handlebars meta.tag.block.any.html string.quoted.double.handlebars punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "  ",
+"t": "text.html.handlebars"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.block.start.handlebars support.constant.handlebars"
+},
+{
+"c": "#each",
+"t": "text.html.handlebars meta.function.block.start.handlebars support.constant.handlebars keyword.control"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.function.block.start.handlebars"
+},
+{
+"c": "comments",
+"t": "text.html.handlebars meta.function.block.start.handlebars variable.parameter.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.block.start.handlebars support.constant.handlebars"
+},
+{
+"c": "  ",
+"t": "text.html.handlebars"
+},
+{
+"c": "<",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "h2",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "<",
+"t": "text.html.handlebars meta.tag.inline.any.html punctuation.definition.tag.html"
+},
+{
+"c": "a",
+"t": "text.html.handlebars meta.tag.inline.any.html entity.name.tag.inline.any.html"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.tag.inline.any.html"
+},
+{
+"c": "href",
+"t": "text.html.handlebars meta.tag.inline.any.html entity.other.attribute-name.html entity.other.attribute-name.generic.html"
+},
+{
+"c": "=",
+"t": "text.html.handlebars meta.tag.inline.any.html entity.other.attribute-name.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.handlebars meta.tag.inline.any.html string.quoted.double.handlebars punctuation.definition.string.begin.html"
+},
+{
+"c": "/posts/",
+"t": "text.html.handlebars meta.tag.inline.any.html string.quoted.double.handlebars"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.tag.inline.any.html string.quoted.double.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "../permalink",
+"t": "text.html.handlebars meta.tag.inline.any.html string.quoted.double.handlebars meta.function.inline.other.handlebars variable.parameter.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.tag.inline.any.html string.quoted.double.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "#",
+"t": "text.html.handlebars meta.tag.inline.any.html string.quoted.double.handlebars"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.tag.inline.any.html string.quoted.double.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "id",
+"t": "text.html.handlebars meta.tag.inline.any.html string.quoted.double.handlebars meta.function.inline.other.handlebars variable.parameter.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.tag.inline.any.html string.quoted.double.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "\"",
+"t": "text.html.handlebars meta.tag.inline.any.html string.quoted.double.handlebars punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.inline.any.html punctuation.definition.tag.html"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "title",
+"t": "text.html.handlebars meta.function.inline.other.handlebars variable.parameter.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "</",
+"t": "text.html.handlebars meta.tag.inline.any.html punctuation.definition.tag.html"
+},
+{
+"c": "a",
+"t": "text.html.handlebars meta.tag.inline.any.html entity.name.tag.inline.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.inline.any.html punctuation.definition.tag.html"
+},
+{
+"c": "</",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "h2",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "  ",
+"t": "text.html.handlebars"
+},
+{
+"c": "<",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "div",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "body",
+"t": "text.html.handlebars meta.function.inline.other.handlebars variable.parameter.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "</",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "div",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "  ",
+"t": "text.html.handlebars"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.block.end.handlebars support.constant.handlebars"
+},
+{
+"c": "/each",
+"t": "text.html.handlebars meta.function.block.end.handlebars support.constant.handlebars keyword.control"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.block.end.handlebars support.constant.handlebars"
+},
+{
+"c": "  ",
+"t": "text.html.handlebars"
+},
+{
+"c": "<",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "p",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "./name",
+"t": "text.html.handlebars meta.function.inline.other.handlebars variable.parameter.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": " or ",
+"t": "text.html.handlebars"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "this/name",
+"t": "text.html.handlebars meta.function.inline.other.handlebars variable.parameter.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": " or ",
+"t": "text.html.handlebars"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "this.name",
+"t": "text.html.handlebars meta.function.inline.other.handlebars variable.parameter.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "</",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "p",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "</",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "div",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "<",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "div",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.tag.block.any.html"
+},
+{
+"c": "class",
+"t": "text.html.handlebars meta.tag.block.any.html entity.other.attribute-name.html entity.other.attribute-name.generic.html"
+},
+{
+"c": "=",
+"t": "text.html.handlebars meta.tag.block.any.html entity.other.attribute-name.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.handlebars meta.tag.block.any.html string.quoted.double.handlebars punctuation.definition.string.begin.html"
+},
+{
+"c": "entry",
+"t": "text.html.handlebars meta.tag.block.any.html string.quoted.double.handlebars"
+},
+{
+"c": "\"",
+"t": "text.html.handlebars meta.tag.block.any.html string.quoted.double.handlebars punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "  ",
+"t": "text.html.handlebars"
+},
+{
+"c": "{{!-- only output author name if an author exists --}}",
+"t": "text.html.handlebars comment.block.handlebars"
+},
+{
+"c": "  ",
+"t": "text.html.handlebars"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.block.start.handlebars support.constant.handlebars"
+},
+{
+"c": "#if",
+"t": "text.html.handlebars meta.function.block.start.handlebars support.constant.handlebars keyword.control"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.function.block.start.handlebars"
+},
+{
+"c": "author",
+"t": "text.html.handlebars meta.function.block.start.handlebars variable.parameter.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.block.start.handlebars support.constant.handlebars"
+},
+{
+"c": "    ",
+"t": "text.html.handlebars"
+},
+{
+"c": "<",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "h1",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "firstName",
+"t": "text.html.handlebars meta.function.inline.other.handlebars variable.parameter.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": " ",
+"t": "text.html.handlebars"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "lastName",
+"t": "text.html.handlebars meta.function.inline.other.handlebars variable.parameter.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "</",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "h1",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "  ",
+"t": "text.html.handlebars"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.block.end.handlebars support.constant.handlebars"
+},
+{
+"c": "/if",
+"t": "text.html.handlebars meta.function.block.end.handlebars support.constant.handlebars keyword.control"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.block.end.handlebars support.constant.handlebars"
+},
+{
+"c": "</",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "div",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "<",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "div",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.tag.block.any.html"
+},
+{
+"c": "class",
+"t": "text.html.handlebars meta.tag.block.any.html entity.other.attribute-name.html entity.other.attribute-name.generic.html"
+},
+{
+"c": "=",
+"t": "text.html.handlebars meta.tag.block.any.html entity.other.attribute-name.html punctuation.separator.key-value.html"
+},
+{
+"c": "\"",
+"t": "text.html.handlebars meta.tag.block.any.html string.quoted.double.handlebars punctuation.definition.string.begin.html"
+},
+{
+"c": "post",
+"t": "text.html.handlebars meta.tag.block.any.html string.quoted.double.handlebars"
+},
+{
+"c": "\"",
+"t": "text.html.handlebars meta.tag.block.any.html string.quoted.double.handlebars punctuation.definition.string.end.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "  ",
+"t": "text.html.handlebars"
+},
+{
+"c": "{{>",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.function.inline.other.handlebars"
+},
+{
+"c": "userMessage",
+"t": "text.html.handlebars meta.function.inline.other.handlebars variable.parameter.handlebars"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.function.inline.other.handlebars"
+},
+{
+"c": "tagName",
+"t": "text.html.handlebars meta.function.inline.other.handlebars entity.other.attribute-name.handlebars variable.parameter.handlebars"
+},
+{
+"c": "=",
+"t": "text.html.handlebars meta.function.inline.other.handlebars entity.other.attribute-name.handlebars"
+},
+{
+"c": "\"",
+"t": "text.html.handlebars meta.function.inline.other.handlebars string.quoted.double.handlebars punctuation.definition.string.begin.html"
+},
+{
+"c": "h1",
+"t": "text.html.handlebars meta.function.inline.other.handlebars string.quoted.double.handlebars"
+},
+{
+"c": "\"",
+"t": "text.html.handlebars meta.function.inline.other.handlebars string.quoted.double.handlebars punctuation.definition.string.end.html"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.function.inline.other.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "  ",
+"t": "text.html.handlebars"
+},
+{
+"c": "<",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "h1",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "Comments",
+"t": "text.html.handlebars"
+},
+{
+"c": "</",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "h1",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "  ",
+"t": "text.html.handlebars"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.block.start.handlebars support.constant.handlebars"
+},
+{
+"c": "#each",
+"t": "text.html.handlebars meta.function.block.start.handlebars support.constant.handlebars keyword.control"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.function.block.start.handlebars"
+},
+{
+"c": "comments",
+"t": "text.html.handlebars meta.function.block.start.handlebars variable.parameter.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.block.start.handlebars support.constant.handlebars"
+},
+{
+"c": "    ",
+"t": "text.html.handlebars"
+},
+{
+"c": "{{>",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.function.inline.other.handlebars"
+},
+{
+"c": "userMessage",
+"t": "text.html.handlebars meta.function.inline.other.handlebars variable.parameter.handlebars"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.function.inline.other.handlebars"
+},
+{
+"c": "tagName",
+"t": "text.html.handlebars meta.function.inline.other.handlebars entity.other.attribute-name.handlebars variable.parameter.handlebars"
+},
+{
+"c": "=",
+"t": "text.html.handlebars meta.function.inline.other.handlebars entity.other.attribute-name.handlebars"
+},
+{
+"c": "\"",
+"t": "text.html.handlebars meta.function.inline.other.handlebars string.quoted.double.handlebars punctuation.definition.string.begin.html"
+},
+{
+"c": "h2",
+"t": "text.html.handlebars meta.function.inline.other.handlebars string.quoted.double.handlebars"
+},
+{
+"c": "\"",
+"t": "text.html.handlebars meta.function.inline.other.handlebars string.quoted.double.handlebars punctuation.definition.string.end.html"
+},
+{
+"c": " ",
+"t": "text.html.handlebars meta.function.inline.other.handlebars"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.inline.other.handlebars support.constant.handlebars"
+},
+{
+"c": "  ",
+"t": "text.html.handlebars"
+},
+{
+"c": "{{",
+"t": "text.html.handlebars meta.function.block.end.handlebars support.constant.handlebars"
+},
+{
+"c": "/each",
+"t": "text.html.handlebars meta.function.block.end.handlebars support.constant.handlebars keyword.control"
+},
+{
+"c": "}}",
+"t": "text.html.handlebars meta.function.block.end.handlebars support.constant.handlebars"
+},
+{
+"c": "</",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+},
+{
+"c": "div",
+"t": "text.html.handlebars meta.tag.block.any.html entity.name.tag.block.any.html"
+},
+{
+"c": ">",
+"t": "text.html.handlebars meta.tag.block.any.html punctuation.definition.tag.html"
+}
+]

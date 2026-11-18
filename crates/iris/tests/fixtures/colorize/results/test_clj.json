@@ -1,0 +1,1210 @@
+[
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": "; from http://clojure-doc.org/articles/tutorials/introduction.html",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "require",
+"t": "source.clojure meta.expression.clojure keyword.control.clojure"
+},
+{
+"c": " '",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "[",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure punctuation.section.vector.begin.clojure"
+},
+{
+"c": "clojure.string",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure meta.symbol.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure"
+},
+{
+"c": ":as",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure"
+},
+{
+"c": "str",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure meta.symbol.clojure"
+},
+{
+"c": "]",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure punctuation.section.vector.end.trailing.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "def",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure keyword.control.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure"
+},
+{
+"c": "the-answer",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure entity.global.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure"
+},
+{
+"c": "42",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure constant.numeric.long.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "[",
+"t": "source.clojure meta.vector.clojure punctuation.section.vector.begin.clojure"
+},
+{
+"c": "1",
+"t": "source.clojure meta.vector.clojure constant.numeric.long.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.vector.clojure"
+},
+{
+"c": "2",
+"t": "source.clojure meta.vector.clojure constant.numeric.long.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.vector.clojure"
+},
+{
+"c": "3",
+"t": "source.clojure meta.vector.clojure constant.numeric.long.clojure"
+},
+{
+"c": "]",
+"t": "source.clojure meta.vector.clojure punctuation.section.vector.end.trailing.clojure"
+},
+{
+"c": "            ",
+"t": "source.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": " A vector",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "[",
+"t": "source.clojure meta.vector.clojure punctuation.section.vector.begin.clojure"
+},
+{
+"c": "1",
+"t": "source.clojure meta.vector.clojure constant.numeric.long.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.vector.clojure"
+},
+{
+"c": ":two",
+"t": "source.clojure meta.vector.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.vector.clojure"
+},
+{
+"c": "\"",
+"t": "source.clojure meta.vector.clojure string.quoted.double.clojure punctuation.definition.string.begin.clojure"
+},
+{
+"c": "three",
+"t": "source.clojure meta.vector.clojure string.quoted.double.clojure"
+},
+{
+"c": "\"",
+"t": "source.clojure meta.vector.clojure string.quoted.double.clojure punctuation.definition.string.end.clojure"
+},
+{
+"c": "]",
+"t": "source.clojure meta.vector.clojure punctuation.section.vector.end.trailing.clojure"
+},
+{
+"c": "{",
+"t": "source.clojure meta.map.clojure punctuation.section.map.begin.clojure"
+},
+{
+"c": ":a",
+"t": "source.clojure meta.map.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.map.clojure"
+},
+{
+"c": "1",
+"t": "source.clojure meta.map.clojure constant.numeric.long.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.map.clojure"
+},
+{
+"c": ":b",
+"t": "source.clojure meta.map.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.map.clojure"
+},
+{
+"c": "2",
+"t": "source.clojure meta.map.clojure constant.numeric.long.clojure"
+},
+{
+"c": "}",
+"t": "source.clojure meta.map.clojure punctuation.section.map.end.trailing.clojure"
+},
+{
+"c": "#{",
+"t": "source.clojure meta.set.clojure punctuation.section.set.begin.clojure"
+},
+{
+"c": ":a",
+"t": "source.clojure meta.set.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.set.clojure"
+},
+{
+"c": ":b",
+"t": "source.clojure meta.set.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.set.clojure"
+},
+{
+"c": ":c",
+"t": "source.clojure meta.set.clojure constant.keyword.clojure"
+},
+{
+"c": "}",
+"t": "source.clojure meta.set.clojure punctuation.section.set.end.trailing.clojure"
+},
+{
+"c": "'(",
+"t": "source.clojure meta.quoted-expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "1",
+"t": "source.clojure meta.quoted-expression.clojure constant.numeric.long.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.quoted-expression.clojure"
+},
+{
+"c": "2",
+"t": "source.clojure meta.quoted-expression.clojure constant.numeric.long.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.quoted-expression.clojure"
+},
+{
+"c": "3",
+"t": "source.clojure meta.quoted-expression.clojure constant.numeric.long.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.quoted-expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "def",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure keyword.control.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure"
+},
+{
+"c": "my-stuff",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure entity.global.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure"
+},
+{
+"c": "[",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure punctuation.section.vector.begin.clojure"
+},
+{
+"c": "\"",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure string.quoted.double.clojure punctuation.definition.string.begin.clojure"
+},
+{
+"c": "shirt",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure string.quoted.double.clojure"
+},
+{
+"c": "\"",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure string.quoted.double.clojure punctuation.definition.string.end.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure"
+},
+{
+"c": "\"",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure string.quoted.double.clojure punctuation.definition.string.begin.clojure"
+},
+{
+"c": "coat",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure string.quoted.double.clojure"
+},
+{
+"c": "\"",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure string.quoted.double.clojure punctuation.definition.string.end.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure"
+},
+{
+"c": "\"",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure string.quoted.double.clojure punctuation.definition.string.begin.clojure"
+},
+{
+"c": "hat",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure string.quoted.double.clojure"
+},
+{
+"c": "\"",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure string.quoted.double.clojure punctuation.definition.string.end.clojure"
+},
+{
+"c": "]",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure punctuation.section.vector.end.trailing.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "   ",
+"t": "source.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": " this is more typical usage.",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "my-func",
+"t": "source.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "my-func2",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "arg1",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": "                   ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "arg2",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "         ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "other-func",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "arg-a",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": "                     ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "foo-bar",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "arg-x",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": "                              ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "arg-y",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": "                              ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "+",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "arg-xx",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": "                                 ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "arg-yy",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": "                                 ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "arg-zz",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "                     ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "arg-b",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "'(",
+"t": "source.clojure meta.quoted-expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "+",
+"t": "source.clojure meta.quoted-expression.clojure meta.symbol.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.quoted-expression.clojure"
+},
+{
+"c": "1",
+"t": "source.clojure meta.quoted-expression.clojure constant.numeric.long.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.quoted-expression.clojure"
+},
+{
+"c": "2",
+"t": "source.clojure meta.quoted-expression.clojure constant.numeric.long.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.quoted-expression.clojure"
+},
+{
+"c": "3",
+"t": "source.clojure meta.quoted-expression.clojure constant.numeric.long.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.quoted-expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": "; ⇒ (+ 1 2 3)",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "let",
+"t": "source.clojure meta.expression.clojure storage.control.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "[",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure punctuation.section.vector.begin.clojure"
+},
+{
+"c": "width",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure meta.symbol.clojure"
+},
+{
+"c": "     ",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure"
+},
+{
+"c": "10",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure constant.numeric.long.clojure"
+},
+{
+"c": "      ",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure"
+},
+{
+"c": "height",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure meta.symbol.clojure"
+},
+{
+"c": "    ",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure"
+},
+{
+"c": "20",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure constant.numeric.long.clojure"
+},
+{
+"c": "      ",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure"
+},
+{
+"c": "thickness",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure meta.symbol.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure"
+},
+{
+"c": "2",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure constant.numeric.long.clojure"
+},
+{
+"c": "]",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure punctuation.section.vector.end.trailing.clojure"
+},
+{
+"c": "  ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "println",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "\"",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure string.quoted.double.clojure punctuation.definition.string.begin.clojure"
+},
+{
+"c": "hello from inside the `let`.",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure string.quoted.double.clojure"
+},
+{
+"c": "\"",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure string.quoted.double.clojure punctuation.definition.string.end.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "  ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "*",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "width",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": "     ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "height",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": "     ",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure"
+},
+{
+"c": "thickness",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": "; Vectors",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "def",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure keyword.control.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure"
+},
+{
+"c": "v",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure entity.global.clojure"
+},
+{
+"c": "   ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure"
+},
+{
+"c": "[",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure punctuation.section.vector.begin.clojure"
+},
+{
+"c": ":a",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure"
+},
+{
+"c": ":b",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure"
+},
+{
+"c": ":c",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure constant.keyword.clojure"
+},
+{
+"c": "]",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.vector.clojure punctuation.section.vector.end.trailing.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "def",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure keyword.control.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure"
+},
+{
+"c": "li",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure entity.global.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure"
+},
+{
+"c": "'(",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.quoted-expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": ":a",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.quoted-expression.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.quoted-expression.clojure"
+},
+{
+"c": ":b",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.quoted-expression.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.quoted-expression.clojure"
+},
+{
+"c": ":c",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.quoted-expression.clojure constant.keyword.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.quoted-expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "conj",
+"t": "source.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "v",
+"t": "source.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": "  ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": ":d",
+"t": "source.clojure meta.expression.clojure constant.keyword.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "          ",
+"t": "source.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": " ⇒ [:a :b :c :d]",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "conj",
+"t": "source.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "li",
+"t": "source.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": ":d",
+"t": "source.clojure meta.expression.clojure constant.keyword.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "          ",
+"t": "source.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": " ⇒ (:d :a :b :c)",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "v",
+"t": "source.clojure meta.symbol.clojure"
+},
+{
+"c": "   ",
+"t": "source.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": " ⇒ is still [:a :b :c]",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "li",
+"t": "source.clojure meta.symbol.clojure"
+},
+{
+"c": "  ",
+"t": "source.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": " ⇒ is still (:a :b :c)",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": "; Maps",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "def",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure keyword.control.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure"
+},
+{
+"c": "m",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure entity.global.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure"
+},
+{
+"c": "{",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.map.clojure punctuation.section.map.begin.clojure"
+},
+{
+"c": ":a",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.map.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.map.clojure"
+},
+{
+"c": "1",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.map.clojure constant.numeric.long.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.map.clojure"
+},
+{
+"c": ":b",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.map.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.map.clojure"
+},
+{
+"c": "2",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.map.clojure constant.numeric.long.clojure"
+},
+{
+"c": "}",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.map.clojure punctuation.section.map.end.trailing.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "assoc",
+"t": "source.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "m",
+"t": "source.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": ":c",
+"t": "source.clojure meta.expression.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "3",
+"t": "source.clojure meta.expression.clojure constant.numeric.long.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "        ",
+"t": "source.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": " ⇒ {:a 1 :c 3 :b 2}",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "dissoc",
+"t": "source.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "m",
+"t": "source.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": ":b",
+"t": "source.clojure meta.expression.clojure constant.keyword.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": "         ",
+"t": "source.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": " ⇒ {:a 1}",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "def",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure keyword.control.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure"
+},
+{
+"c": "my-atom",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure entity.global.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "atom",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.expression.clojure"
+},
+{
+"c": "{",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.expression.clojure meta.map.clojure punctuation.section.map.begin.clojure"
+},
+{
+"c": ":foo",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.expression.clojure meta.map.clojure constant.keyword.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.expression.clojure meta.map.clojure"
+},
+{
+"c": "1",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.expression.clojure meta.map.clojure constant.numeric.long.clojure"
+},
+{
+"c": "}",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.expression.clojure meta.map.clojure punctuation.section.map.end.trailing.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure meta.definition.global.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": "; ⇒ #'user/my-atom",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "@",
+"t": "source.clojure"
+},
+{
+"c": "my-atom",
+"t": "source.clojure meta.symbol.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": "; ⇒ {:foo 1}",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "(",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.begin.clojure"
+},
+{
+"c": "swap!",
+"t": "source.clojure meta.expression.clojure entity.name.function.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "my-atom",
+"t": "source.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "update-in",
+"t": "source.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "[",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure punctuation.section.vector.begin.clojure"
+},
+{
+"c": ":foo",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure constant.keyword.clojure"
+},
+{
+"c": "]",
+"t": "source.clojure meta.expression.clojure meta.vector.clojure punctuation.section.vector.end.clojure"
+},
+{
+"c": " ",
+"t": "source.clojure meta.expression.clojure"
+},
+{
+"c": "inc",
+"t": "source.clojure meta.expression.clojure meta.symbol.clojure"
+},
+{
+"c": ")",
+"t": "source.clojure meta.expression.clojure punctuation.section.expression.end.trailing.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": "; ⇒ {:foo 2}",
+"t": "source.clojure comment.line.semicolon.clojure"
+},
+{
+"c": "@",
+"t": "source.clojure"
+},
+{
+"c": "my-atom",
+"t": "source.clojure meta.symbol.clojure"
+},
+{
+"c": ";",
+"t": "source.clojure comment.line.semicolon.clojure punctuation.definition.comment.clojure"
+},
+{
+"c": "; ⇒ {:foo 2}",
+"t": "source.clojure comment.line.semicolon.clojure"
+}
+]

@@ -1,0 +1,419 @@
+{
+ "scope": "source.fish",
+ "lines": [
+  [
+   [
+    0,
+    "source.fish comment.line.number-sign.fish punctuation.definition.comment.fish"
+   ],
+   [
+    1,
+    "source.fish comment.line.number-sign.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish support.function.command.fish"
+   ],
+   [
+    3,
+    "source.fish"
+   ],
+   [
+    4,
+    "source.fish source.option.fish"
+   ],
+   [
+    7,
+    "source.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish support.function.command.fish"
+   ],
+   [
+    3,
+    "source.fish"
+   ],
+   [
+    4,
+    "source.fish source.option.fish"
+   ],
+   [
+    6,
+    "source.fish"
+   ],
+   [
+    21,
+    "source.fish string.quoted.double.fish punctuation.definition.string.begin.fish"
+   ],
+   [
+    22,
+    "source.fish string.quoted.double.fish punctuation.definition.string.end.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish keyword.control.fish"
+   ],
+   [
+    8,
+    "source.fish"
+   ],
+   [
+    13,
+    "source.fish"
+   ],
+   [
+    14,
+    "source.fish source.option.fish"
+   ],
+   [
+    27,
+    "source.fish"
+   ],
+   [
+    28,
+    "source.fish string.quoted.double.fish punctuation.definition.string.begin.fish"
+   ],
+   [
+    29,
+    "source.fish string.quoted.double.fish"
+   ],
+   [
+    55,
+    "source.fish string.quoted.double.fish punctuation.definition.string.end.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish"
+   ],
+   [
+    4,
+    "source.fish support.function.command.fish"
+   ],
+   [
+    9,
+    "source.fish"
+   ],
+   [
+    10,
+    "source.fish source.option.fish"
+   ],
+   [
+    12,
+    "source.fish"
+   ],
+   [
+    13,
+    "source.fish variable.language.fish punctuation.definition.variable.fish"
+   ],
+   [
+    14,
+    "source.fish variable.language.fish variable.language.fish"
+   ],
+   [
+    18,
+    "source.fish variable.language.fish meta.embedded.slice.fish variable.interpolation.fish punctuation.definition.slice.begin.fish"
+   ],
+   [
+    19,
+    "source.fish variable.language.fish meta.embedded.slice.fish variable.interpolation.fish"
+   ],
+   [
+    20,
+    "source.fish variable.language.fish meta.embedded.slice.fish variable.interpolation.fish punctuation.definition.slice.end.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish"
+   ],
+   [
+    4,
+    "source.fish keyword.control.fish"
+   ],
+   [
+    7,
+    "source.fish"
+   ],
+   [
+    11,
+    "source.fish variable.language.fish punctuation.definition.variable.fish"
+   ],
+   [
+    12,
+    "source.fish variable.language.fish variable.language.fish"
+   ],
+   [
+    16,
+    "source.fish variable.language.fish meta.embedded.slice.fish variable.interpolation.fish punctuation.definition.slice.begin.fish"
+   ],
+   [
+    17,
+    "source.fish variable.language.fish meta.embedded.slice.fish variable.interpolation.fish"
+   ],
+   [
+    18,
+    "source.fish variable.language.fish meta.embedded.slice.fish variable.interpolation.fish punctuation.definition.slice.end.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish keyword.control.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish keyword.control.fish"
+   ],
+   [
+    2,
+    "source.fish"
+   ],
+   [
+    3,
+    "source.fish support.function.command.fish"
+   ],
+   [
+    7,
+    "source.fish"
+   ],
+   [
+    8,
+    "source.fish source.option.fish"
+   ],
+   [
+    10,
+    "source.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish"
+   ],
+   [
+    4,
+    "source.fish support.function.command.fish"
+   ],
+   [
+    17,
+    "source.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish keyword.control.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish keyword.control.fish"
+   ],
+   [
+    3,
+    "source.fish"
+   ],
+   [
+    9,
+    "source.fish keyword.control.fish"
+   ],
+   [
+    11,
+    "source.fish"
+   ],
+   [
+    12,
+    "source.fish keyword.operator.glob.fish"
+   ],
+   [
+    13,
+    "source.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish"
+   ],
+   [
+    4,
+    "source.fish support.function.command.fish"
+   ],
+   [
+    8,
+    "source.fish"
+   ],
+   [
+    9,
+    "source.fish string.quoted.double.fish punctuation.definition.string.begin.fish"
+   ],
+   [
+    10,
+    "source.fish string.quoted.double.fish"
+   ],
+   [
+    16,
+    "source.fish string.quoted.double.fish variable.other.normal.fish punctuation.definition.variable.fish"
+   ],
+   [
+    17,
+    "source.fish string.quoted.double.fish variable.other.normal.fish"
+   ],
+   [
+    21,
+    "source.fish string.quoted.double.fish punctuation.definition.string.end.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish keyword.control.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish keyword.control.fish"
+   ],
+   [
+    6,
+    "source.fish"
+   ],
+   [
+    7,
+    "source.fish meta.embedded.subshell.fish punctuation.definition.subshell.begin.fish"
+   ],
+   [
+    8,
+    "source.fish meta.embedded.subshell.fish support.function.command.fish"
+   ],
+   [
+    13,
+    "source.fish meta.embedded.subshell.fish punctuation.definition.subshell.end.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish"
+   ],
+   [
+    4,
+    "source.fish keyword.control.fish"
+   ],
+   [
+    8,
+    "source.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish"
+   ],
+   [
+    8,
+    "source.fish support.function.command.fish"
+   ],
+   [
+    13,
+    "source.fish"
+   ],
+   [
+    17,
+    "source.fish string.quoted.double.fish punctuation.definition.string.begin.fish"
+   ],
+   [
+    18,
+    "source.fish string.quoted.double.fish"
+   ],
+   [
+    33,
+    "source.fish string.quoted.double.fish punctuation.definition.string.end.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish"
+   ],
+   [
+    4,
+    "source.fish keyword.control.fish"
+   ],
+   [
+    8,
+    "source.fish"
+   ],
+   [
+    9,
+    "source.fish string.quoted.single.fish punctuation.definition.string.begin.fish"
+   ],
+   [
+    10,
+    "source.fish string.quoted.single.fish"
+   ],
+   [
+    11,
+    "source.fish string.quoted.single.fish punctuation.definition.string.end.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish"
+   ],
+   [
+    8,
+    "source.fish support.function.command.fish"
+   ],
+   [
+    12,
+    "source.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.fish keyword.control.fish"
+   ]
+  ]
+ ]
+}

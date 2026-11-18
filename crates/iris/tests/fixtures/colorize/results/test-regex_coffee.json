@@ -1,0 +1,266 @@
+[
+{
+"c": "regex",
+"t": "source.coffee variable.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "=",
+"t": "source.coffee keyword.operator.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "/",
+"t": "source.coffee string.regexp.coffee punctuation.definition.string.begin.coffee"
+},
+{
+"c": "Hello ",
+"t": "source.coffee string.regexp.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee string.regexp.coffee meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": "\\d",
+"t": "source.coffee string.regexp.coffee meta.group.regexp constant.character.character-class.regexp"
+},
+{
+"c": "+",
+"t": "source.coffee string.regexp.coffee meta.group.regexp keyword.operator.quantifier.regexp"
+},
+{
+"c": ")",
+"t": "source.coffee string.regexp.coffee meta.group.regexp punctuation.definition.group.regexp"
+},
+{
+"c": " #{user}",
+"t": "source.coffee string.regexp.coffee"
+},
+{
+"c": "/",
+"t": "source.coffee string.regexp.coffee punctuation.definition.string.end.coffee"
+},
+{
+"c": "g",
+"t": "source.coffee string.regexp.coffee"
+},
+{
+"c": "2",
+"t": "source.coffee constant.numeric.decimal.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "/",
+"t": "source.coffee keyword.operator.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "3",
+"t": "source.coffee constant.numeric.decimal.coffee"
+},
+{
+"c": "2",
+"t": "source.coffee constant.numeric.decimal.coffee"
+},
+{
+"c": "/",
+"t": "source.coffee keyword.operator.coffee"
+},
+{
+"c": "3",
+"t": "source.coffee constant.numeric.decimal.coffee"
+},
+{
+"c": "a",
+"t": "source.coffee variable.assignment.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee"
+},
+{
+"c": "=",
+"t": "source.coffee keyword.operator.assignment.coffee"
+},
+{
+"c": " b",
+"t": "source.coffee"
+},
+{
+"c": "/",
+"t": "source.coffee keyword.operator.coffee"
+},
+{
+"c": "c ",
+"t": "source.coffee"
+},
+{
+"c": "+",
+"t": "source.coffee keyword.operator.coffee"
+},
+{
+"c": " d",
+"t": "source.coffee"
+},
+{
+"c": "/",
+"t": "source.coffee keyword.operator.coffee"
+},
+{
+"c": "g",
+"t": "source.coffee"
+},
+{
+"c": "someOtherStuff",
+"t": "source.coffee"
+},
+{
+"c": "name",
+"t": "source.coffee variable.assignment.coffee"
+},
+{
+"c": "=",
+"t": "source.coffee keyword.operator.assignment.coffee"
+},
+{
+"c": "\"",
+"t": "source.coffee string.quoted.double.coffee punctuation.definition.string.begin.coffee"
+},
+{
+"c": "hello",
+"t": "source.coffee string.quoted.double.coffee"
+},
+{
+"c": "\"",
+"t": "source.coffee string.quoted.double.coffee punctuation.definition.string.end.coffee"
+},
+{
+"c": "test",
+"t": "source.coffee variable.assignment.coffee"
+},
+{
+"c": "=",
+"t": "source.coffee keyword.operator.assignment.coffee"
+},
+{
+"c": "///",
+"t": "source.coffee string.regexp.multiline.coffee punctuation.definition.string.begin.coffee"
+},
+{
+"c": " ",
+"t": "source.coffee string.regexp.multiline.coffee"
+},
+{
+"c": "#{",
+"t": "source.coffee string.regexp.multiline.coffee source.coffee.embedded.source punctuation.section.embedded.coffee"
+},
+{
+"c": "name",
+"t": "source.coffee string.regexp.multiline.coffee source.coffee.embedded.source"
+},
+{
+"c": "}",
+"t": "source.coffee string.regexp.multiline.coffee source.coffee.embedded.source punctuation.section.embedded.coffee"
+},
+{
+"c": "fancyRegExp = ",
+"t": "source.coffee string.regexp.multiline.coffee"
+},
+{
+"c": "///",
+"t": "source.coffee string.regexp.multiline.coffee punctuation.definition.string.end.coffee"
+},
+{
+"c": "\t",
+"t": "source.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee meta.brace.round.coffee"
+},
+{
+"c": "\\d",
+"t": "source.coffee"
+},
+{
+"c": "+",
+"t": "source.coffee keyword.operator.coffee"
+},
+{
+"c": ")",
+"t": "source.coffee meta.brace.round.coffee"
+},
+{
+"c": "\t",
+"t": "source.coffee"
+},
+{
+"c": "#",
+"t": "source.coffee comment.line.number-sign.coffee punctuation.definition.comment.coffee"
+},
+{
+"c": " numbers",
+"t": "source.coffee comment.line.number-sign.coffee"
+},
+{
+"c": "\t",
+"t": "source.coffee"
+},
+{
+"c": "(",
+"t": "source.coffee meta.brace.round.coffee"
+},
+{
+"c": "\\w",
+"t": "source.coffee"
+},
+{
+"c": "*",
+"t": "source.coffee keyword.operator.coffee"
+},
+{
+"c": ")",
+"t": "source.coffee meta.brace.round.coffee"
+},
+{
+"c": "\t",
+"t": "source.coffee"
+},
+{
+"c": "#",
+"t": "source.coffee comment.line.number-sign.coffee punctuation.definition.comment.coffee"
+},
+{
+"c": " letters",
+"t": "source.coffee comment.line.number-sign.coffee"
+},
+{
+"c": "\t$\t\t",
+"t": "source.coffee"
+},
+{
+"c": "#",
+"t": "source.coffee comment.line.number-sign.coffee punctuation.definition.comment.coffee"
+},
+{
+"c": " the end",
+"t": "source.coffee comment.line.number-sign.coffee"
+},
+{
+"c": "///",
+"t": "source.coffee string.regexp.multiline.coffee punctuation.definition.string.begin.coffee"
+}
+]

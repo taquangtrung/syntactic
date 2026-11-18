@@ -1,0 +1,641 @@
+{
+ "scope": "source.viml",
+ "lines": [
+  [
+   [
+    0,
+    "source.viml comment.line.quotes.viml punctuation.definition.comment.viml"
+   ],
+   [
+    1,
+    "source.viml comment.line.quotes.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml support.function.command.viml"
+   ],
+   [
+    3,
+    "source.viml"
+   ],
+   [
+    4,
+    "source.viml support.variable.option.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml support.function.command.viml"
+   ],
+   [
+    3,
+    "source.viml"
+   ],
+   [
+    4,
+    "source.viml support.function.command.viml"
+   ],
+   [
+    10,
+    "source.viml"
+   ],
+   [
+    11,
+    "source.viml support.variable.option.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml storage.type.let.viml"
+   ],
+   [
+    3,
+    "source.viml"
+   ],
+   [
+    4,
+    "source.viml variable.other.viml storage.modifier.scope.viml"
+   ],
+   [
+    5,
+    "source.viml variable.other.viml storage.modifier.scope.viml punctuation.definition.scope.key-value.viml"
+   ],
+   [
+    6,
+    "source.viml variable.other.viml"
+   ],
+   [
+    15,
+    "source.viml"
+   ],
+   [
+    16,
+    "source.viml keyword.operator.assignment.viml"
+   ],
+   [
+    17,
+    "source.viml"
+   ],
+   [
+    18,
+    "source.viml string.quoted.double.viml punctuation.definition.string.begin.viml"
+   ],
+   [
+    19,
+    "source.viml string.quoted.double.viml"
+   ],
+   [
+    20,
+    "source.viml string.quoted.double.viml punctuation.definition.string.end.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml storage.function.viml"
+   ],
+   [
+    8,
+    "source.viml storage.modifier.force.viml"
+   ],
+   [
+    9,
+    "source.viml"
+   ],
+   [
+    10,
+    "source.viml entity.name.function.viml storage.modifier.scope.viml"
+   ],
+   [
+    11,
+    "source.viml entity.name.function.viml storage.modifier.scope.viml punctuation.definition.scope.key-value.viml"
+   ],
+   [
+    12,
+    "source.viml entity.name.function.viml"
+   ],
+   [
+    20,
+    "source.viml punctuation.expression.bracket.round.begin.viml"
+   ],
+   [
+    21,
+    "source.viml"
+   ],
+   [
+    23,
+    "source.viml punctuation.separator.comma.viml"
+   ],
+   [
+    24,
+    "source.viml"
+   ],
+   [
+    27,
+    "source.viml punctuation.separator.comma.viml"
+   ],
+   [
+    28,
+    "source.viml"
+   ],
+   [
+    31,
+    "source.viml punctuation.separator.comma.viml"
+   ],
+   [
+    32,
+    "source.viml"
+   ],
+   [
+    35,
+    "source.viml punctuation.expression.bracket.round.end.viml"
+   ],
+   [
+    36,
+    "source.viml"
+   ],
+   [
+    37,
+    "source.viml storage.modifier.abort.function.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml"
+   ],
+   [
+    2,
+    "source.viml storage.type.let.viml"
+   ],
+   [
+    5,
+    "source.viml"
+   ],
+   [
+    6,
+    "source.viml variable.other.viml storage.modifier.scope.viml"
+   ],
+   [
+    7,
+    "source.viml variable.other.viml storage.modifier.scope.viml punctuation.definition.scope.key-value.viml"
+   ],
+   [
+    8,
+    "source.viml variable.other.viml"
+   ],
+   [
+    10,
+    "source.viml"
+   ],
+   [
+    11,
+    "source.viml keyword.operator.assignment.viml"
+   ],
+   [
+    12,
+    "source.viml"
+   ],
+   [
+    13,
+    "source.viml variable.other.viml storage.modifier.scope.viml"
+   ],
+   [
+    14,
+    "source.viml variable.other.viml storage.modifier.scope.viml punctuation.definition.scope.key-value.viml"
+   ],
+   [
+    15,
+    "source.viml variable.other.viml"
+   ],
+   [
+    17,
+    "source.viml"
+   ],
+   [
+    18,
+    "source.viml keyword.operator.logical.viml"
+   ],
+   [
+    19,
+    "source.viml"
+   ],
+   [
+    20,
+    "source.viml variable.other.viml storage.modifier.scope.viml"
+   ],
+   [
+    21,
+    "source.viml variable.other.viml storage.modifier.scope.viml punctuation.definition.scope.key-value.viml"
+   ],
+   [
+    22,
+    "source.viml variable.other.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml"
+   ],
+   [
+    2,
+    "source.viml storage.type.let.viml"
+   ],
+   [
+    5,
+    "source.viml"
+   ],
+   [
+    6,
+    "source.viml variable.other.viml storage.modifier.scope.viml"
+   ],
+   [
+    7,
+    "source.viml variable.other.viml storage.modifier.scope.viml punctuation.definition.scope.key-value.viml"
+   ],
+   [
+    8,
+    "source.viml variable.other.viml"
+   ],
+   [
+    10,
+    "source.viml"
+   ],
+   [
+    11,
+    "source.viml keyword.operator.assignment.viml"
+   ],
+   [
+    12,
+    "source.viml"
+   ],
+   [
+    13,
+    "source.viml variable.other.viml storage.modifier.scope.viml"
+   ],
+   [
+    14,
+    "source.viml variable.other.viml storage.modifier.scope.viml punctuation.definition.scope.key-value.viml"
+   ],
+   [
+    15,
+    "source.viml variable.other.viml"
+   ],
+   [
+    17,
+    "source.viml"
+   ],
+   [
+    18,
+    "source.viml keyword.operator.logical.viml"
+   ],
+   [
+    19,
+    "source.viml"
+   ],
+   [
+    20,
+    "source.viml variable.other.viml storage.modifier.scope.viml"
+   ],
+   [
+    21,
+    "source.viml variable.other.viml storage.modifier.scope.viml punctuation.definition.scope.key-value.viml"
+   ],
+   [
+    22,
+    "source.viml variable.other.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml"
+   ],
+   [
+    2,
+    "source.viml keyword.control.return.viml"
+   ],
+   [
+    8,
+    "source.viml"
+   ],
+   [
+    9,
+    "source.viml entity.name.function.viml"
+   ],
+   [
+    13,
+    "source.viml punctuation.expression.bracket.round.begin.viml"
+   ],
+   [
+    14,
+    "source.viml variable.other.viml storage.modifier.scope.viml"
+   ],
+   [
+    15,
+    "source.viml variable.other.viml storage.modifier.scope.viml punctuation.definition.scope.key-value.viml"
+   ],
+   [
+    16,
+    "source.viml variable.other.viml"
+   ],
+   [
+    18,
+    "source.viml"
+   ],
+   [
+    19,
+    "source.viml keyword.operator.logical.viml"
+   ],
+   [
+    20,
+    "source.viml"
+   ],
+   [
+    21,
+    "source.viml variable.other.viml storage.modifier.scope.viml"
+   ],
+   [
+    22,
+    "source.viml variable.other.viml storage.modifier.scope.viml punctuation.definition.scope.key-value.viml"
+   ],
+   [
+    23,
+    "source.viml variable.other.viml"
+   ],
+   [
+    25,
+    "source.viml"
+   ],
+   [
+    26,
+    "source.viml keyword.operator.logical.viml"
+   ],
+   [
+    27,
+    "source.viml"
+   ],
+   [
+    28,
+    "source.viml variable.other.viml storage.modifier.scope.viml"
+   ],
+   [
+    29,
+    "source.viml variable.other.viml storage.modifier.scope.viml punctuation.definition.scope.key-value.viml"
+   ],
+   [
+    30,
+    "source.viml variable.other.viml"
+   ],
+   [
+    32,
+    "source.viml"
+   ],
+   [
+    33,
+    "source.viml keyword.operator.logical.viml"
+   ],
+   [
+    34,
+    "source.viml"
+   ],
+   [
+    35,
+    "source.viml variable.other.viml storage.modifier.scope.viml"
+   ],
+   [
+    36,
+    "source.viml variable.other.viml storage.modifier.scope.viml punctuation.definition.scope.key-value.viml"
+   ],
+   [
+    37,
+    "source.viml variable.other.viml"
+   ],
+   [
+    39,
+    "source.viml punctuation.expression.bracket.round.end.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml storage.function.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml meta.augroup.viml storage.type.function.viml"
+   ],
+   [
+    7,
+    "source.viml meta.augroup.viml"
+   ],
+   [
+    8,
+    "source.viml meta.augroup.viml entity.name.function.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml meta.augroup.viml"
+   ],
+   [
+    2,
+    "source.viml meta.augroup.viml support.function.viml"
+   ],
+   [
+    9,
+    "source.viml meta.augroup.viml storage.modifier.force.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml meta.augroup.viml"
+   ],
+   [
+    2,
+    "source.viml meta.augroup.viml meta.autocmd.viml storage.type.autocmd.viml"
+   ],
+   [
+    9,
+    "source.viml meta.augroup.viml meta.autocmd.viml"
+   ],
+   [
+    10,
+    "source.viml meta.augroup.viml meta.autocmd.viml meta.events-list.viml support.variable.viml"
+   ],
+   [
+    18,
+    "source.viml meta.augroup.viml meta.autocmd.viml"
+   ],
+   [
+    19,
+    "source.viml meta.augroup.viml meta.autocmd.viml string.unquoted.autocmd-suffix-list.viml"
+   ],
+   [
+    23,
+    "source.viml meta.augroup.viml"
+   ],
+   [
+    24,
+    "source.viml meta.augroup.viml support.function.command.viml"
+   ],
+   [
+    32,
+    "source.viml meta.augroup.viml"
+   ],
+   [
+    33,
+    "source.viml meta.augroup.viml support.function.viml"
+   ],
+   [
+    43,
+    "source.viml meta.augroup.viml keyword.operator.assignment.viml"
+   ],
+   [
+    44,
+    "source.viml meta.augroup.viml constant.numeric.integer.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml meta.augroup.viml storage.type.augroup.viml"
+   ],
+   [
+    7,
+    "source.viml meta.augroup.viml"
+   ],
+   [
+    8,
+    "source.viml meta.augroup.viml keyword.control.end"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml meta.map.viml keyword.control.map.viml"
+   ],
+   [
+    8,
+    "source.viml meta.map.viml"
+   ],
+   [
+    9,
+    "source.viml meta.map.viml meta.map.lhs.viml constant.character.notation.viml punctuation.definition.bracket.angle.begin.viml"
+   ],
+   [
+    10,
+    "source.viml meta.map.viml meta.map.lhs.viml constant.character.notation.viml"
+   ],
+   [
+    16,
+    "source.viml meta.map.viml meta.map.lhs.viml constant.character.notation.viml punctuation.definition.bracket.angle.end.viml"
+   ],
+   [
+    17,
+    "source.viml meta.map.viml meta.map.lhs.viml entity.name.function.map-lhs.viml"
+   ],
+   [
+    18,
+    "source.viml meta.map.viml meta.map.rhs.viml"
+   ],
+   [
+    19,
+    "source.viml meta.map.viml meta.map.rhs.viml string.unquoted.map-rhs.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml keyword.control.if.viml"
+   ],
+   [
+    2,
+    "source.viml"
+   ],
+   [
+    3,
+    "source.viml entity.name.function.viml"
+   ],
+   [
+    6,
+    "source.viml punctuation.expression.bracket.round.begin.viml"
+   ],
+   [
+    7,
+    "source.viml string.quoted.single.viml punctuation.definition.string.begin.viml"
+   ],
+   [
+    8,
+    "source.viml string.quoted.single.viml"
+   ],
+   [
+    12,
+    "source.viml string.quoted.single.viml punctuation.definition.string.end.viml"
+   ],
+   [
+    13,
+    "source.viml punctuation.expression.bracket.round.end.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml"
+   ],
+   [
+    2,
+    "source.viml support.function.viml"
+   ],
+   [
+    6,
+    "source.viml"
+   ],
+   [
+    7,
+    "source.viml string.quoted.double.viml punctuation.definition.string.begin.viml"
+   ],
+   [
+    8,
+    "source.viml string.quoted.double.viml"
+   ],
+   [
+    14,
+    "source.viml string.quoted.double.viml punctuation.definition.string.end.viml"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.viml keyword.control.endif.viml"
+   ]
+  ]
+ ]
+}

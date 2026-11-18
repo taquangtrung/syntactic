@@ -1,0 +1,705 @@
+{
+ "scope": "source.emacs.lisp",
+ "lines": [
+  [
+   [
+    0,
+    "source.emacs.lisp comment.line.semicolon.emacs.lisp punctuation.definition.comment.emacs.lisp"
+   ],
+   [
+    3,
+    "source.emacs.lisp comment.line.semicolon.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp comment.line.semicolon.emacs.lisp punctuation.definition.comment.emacs.lisp"
+   ],
+   [
+    3,
+    "source.emacs.lisp comment.line.semicolon.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp comment.line.semicolon.emacs.lisp punctuation.definition.comment.emacs.lisp"
+   ],
+   [
+    2,
+    "source.emacs.lisp comment.line.semicolon.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp comment.line.semicolon.emacs.lisp punctuation.definition.comment.emacs.lisp"
+   ],
+   [
+    3,
+    "source.emacs.lisp comment.line.semicolon.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    1,
+    "source.emacs.lisp meta.expression.emacs.lisp support.function.emacs.lisp"
+   ],
+   [
+    8,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    9,
+    "source.emacs.lisp meta.expression.emacs.lisp keyword.operator.quote.emacs.lisp"
+   ],
+   [
+    10,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    17,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    1,
+    "source.emacs.lisp meta.expression.emacs.lisp keyword.control.define.emacs.lisp"
+   ],
+   [
+    6,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    7,
+    "source.emacs.lisp meta.expression.emacs.lisp entity.name.function.emacs.lisp"
+   ],
+   [
+    21,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    22,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    23,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    25,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    26,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    28,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    29,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    31,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    32,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    34,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    35,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp storage.modifier.emacs.lisp"
+   ],
+   [
+    44,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    45,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    50,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    2,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp punctuation.definition.string.begin.emacs.lisp"
+   ],
+   [
+    3,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp"
+   ],
+   [
+    55,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp punctuation.definition.string.end.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    2,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    3,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp keyword.operator.emacs.lisp"
+   ],
+   [
+    4,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    5,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    6,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp keyword.control.emacs.lisp"
+   ],
+   [
+    8,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    9,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    14,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    15,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp constant.numeric.integer.decimal.emacs.lisp"
+   ],
+   [
+    16,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    5,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    6,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp support.function.emacs.lisp"
+   ],
+   [
+    10,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    11,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    12,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp keyword.operator.emacs.lisp"
+   ],
+   [
+    13,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    14,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    15,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp support.function.emacs.lisp"
+   ],
+   [
+    19,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    20,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    21,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp keyword.operator.emacs.lisp"
+   ],
+   [
+    22,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    23,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    25,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    26,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    28,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ],
+   [
+    29,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    30,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp constant.numeric.integer.decimal.emacs.lisp"
+   ],
+   [
+    31,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ],
+   [
+    32,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    33,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    34,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp support.function.emacs.lisp"
+   ],
+   [
+    38,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    39,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    40,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp keyword.operator.emacs.lisp"
+   ],
+   [
+    41,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    42,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    44,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    45,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    47,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ],
+   [
+    48,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    49,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp constant.numeric.integer.decimal.emacs.lisp"
+   ],
+   [
+    50,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ],
+   [
+    51,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ],
+   [
+    52,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ],
+   [
+    53,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ],
+   [
+    54,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    1,
+    "source.emacs.lisp meta.expression.emacs.lisp keyword.control.define.emacs.lisp"
+   ],
+   [
+    7,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    8,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    19,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    20,
+    "source.emacs.lisp meta.expression.emacs.lisp constant.numeric.integer.decimal.emacs.lisp"
+   ],
+   [
+    22,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    23,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp punctuation.definition.string.begin.emacs.lisp"
+   ],
+   [
+    24,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp"
+   ],
+   [
+    40,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp punctuation.definition.string.end.emacs.lisp"
+   ],
+   [
+    41,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    1,
+    "source.emacs.lisp meta.expression.emacs.lisp keyword.control.emacs.lisp"
+   ],
+   [
+    11,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    12,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    23,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    24,
+    "source.emacs.lisp meta.expression.emacs.lisp constant.numeric.integer.decimal.emacs.lisp"
+   ],
+   [
+    26,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    1,
+    "source.emacs.lisp meta.expression.emacs.lisp keyword.control.define.emacs.lisp"
+   ],
+   [
+    18,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    19,
+    "source.emacs.lisp meta.expression.emacs.lisp entity.name.function.emacs.lisp"
+   ],
+   [
+    29,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    30,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp punctuation.definition.string.begin.emacs.lisp"
+   ],
+   [
+    31,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp"
+   ],
+   [
+    42,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp punctuation.definition.string.end.emacs.lisp"
+   ],
+   [
+    43,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    44,
+    "source.emacs.lisp meta.expression.emacs.lisp constant.keyword.emacs.lisp"
+   ],
+   [
+    52,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    53,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp punctuation.definition.string.begin.emacs.lisp"
+   ],
+   [
+    54,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp"
+   ],
+   [
+    60,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp punctuation.definition.string.end.emacs.lisp"
+   ],
+   [
+    61,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    1,
+    "source.emacs.lisp meta.expression.emacs.lisp keyword.control.define.emacs.lisp"
+   ],
+   [
+    13,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    14,
+    "source.emacs.lisp meta.expression.emacs.lisp entity.name.type.emacs.lisp"
+   ],
+   [
+    19,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    20,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    21,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    22,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    23,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    1,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    9,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    10,
+    "source.emacs.lisp meta.expression.emacs.lisp keyword.operator.quote.emacs.lisp"
+   ],
+   [
+    11,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    25,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    26,
+    "source.emacs.lisp meta.expression.emacs.lisp keyword.operator.function.emacs.lisp"
+   ],
+   [
+    28,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    53,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    1,
+    "source.emacs.lisp meta.expression.emacs.lisp support.function.emacs.lisp"
+   ],
+   [
+    8,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    9,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp punctuation.definition.string.begin.emacs.lisp"
+   ],
+   [
+    10,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp"
+   ],
+   [
+    19,
+    "source.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp punctuation.definition.string.end.emacs.lisp"
+   ],
+   [
+    20,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    21,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    22,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    40,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    41,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp punctuation.definition.string.begin.emacs.lisp"
+   ],
+   [
+    42,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp"
+   ],
+   [
+    47,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp string.quoted.double.emacs.lisp punctuation.definition.string.end.emacs.lisp"
+   ],
+   [
+    48,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ],
+   [
+    49,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.begin.emacs.lisp"
+   ],
+   [
+    1,
+    "source.emacs.lisp meta.expression.emacs.lisp support.function.emacs.lisp"
+   ],
+   [
+    8,
+    "source.emacs.lisp meta.expression.emacs.lisp"
+   ],
+   [
+    9,
+    "source.emacs.lisp meta.expression.emacs.lisp keyword.operator.quote.emacs.lisp"
+   ],
+   [
+    10,
+    "source.emacs.lisp meta.expression.emacs.lisp meta.symbol.emacs.lisp"
+   ],
+   [
+    14,
+    "source.emacs.lisp meta.expression.emacs.lisp punctuation.definition.expression.end.emacs.lisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.emacs.lisp comment.line.semicolon.emacs.lisp punctuation.definition.comment.emacs.lisp"
+   ],
+   [
+    3,
+    "source.emacs.lisp comment.line.semicolon.emacs.lisp"
+   ]
+  ]
+ ]
+}

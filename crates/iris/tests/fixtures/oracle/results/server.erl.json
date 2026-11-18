@@ -1,0 +1,697 @@
+{
+ "scope": "source.erlang",
+ "lines": [
+  [
+   [
+    0,
+    "source.erlang meta.directive.module.erlang punctuation.section.directive.begin.erlang"
+   ],
+   [
+    1,
+    "source.erlang meta.directive.module.erlang keyword.control.directive.module.erlang"
+   ],
+   [
+    7,
+    "source.erlang meta.directive.module.erlang punctuation.definition.parameters.begin.erlang"
+   ],
+   [
+    8,
+    "source.erlang meta.directive.module.erlang entity.name.type.class.module.definition.erlang"
+   ],
+   [
+    14,
+    "source.erlang meta.directive.module.erlang punctuation.definition.parameters.end.erlang"
+   ],
+   [
+    15,
+    "source.erlang meta.directive.module.erlang punctuation.section.directive.end.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.directive.export.erlang punctuation.section.directive.begin.erlang"
+   ],
+   [
+    1,
+    "source.erlang meta.directive.export.erlang keyword.control.directive.export.erlang"
+   ],
+   [
+    7,
+    "source.erlang meta.directive.export.erlang punctuation.definition.parameters.begin.erlang"
+   ],
+   [
+    8,
+    "source.erlang meta.directive.export.erlang meta.structure.list.function.erlang punctuation.definition.list.begin.erlang"
+   ],
+   [
+    9,
+    "source.erlang meta.directive.export.erlang meta.structure.list.function.erlang entity.name.function.erlang"
+   ],
+   [
+    14,
+    "source.erlang meta.directive.export.erlang meta.structure.list.function.erlang punctuation.separator.function-arity.erlang"
+   ],
+   [
+    15,
+    "source.erlang meta.directive.export.erlang meta.structure.list.function.erlang constant.numeric.integer.decimal.erlang"
+   ],
+   [
+    16,
+    "source.erlang meta.directive.export.erlang meta.structure.list.function.erlang punctuation.separator.list.erlang"
+   ],
+   [
+    17,
+    "source.erlang meta.directive.export.erlang meta.structure.list.function.erlang"
+   ],
+   [
+    18,
+    "source.erlang meta.directive.export.erlang meta.structure.list.function.erlang entity.name.function.erlang"
+   ],
+   [
+    22,
+    "source.erlang meta.directive.export.erlang meta.structure.list.function.erlang punctuation.separator.function-arity.erlang"
+   ],
+   [
+    23,
+    "source.erlang meta.directive.export.erlang meta.structure.list.function.erlang constant.numeric.integer.decimal.erlang"
+   ],
+   [
+    24,
+    "source.erlang meta.directive.export.erlang meta.structure.list.function.erlang punctuation.definition.list.end.erlang"
+   ],
+   [
+    25,
+    "source.erlang meta.directive.export.erlang punctuation.definition.parameters.end.erlang"
+   ],
+   [
+    26,
+    "source.erlang meta.directive.export.erlang punctuation.section.directive.end.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang comment.line.percentage.erlang punctuation.definition.comment.erlang"
+   ],
+   [
+    1,
+    "source.erlang comment.line.percentage.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang entity.name.function.definition.erlang"
+   ],
+   [
+    5,
+    "source.erlang meta.function.erlang meta.expression.parenthesized punctuation.section.expression.begin.erlang"
+   ],
+   [
+    6,
+    "source.erlang meta.function.erlang meta.expression.parenthesized punctuation.section.expression.end.erlang"
+   ],
+   [
+    7,
+    "source.erlang meta.function.erlang"
+   ],
+   [
+    8,
+    "source.erlang meta.function.erlang keyword.operator.symbolic.erlang"
+   ],
+   [
+    9,
+    "source.erlang meta.function.erlang keyword.operator.symbolic.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang"
+   ],
+   [
+    4,
+    "source.erlang meta.function.erlang meta.function-call.erlang entity.name.function.erlang"
+   ],
+   [
+    9,
+    "source.erlang meta.function.erlang meta.function-call.erlang punctuation.definition.parameters.begin.erlang"
+   ],
+   [
+    10,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang keyword.control.fun.erlang"
+   ],
+   [
+    13,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang punctuation.definition.parameters.begin.erlang"
+   ],
+   [
+    14,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang punctuation.definition.parameters.end.erlang"
+   ],
+   [
+    15,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang"
+   ],
+   [
+    16,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang punctuation.separator.clause-head-body.erlang"
+   ],
+   [
+    18,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang"
+   ],
+   [
+    19,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang meta.function-call.erlang entity.name.function.erlang"
+   ],
+   [
+    23,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang meta.function-call.erlang punctuation.definition.parameters.begin.erlang"
+   ],
+   [
+    24,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang meta.function-call.erlang"
+   ],
+   [
+    25,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang meta.function-call.erlang meta.structure.tuple.erlang punctuation.definition.tuple.begin.erlang"
+   ],
+   [
+    26,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang meta.function-call.erlang meta.structure.tuple.erlang constant.other.symbol.unquoted.erlang"
+   ],
+   [
+    31,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang meta.function-call.erlang meta.structure.tuple.erlang"
+   ],
+   [
+    32,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang meta.function-call.erlang meta.structure.tuple.erlang keyword.operator.symbolic.erlang"
+   ],
+   [
+    33,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang meta.function-call.erlang meta.structure.tuple.erlang keyword.operator.symbolic.erlang"
+   ],
+   [
+    34,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang meta.function-call.erlang meta.structure.tuple.erlang"
+   ],
+   [
+    35,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang meta.function-call.erlang meta.structure.tuple.erlang constant.numeric.integer.decimal.erlang"
+   ],
+   [
+    36,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang meta.function-call.erlang meta.structure.tuple.erlang punctuation.definition.tuple.end.erlang"
+   ],
+   [
+    37,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang meta.function-call.erlang punctuation.definition.parameters.end.erlang"
+   ],
+   [
+    38,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang"
+   ],
+   [
+    39,
+    "source.erlang meta.function.erlang meta.function-call.erlang meta.expression.fun.erlang keyword.control.end.erlang"
+   ],
+   [
+    42,
+    "source.erlang meta.function.erlang meta.function-call.erlang punctuation.definition.parameters.end.erlang"
+   ],
+   [
+    43,
+    "source.erlang meta.function.erlang punctuation.terminator.function.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang entity.name.function.definition.erlang"
+   ],
+   [
+    4,
+    "source.erlang meta.function.erlang meta.expression.parenthesized punctuation.section.expression.begin.erlang"
+   ],
+   [
+    5,
+    "source.erlang meta.function.erlang meta.expression.parenthesized variable.other.erlang"
+   ],
+   [
+    10,
+    "source.erlang meta.function.erlang meta.expression.parenthesized"
+   ],
+   [
+    11,
+    "source.erlang meta.function.erlang meta.expression.parenthesized keyword.operator.symbolic.erlang"
+   ],
+   [
+    12,
+    "source.erlang meta.function.erlang meta.expression.parenthesized"
+   ],
+   [
+    14,
+    "source.erlang meta.function.erlang meta.expression.parenthesized meta.structure.tuple.erlang punctuation.definition.tuple.begin.erlang"
+   ],
+   [
+    15,
+    "source.erlang meta.function.erlang meta.expression.parenthesized meta.structure.tuple.erlang constant.other.symbol.unquoted.erlang"
+   ],
+   [
+    20,
+    "source.erlang meta.function.erlang meta.expression.parenthesized meta.structure.tuple.erlang"
+   ],
+   [
+    22,
+    "source.erlang meta.function.erlang meta.expression.parenthesized meta.structure.tuple.erlang keyword.operator.symbolic.erlang"
+   ],
+   [
+    23,
+    "source.erlang meta.function.erlang meta.expression.parenthesized meta.structure.tuple.erlang"
+   ],
+   [
+    24,
+    "source.erlang meta.function.erlang meta.expression.parenthesized meta.structure.tuple.erlang variable.other.erlang"
+   ],
+   [
+    29,
+    "source.erlang meta.function.erlang meta.expression.parenthesized meta.structure.tuple.erlang punctuation.definition.tuple.end.erlang"
+   ],
+   [
+    30,
+    "source.erlang meta.function.erlang meta.expression.parenthesized punctuation.section.expression.end.erlang"
+   ],
+   [
+    31,
+    "source.erlang meta.function.erlang"
+   ],
+   [
+    32,
+    "source.erlang meta.function.erlang keyword.operator.symbolic.erlang"
+   ],
+   [
+    33,
+    "source.erlang meta.function.erlang keyword.operator.symbolic.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang"
+   ],
+   [
+    4,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang keyword.control.receive.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    8,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang punctuation.definition.tuple.begin.erlang"
+   ],
+   [
+    9,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang constant.other.symbol.unquoted.erlang"
+   ],
+   [
+    12,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang punctuation.separator.tuple.erlang"
+   ],
+   [
+    13,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang"
+   ],
+   [
+    14,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang variable.other.erlang"
+   ],
+   [
+    15,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang punctuation.definition.tuple.end.erlang"
+   ],
+   [
+    16,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    17,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang keyword.control.erlang"
+   ],
+   [
+    21,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    22,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang entity.name.function.guard.erlang"
+   ],
+   [
+    32,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang punctuation.definition.parameters.begin.erlang"
+   ],
+   [
+    33,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang variable.other.erlang"
+   ],
+   [
+    34,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang punctuation.definition.parameters.end.erlang"
+   ],
+   [
+    35,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    36,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang punctuation.separator.clause-head-body.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    12,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang entity.name.function.erlang"
+   ],
+   [
+    16,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang punctuation.definition.parameters.begin.erlang"
+   ],
+   [
+    17,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang variable.other.erlang"
+   ],
+   [
+    22,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang"
+   ],
+   [
+    23,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.tuple.erlang punctuation.definition.tuple.begin.erlang"
+   ],
+   [
+    24,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.tuple.erlang constant.other.symbol.unquoted.erlang"
+   ],
+   [
+    29,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.tuple.erlang"
+   ],
+   [
+    31,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.tuple.erlang keyword.operator.symbolic.erlang"
+   ],
+   [
+    32,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.tuple.erlang"
+   ],
+   [
+    33,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.tuple.erlang variable.other.erlang"
+   ],
+   [
+    38,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.tuple.erlang"
+   ],
+   [
+    39,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.tuple.erlang keyword.operator.symbolic.erlang"
+   ],
+   [
+    40,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.tuple.erlang"
+   ],
+   [
+    41,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.tuple.erlang variable.other.erlang"
+   ],
+   [
+    42,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.tuple.erlang punctuation.definition.tuple.end.erlang"
+   ],
+   [
+    43,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang punctuation.definition.parameters.end.erlang"
+   ],
+   [
+    44,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang punctuation.separator.clauses.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    8,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang punctuation.definition.tuple.begin.erlang"
+   ],
+   [
+    9,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang constant.other.symbol.unquoted.erlang"
+   ],
+   [
+    12,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang punctuation.separator.tuple.erlang"
+   ],
+   [
+    13,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang"
+   ],
+   [
+    14,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang variable.other.erlang"
+   ],
+   [
+    18,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang punctuation.definition.tuple.end.erlang"
+   ],
+   [
+    19,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    20,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang punctuation.separator.clause-head-body.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    12,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang variable.other.erlang"
+   ],
+   [
+    16,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    17,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang keyword.operator.symbolic.erlang"
+   ],
+   [
+    18,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    19,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang punctuation.definition.tuple.begin.erlang"
+   ],
+   [
+    20,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang constant.other.symbol.unquoted.erlang"
+   ],
+   [
+    25,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang punctuation.separator.tuple.erlang"
+   ],
+   [
+    26,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang"
+   ],
+   [
+    27,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang variable.other.erlang"
+   ],
+   [
+    32,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.structure.tuple.erlang punctuation.definition.tuple.end.erlang"
+   ],
+   [
+    33,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang punctuation.separator.expressions.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    12,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang entity.name.function.erlang"
+   ],
+   [
+    16,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang punctuation.definition.parameters.begin.erlang"
+   ],
+   [
+    17,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang variable.other.erlang"
+   ],
+   [
+    22,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang punctuation.definition.parameters.end.erlang"
+   ],
+   [
+    23,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang punctuation.separator.clauses.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    8,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang constant.other.symbol.unquoted.erlang"
+   ],
+   [
+    12,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    13,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang punctuation.separator.clause-head-body.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    12,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang entity.name.type.class.module.erlang"
+   ],
+   [
+    14,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang punctuation.separator.module-function.erlang"
+   ],
+   [
+    15,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang entity.name.function.erlang"
+   ],
+   [
+    21,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang punctuation.definition.parameters.begin.erlang"
+   ],
+   [
+    22,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang string.quoted.double.erlang punctuation.definition.string.begin.erlang"
+   ],
+   [
+    23,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang string.quoted.double.erlang"
+   ],
+   [
+    38,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang string.quoted.double.erlang constant.character.format.placeholder.other.erlang punctuation.definition.placeholder.erlang"
+   ],
+   [
+    39,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang string.quoted.double.erlang constant.character.format.placeholder.other.erlang"
+   ],
+   [
+    40,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang string.quoted.double.erlang constant.character.format.placeholder.other.erlang punctuation.definition.placeholder.erlang"
+   ],
+   [
+    41,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang string.quoted.double.erlang constant.character.format.placeholder.other.erlang"
+   ],
+   [
+    42,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang string.quoted.double.erlang punctuation.definition.string.end.erlang"
+   ],
+   [
+    43,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang punctuation.separator.parameters.erlang"
+   ],
+   [
+    44,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang"
+   ],
+   [
+    45,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.list.erlang punctuation.definition.list.begin.erlang"
+   ],
+   [
+    46,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.list.erlang variable.other.erlang"
+   ],
+   [
+    51,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang meta.structure.list.erlang punctuation.definition.list.end.erlang"
+   ],
+   [
+    52,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang meta.function-call.erlang punctuation.definition.parameters.end.erlang"
+   ],
+   [
+    53,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang punctuation.separator.expressions.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    12,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang constant.other.symbol.unquoted.erlang"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang"
+   ],
+   [
+    4,
+    "source.erlang meta.function.erlang meta.expression.receive.erlang keyword.control.end.erlang"
+   ],
+   [
+    7,
+    "source.erlang meta.function.erlang punctuation.terminator.function.erlang"
+   ]
+  ]
+ ]
+}

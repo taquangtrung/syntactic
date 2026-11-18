@@ -1,0 +1,1069 @@
+{
+ "scope": "text.html.vue",
+ "lines": [
+  [
+   [
+    0,
+    "text.html.vue punctuation.definition.tag.begin.html.vue"
+   ],
+   [
+    1,
+    "text.html.vue entity.name.tag.template.html.vue"
+   ],
+   [
+    9,
+    "text.html.vue meta.tag-stuff punctuation.definition.tag.end.html.vue"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue text.html.derivative"
+   ],
+   [
+    2,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html punctuation.definition.tag.begin.html"
+   ],
+   [
+    3,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html entity.name.tag.html"
+   ],
+   [
+    6,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html"
+   ],
+   [
+    7,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.class.html entity.other.attribute-name.html"
+   ],
+   [
+    12,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.class.html punctuation.separator.key-value.html"
+   ],
+   [
+    13,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.class.html string.quoted.double.html punctuation.definition.string.begin.html"
+   ],
+   [
+    14,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.class.html string.quoted.double.html"
+   ],
+   [
+    17,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.class.html string.quoted.double.html punctuation.definition.string.end.html"
+   ],
+   [
+    18,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html"
+   ],
+   [
+    19,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue punctuation.attribute-shorthand.bind.html.vue"
+   ],
+   [
+    20,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue entity.other.attribute-name.html.vue"
+   ],
+   [
+    25,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue punctuation.separator.key-value.html.vue"
+   ],
+   [
+    26,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue punctuation.definition.string.begin.html.vue"
+   ],
+   [
+    27,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue source.ts.embedded.html.vue meta.objectliteral.ts punctuation.definition.block.ts"
+   ],
+   [
+    28,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue source.ts.embedded.html.vue meta.objectliteral.ts"
+   ],
+   [
+    29,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue source.ts.embedded.html.vue meta.objectliteral.ts meta.object.member.ts meta.object-literal.key.ts"
+   ],
+   [
+    35,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue source.ts.embedded.html.vue meta.objectliteral.ts meta.object.member.ts meta.object-literal.key.ts punctuation.separator.key-value.ts"
+   ],
+   [
+    36,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue source.ts.embedded.html.vue meta.objectliteral.ts meta.object.member.ts"
+   ],
+   [
+    37,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue source.ts.embedded.html.vue meta.objectliteral.ts meta.object.member.ts variable.other.readwrite.ts"
+   ],
+   [
+    45,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue source.ts.embedded.html.vue meta.objectliteral.ts meta.object.member.ts"
+   ],
+   [
+    46,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue source.ts.embedded.html.vue meta.objectliteral.ts punctuation.definition.block.ts"
+   ],
+   [
+    47,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html meta.attribute.directive.vue punctuation.definition.string.end.html.vue"
+   ],
+   [
+    48,
+    "text.html.vue text.html.derivative meta.tag.structure.div.start.html punctuation.definition.tag.end.html"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue text.html.derivative"
+   ],
+   [
+    4,
+    "text.html.vue text.html.derivative meta.tag.structure.h1.start.html punctuation.definition.tag.begin.html"
+   ],
+   [
+    5,
+    "text.html.vue text.html.derivative meta.tag.structure.h1.start.html entity.name.tag.html"
+   ],
+   [
+    7,
+    "text.html.vue text.html.derivative meta.tag.structure.h1.start.html punctuation.definition.tag.end.html"
+   ],
+   [
+    8,
+    "text.html.vue text.html.derivative expression.embedded.vue punctuation.definition.interpolation.begin.html.vue"
+   ],
+   [
+    10,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue"
+   ],
+   [
+    11,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue meta.function-call.ts variable.other.object.ts"
+   ],
+   [
+    16,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue meta.function-call.ts punctuation.accessor.ts"
+   ],
+   [
+    17,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue meta.function-call.ts entity.name.function.ts"
+   ],
+   [
+    28,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue meta.brace.round.ts"
+   ],
+   [
+    29,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue meta.brace.round.ts"
+   ],
+   [
+    30,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue"
+   ],
+   [
+    31,
+    "text.html.vue text.html.derivative expression.embedded.vue punctuation.definition.interpolation.end.html.vue"
+   ],
+   [
+    33,
+    "text.html.vue text.html.derivative meta.tag.structure.h1.end.html punctuation.definition.tag.begin.html"
+   ],
+   [
+    35,
+    "text.html.vue text.html.derivative meta.tag.structure.h1.end.html entity.name.tag.html"
+   ],
+   [
+    37,
+    "text.html.vue text.html.derivative meta.tag.structure.h1.end.html punctuation.definition.tag.end.html"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue text.html.derivative"
+   ],
+   [
+    4,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html punctuation.definition.tag.begin.html"
+   ],
+   [
+    5,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html entity.name.tag.html"
+   ],
+   [
+    11,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html"
+   ],
+   [
+    12,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.control.vue keyword.control.conditional.vue"
+   ],
+   [
+    16,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.control.vue punctuation.separator.key-value.html.vue"
+   ],
+   [
+    17,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.control.vue punctuation.definition.string.begin.html.vue"
+   ],
+   [
+    18,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.control.vue source.ts.embedded.html.vue variable.other.readwrite.ts"
+   ],
+   [
+    23,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.control.vue source.ts.embedded.html.vue"
+   ],
+   [
+    24,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.control.vue source.ts.embedded.html.vue keyword.operator.relational.ts"
+   ],
+   [
+    25,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.control.vue source.ts.embedded.html.vue"
+   ],
+   [
+    26,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.control.vue source.ts.embedded.html.vue constant.numeric.decimal.ts"
+   ],
+   [
+    28,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.control.vue punctuation.definition.string.end.html.vue"
+   ],
+   [
+    29,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html"
+   ],
+   [
+    30,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.vue punctuation.attribute-shorthand.event.html.vue"
+   ],
+   [
+    31,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.vue entity.other.attribute-name.html.vue"
+   ],
+   [
+    36,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.vue punctuation.separator.key-value.html.vue"
+   ],
+   [
+    37,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.vue punctuation.definition.string.begin.html.vue"
+   ],
+   [
+    38,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.vue source.ts.embedded.html.vue variable.other.readwrite.ts"
+   ],
+   [
+    43,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.vue source.ts.embedded.html.vue keyword.operator.increment.ts"
+   ],
+   [
+    45,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html meta.attribute.directive.vue punctuation.definition.string.end.html.vue"
+   ],
+   [
+    46,
+    "text.html.vue text.html.derivative meta.tag.structure.button.start.html punctuation.definition.tag.end.html"
+   ],
+   [
+    47,
+    "text.html.vue text.html.derivative"
+   ],
+   [
+    54,
+    "text.html.vue text.html.derivative expression.embedded.vue punctuation.definition.interpolation.begin.html.vue"
+   ],
+   [
+    56,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue"
+   ],
+   [
+    57,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue variable.other.readwrite.ts"
+   ],
+   [
+    62,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue"
+   ],
+   [
+    63,
+    "text.html.vue text.html.derivative expression.embedded.vue punctuation.definition.interpolation.end.html.vue"
+   ],
+   [
+    65,
+    "text.html.vue text.html.derivative meta.tag.structure.button.end.html punctuation.definition.tag.begin.html"
+   ],
+   [
+    67,
+    "text.html.vue text.html.derivative meta.tag.structure.button.end.html entity.name.tag.html"
+   ],
+   [
+    73,
+    "text.html.vue text.html.derivative meta.tag.structure.button.end.html punctuation.definition.tag.end.html"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue text.html.derivative"
+   ],
+   [
+    4,
+    "text.html.vue text.html.derivative meta.tag.structure.p.start.html punctuation.definition.tag.begin.html"
+   ],
+   [
+    5,
+    "text.html.vue text.html.derivative meta.tag.structure.p.start.html entity.name.tag.html"
+   ],
+   [
+    6,
+    "text.html.vue text.html.derivative meta.tag.structure.p.start.html"
+   ],
+   [
+    7,
+    "text.html.vue text.html.derivative meta.tag.structure.p.start.html meta.attribute.directive.control.vue keyword.control.conditional.vue"
+   ],
+   [
+    13,
+    "text.html.vue text.html.derivative meta.tag.structure.p.start.html punctuation.definition.tag.end.html"
+   ],
+   [
+    14,
+    "text.html.vue text.html.derivative"
+   ],
+   [
+    18,
+    "text.html.vue text.html.derivative meta.tag.structure.p.end.html punctuation.definition.tag.begin.html"
+   ],
+   [
+    20,
+    "text.html.vue text.html.derivative meta.tag.structure.p.end.html entity.name.tag.html"
+   ],
+   [
+    21,
+    "text.html.vue text.html.derivative meta.tag.structure.p.end.html punctuation.definition.tag.end.html"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue text.html.derivative"
+   ],
+   [
+    4,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html punctuation.definition.tag.begin.html"
+   ],
+   [
+    5,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html entity.name.tag.html"
+   ],
+   [
+    7,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html"
+   ],
+   [
+    8,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.control.vue keyword.control.loop.vue"
+   ],
+   [
+    13,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.control.vue punctuation.separator.key-value.html.vue"
+   ],
+   [
+    14,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.control.vue punctuation.definition.string.begin.html.vue"
+   ],
+   [
+    15,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.control.vue source.ts.embedded.html.vue variable.other.readwrite.ts"
+   ],
+   [
+    19,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.control.vue source.ts.embedded.html.vue"
+   ],
+   [
+    20,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.control.vue source.ts.embedded.html.vue keyword.operator.expression.in.ts"
+   ],
+   [
+    22,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.control.vue source.ts.embedded.html.vue"
+   ],
+   [
+    23,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.control.vue source.ts.embedded.html.vue variable.other.readwrite.ts"
+   ],
+   [
+    28,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.control.vue punctuation.definition.string.end.html.vue"
+   ],
+   [
+    29,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html"
+   ],
+   [
+    30,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.vue punctuation.attribute-shorthand.bind.html.vue"
+   ],
+   [
+    31,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.vue entity.other.attribute-name.html.vue"
+   ],
+   [
+    34,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.vue punctuation.separator.key-value.html.vue"
+   ],
+   [
+    35,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.vue punctuation.definition.string.begin.html.vue"
+   ],
+   [
+    36,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.vue source.ts.embedded.html.vue variable.other.object.ts"
+   ],
+   [
+    40,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.vue source.ts.embedded.html.vue punctuation.accessor.ts"
+   ],
+   [
+    41,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.vue source.ts.embedded.html.vue variable.other.property.ts"
+   ],
+   [
+    43,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html meta.attribute.directive.vue punctuation.definition.string.end.html.vue"
+   ],
+   [
+    44,
+    "text.html.vue text.html.derivative meta.tag.structure.li.start.html punctuation.definition.tag.end.html"
+   ],
+   [
+    45,
+    "text.html.vue text.html.derivative expression.embedded.vue punctuation.definition.interpolation.begin.html.vue"
+   ],
+   [
+    47,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue"
+   ],
+   [
+    48,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue variable.other.object.ts"
+   ],
+   [
+    52,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue punctuation.accessor.ts"
+   ],
+   [
+    53,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue variable.other.property.ts"
+   ],
+   [
+    57,
+    "text.html.vue text.html.derivative expression.embedded.vue source.ts.embedded.html.vue"
+   ],
+   [
+    58,
+    "text.html.vue text.html.derivative expression.embedded.vue punctuation.definition.interpolation.end.html.vue"
+   ],
+   [
+    60,
+    "text.html.vue text.html.derivative meta.tag.structure.li.end.html punctuation.definition.tag.begin.html"
+   ],
+   [
+    62,
+    "text.html.vue text.html.derivative meta.tag.structure.li.end.html entity.name.tag.html"
+   ],
+   [
+    64,
+    "text.html.vue text.html.derivative meta.tag.structure.li.end.html punctuation.definition.tag.end.html"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue text.html.derivative"
+   ],
+   [
+    2,
+    "text.html.vue text.html.derivative meta.tag.structure.div.end.html punctuation.definition.tag.begin.html"
+   ],
+   [
+    4,
+    "text.html.vue text.html.derivative meta.tag.structure.div.end.html entity.name.tag.html"
+   ],
+   [
+    7,
+    "text.html.vue text.html.derivative meta.tag.structure.div.end.html punctuation.definition.tag.end.html"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue punctuation.definition.tag.begin.html.vue"
+   ],
+   [
+    2,
+    "text.html.vue entity.name.tag.template.html.vue"
+   ],
+   [
+    10,
+    "text.html.vue punctuation.definition.tag.end.html.vue"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue punctuation.definition.tag.begin.html.vue"
+   ],
+   [
+    1,
+    "text.html.vue entity.name.tag.script.html.vue"
+   ],
+   [
+    7,
+    "text.html.vue meta.tag-stuff"
+   ],
+   [
+    8,
+    "text.html.vue meta.tag-stuff meta.attribute.unrecognized.setup.html entity.other.attribute-name.html"
+   ],
+   [
+    13,
+    "text.html.vue meta.tag-stuff"
+   ],
+   [
+    14,
+    "text.html.vue meta.tag-stuff meta.attribute.lang.html entity.other.attribute-name.html"
+   ],
+   [
+    18,
+    "text.html.vue meta.tag-stuff meta.attribute.lang.html punctuation.separator.key-value.html"
+   ],
+   [
+    19,
+    "text.html.vue meta.tag-stuff meta.attribute.lang.html string.quoted.double.html punctuation.definition.string.begin.html"
+   ],
+   [
+    20,
+    "text.html.vue meta.tag-stuff meta.attribute.lang.html string.quoted.double.html"
+   ],
+   [
+    22,
+    "text.html.vue meta.tag-stuff meta.attribute.lang.html string.quoted.double.html punctuation.definition.string.end.html"
+   ],
+   [
+    23,
+    "text.html.vue meta.tag-stuff punctuation.definition.tag.end.html.vue"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue source.ts meta.import.ts keyword.control.import.ts"
+   ],
+   [
+    6,
+    "text.html.vue source.ts meta.import.ts"
+   ],
+   [
+    7,
+    "text.html.vue source.ts meta.import.ts meta.block.ts punctuation.definition.block.ts"
+   ],
+   [
+    8,
+    "text.html.vue source.ts meta.import.ts meta.block.ts"
+   ],
+   [
+    9,
+    "text.html.vue source.ts meta.import.ts meta.block.ts variable.other.readwrite.alias.ts"
+   ],
+   [
+    12,
+    "text.html.vue source.ts meta.import.ts meta.block.ts punctuation.separator.comma.ts"
+   ],
+   [
+    13,
+    "text.html.vue source.ts meta.import.ts meta.block.ts"
+   ],
+   [
+    14,
+    "text.html.vue source.ts meta.import.ts meta.block.ts variable.other.readwrite.alias.ts"
+   ],
+   [
+    22,
+    "text.html.vue source.ts meta.import.ts meta.block.ts"
+   ],
+   [
+    23,
+    "text.html.vue source.ts meta.import.ts meta.block.ts punctuation.definition.block.ts"
+   ],
+   [
+    24,
+    "text.html.vue source.ts meta.import.ts"
+   ],
+   [
+    25,
+    "text.html.vue source.ts meta.import.ts keyword.control.from.ts"
+   ],
+   [
+    29,
+    "text.html.vue source.ts meta.import.ts"
+   ],
+   [
+    30,
+    "text.html.vue source.ts meta.import.ts string.quoted.double.ts punctuation.definition.string.begin.ts"
+   ],
+   [
+    31,
+    "text.html.vue source.ts meta.import.ts string.quoted.double.ts"
+   ],
+   [
+    34,
+    "text.html.vue source.ts meta.import.ts string.quoted.double.ts punctuation.definition.string.end.ts"
+   ],
+   [
+    35,
+    "text.html.vue source.ts punctuation.terminator.statement.ts"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue source.ts"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue source.ts meta.var.expr.ts storage.type.ts"
+   ],
+   [
+    5,
+    "text.html.vue source.ts meta.var.expr.ts"
+   ],
+   [
+    6,
+    "text.html.vue source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+   ],
+   [
+    11,
+    "text.html.vue source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+   ],
+   [
+    12,
+    "text.html.vue source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+   ],
+   [
+    13,
+    "text.html.vue source.ts meta.var.expr.ts"
+   ],
+   [
+    14,
+    "text.html.vue source.ts meta.var.expr.ts meta.function-call.ts entity.name.function.ts"
+   ],
+   [
+    17,
+    "text.html.vue source.ts meta.var.expr.ts meta.brace.round.ts"
+   ],
+   [
+    18,
+    "text.html.vue source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+   ],
+   [
+    19,
+    "text.html.vue source.ts meta.var.expr.ts meta.brace.round.ts"
+   ],
+   [
+    20,
+    "text.html.vue source.ts punctuation.terminator.statement.ts"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue source.ts meta.var.expr.ts storage.type.ts"
+   ],
+   [
+    5,
+    "text.html.vue source.ts meta.var.expr.ts"
+   ],
+   [
+    6,
+    "text.html.vue source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+   ],
+   [
+    11,
+    "text.html.vue source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+   ],
+   [
+    12,
+    "text.html.vue source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+   ],
+   [
+    13,
+    "text.html.vue source.ts meta.var.expr.ts"
+   ],
+   [
+    14,
+    "text.html.vue source.ts meta.var.expr.ts string.quoted.double.ts punctuation.definition.string.begin.ts"
+   ],
+   [
+    15,
+    "text.html.vue source.ts meta.var.expr.ts string.quoted.double.ts"
+   ],
+   [
+    20,
+    "text.html.vue source.ts meta.var.expr.ts string.quoted.double.ts punctuation.definition.string.end.ts"
+   ],
+   [
+    21,
+    "text.html.vue source.ts punctuation.terminator.statement.ts"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue source.ts meta.var.expr.ts storage.type.ts"
+   ],
+   [
+    5,
+    "text.html.vue source.ts meta.var.expr.ts"
+   ],
+   [
+    6,
+    "text.html.vue source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+   ],
+   [
+    14,
+    "text.html.vue source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+   ],
+   [
+    15,
+    "text.html.vue source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+   ],
+   [
+    16,
+    "text.html.vue source.ts meta.var.expr.ts"
+   ],
+   [
+    17,
+    "text.html.vue source.ts meta.var.expr.ts meta.function-call.ts entity.name.function.ts"
+   ],
+   [
+    25,
+    "text.html.vue source.ts meta.var.expr.ts meta.brace.round.ts"
+   ],
+   [
+    26,
+    "text.html.vue source.ts meta.var.expr.ts meta.arrow.ts meta.parameters.ts punctuation.definition.parameters.begin.ts"
+   ],
+   [
+    27,
+    "text.html.vue source.ts meta.var.expr.ts meta.arrow.ts meta.parameters.ts punctuation.definition.parameters.end.ts"
+   ],
+   [
+    28,
+    "text.html.vue source.ts meta.var.expr.ts meta.arrow.ts"
+   ],
+   [
+    29,
+    "text.html.vue source.ts meta.var.expr.ts meta.arrow.ts storage.type.function.arrow.ts"
+   ],
+   [
+    31,
+    "text.html.vue source.ts meta.var.expr.ts meta.arrow.ts"
+   ],
+   [
+    32,
+    "text.html.vue source.ts meta.var.expr.ts variable.other.object.ts"
+   ],
+   [
+    37,
+    "text.html.vue source.ts meta.var.expr.ts punctuation.accessor.ts"
+   ],
+   [
+    38,
+    "text.html.vue source.ts meta.var.expr.ts variable.other.property.ts"
+   ],
+   [
+    43,
+    "text.html.vue source.ts meta.var.expr.ts"
+   ],
+   [
+    44,
+    "text.html.vue source.ts meta.var.expr.ts keyword.operator.relational.ts"
+   ],
+   [
+    45,
+    "text.html.vue source.ts meta.var.expr.ts"
+   ],
+   [
+    46,
+    "text.html.vue source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+   ],
+   [
+    47,
+    "text.html.vue source.ts meta.var.expr.ts meta.brace.round.ts"
+   ],
+   [
+    48,
+    "text.html.vue source.ts punctuation.terminator.statement.ts"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue source.ts meta.var.expr.ts storage.type.ts"
+   ],
+   [
+    5,
+    "text.html.vue source.ts meta.var.expr.ts"
+   ],
+   [
+    6,
+    "text.html.vue source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+   ],
+   [
+    11,
+    "text.html.vue source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+   ],
+   [
+    12,
+    "text.html.vue source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+   ],
+   [
+    13,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts"
+   ],
+   [
+    14,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.brace.square.ts"
+   ],
+   [
+    15,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts punctuation.definition.block.ts"
+   ],
+   [
+    16,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts"
+   ],
+   [
+    17,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts meta.object.member.ts meta.object-literal.key.ts"
+   ],
+   [
+    19,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts meta.object.member.ts meta.object-literal.key.ts punctuation.separator.key-value.ts"
+   ],
+   [
+    20,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts meta.object.member.ts"
+   ],
+   [
+    21,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts meta.object.member.ts constant.numeric.decimal.ts"
+   ],
+   [
+    22,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts punctuation.separator.comma.ts"
+   ],
+   [
+    23,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts"
+   ],
+   [
+    24,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts meta.object.member.ts meta.object-literal.key.ts"
+   ],
+   [
+    28,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts meta.object.member.ts meta.object-literal.key.ts punctuation.separator.key-value.ts"
+   ],
+   [
+    29,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts meta.object.member.ts"
+   ],
+   [
+    30,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts meta.object.member.ts string.quoted.double.ts punctuation.definition.string.begin.ts"
+   ],
+   [
+    31,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts meta.object.member.ts string.quoted.double.ts"
+   ],
+   [
+    34,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts meta.object.member.ts string.quoted.double.ts punctuation.definition.string.end.ts"
+   ],
+   [
+    35,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts meta.object.member.ts"
+   ],
+   [
+    36,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.objectliteral.ts punctuation.definition.block.ts"
+   ],
+   [
+    37,
+    "text.html.vue source.ts meta.var.expr.ts meta.array.literal.ts meta.brace.square.ts"
+   ],
+   [
+    38,
+    "text.html.vue source.ts punctuation.terminator.statement.ts"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue punctuation.definition.tag.begin.html.vue"
+   ],
+   [
+    2,
+    "text.html.vue entity.name.tag.script.html.vue"
+   ],
+   [
+    8,
+    "text.html.vue punctuation.definition.tag.end.html.vue"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue punctuation.definition.tag.begin.html.vue"
+   ],
+   [
+    1,
+    "text.html.vue entity.name.tag.style.html.vue"
+   ],
+   [
+    6,
+    "text.html.vue meta.tag-stuff"
+   ],
+   [
+    7,
+    "text.html.vue meta.tag-stuff meta.attribute.unrecognized.scoped.html entity.other.attribute-name.html"
+   ],
+   [
+    13,
+    "text.html.vue meta.tag-stuff punctuation.definition.tag.end.html.vue"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue source.css meta.selector.css entity.other.attribute-name.class.css punctuation.definition.entity.css"
+   ],
+   [
+    1,
+    "text.html.vue source.css meta.selector.css entity.other.attribute-name.class.css"
+   ],
+   [
+    4,
+    "text.html.vue source.css"
+   ],
+   [
+    5,
+    "text.html.vue source.css meta.property-list.css punctuation.section.property-list.begin.bracket.curly.css"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue source.css meta.property-list.css"
+   ],
+   [
+    2,
+    "text.html.vue source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+   ],
+   [
+    7,
+    "text.html.vue source.css meta.property-list.css punctuation.separator.key-value.css"
+   ],
+   [
+    8,
+    "text.html.vue source.css meta.property-list.css"
+   ],
+   [
+    9,
+    "text.html.vue source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css punctuation.definition.constant.css"
+   ],
+   [
+    10,
+    "text.html.vue source.css meta.property-list.css meta.property-value.css constant.other.color.rgb-value.hex.css"
+   ],
+   [
+    13,
+    "text.html.vue source.css meta.property-list.css punctuation.terminator.rule.css"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue source.css meta.property-list.css"
+   ],
+   [
+    2,
+    "text.html.vue source.css meta.property-list.css meta.property-name.css support.type.property-name.css"
+   ],
+   [
+    8,
+    "text.html.vue source.css meta.property-list.css punctuation.separator.key-value.css"
+   ],
+   [
+    9,
+    "text.html.vue source.css meta.property-list.css"
+   ],
+   [
+    10,
+    "text.html.vue source.css meta.property-list.css meta.property-value.css constant.numeric.css"
+   ],
+   [
+    11,
+    "text.html.vue source.css meta.property-list.css meta.property-value.css"
+   ],
+   [
+    12,
+    "text.html.vue source.css meta.property-list.css meta.property-value.css support.constant.property-value.css"
+   ],
+   [
+    16,
+    "text.html.vue source.css meta.property-list.css punctuation.terminator.rule.css"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue source.css meta.property-list.css punctuation.section.property-list.end.bracket.curly.css"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.vue punctuation.definition.tag.begin.html.vue"
+   ],
+   [
+    2,
+    "text.html.vue entity.name.tag.style.html.vue"
+   ],
+   [
+    7,
+    "text.html.vue punctuation.definition.tag.end.html.vue"
+   ]
+  ]
+ ]
+}

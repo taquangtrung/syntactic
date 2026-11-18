@@ -1,0 +1,198 @@
+[
+{
+"c": "struct",
+"t": "source.cpp meta.block.struct.cpp meta.head.struct.cpp storage.type.struct.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.block.struct.cpp"
+},
+{
+"c": "Foo",
+"t": "source.cpp meta.block.struct.cpp entity.name.type.struct.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.block.struct.cpp"
+},
+{
+"c": "{",
+"t": "source.cpp meta.block.struct.cpp meta.head.struct.cpp punctuation.section.block.begin.bracket.curly.struct.cpp"
+},
+{
+"c": "  ",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.function.definition.special.constructor.cpp"
+},
+{
+"c": "Foo",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.function.definition.special.constructor.cpp meta.head.function.definition.special.constructor.cpp entity.name.function.constructor.cpp entity.name.function.definition.special.constructor.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.function.definition.special.constructor.cpp meta.head.function.definition.special.constructor.cpp punctuation.section.parameters.begin.bracket.round.special.constructor.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.function.definition.special.constructor.cpp meta.head.function.definition.special.constructor.cpp punctuation.section.parameters.end.bracket.round.special.constructor.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "  ",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.declaration.cpp"
+},
+{
+"c": "int",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.declaration.cpp meta.qualified-type.cpp storage.type.primitive.cpp storage.type.built-in.primitive.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.declaration.cpp"
+},
+{
+"c": "a",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.declaration.cpp meta.declaration.cpp variable.lower-case.cpp variable.other.declare.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "  ",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.declaration.cpp"
+},
+{
+"c": "int",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.declaration.cpp meta.qualified-type.cpp storage.type.primitive.cpp storage.type.built-in.primitive.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.declaration.cpp"
+},
+{
+"c": "b",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.declaration.cpp meta.declaration.cpp variable.lower-case.cpp variable.other.declare.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "  ",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.declaration.cpp"
+},
+{
+"c": "int",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.declaration.cpp meta.qualified-type.cpp storage.type.primitive.cpp storage.type.built-in.primitive.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.declaration.cpp"
+},
+{
+"c": "c",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp meta.declaration.cpp meta.declaration.cpp variable.lower-case.cpp variable.other.declare.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "}",
+"t": "source.cpp meta.block.struct.cpp meta.body.struct.cpp punctuation.section.block.end.bracket.curly.struct.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.block.struct.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "Foo",
+"t": "source.cpp entity.name.scope-resolution.function.call.cpp"
+},
+{
+"c": "::",
+"t": "source.cpp punctuation.separator.namespace.access.cpp punctuation.separator.scope-resolution.function.call.cpp"
+},
+{
+"c": "Foo",
+"t": "source.cpp entity.name.function.call.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp punctuation.section.arguments.begin.bracket.round.function.call.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp punctuation.section.arguments.end.bracket.round.function.call.cpp"
+},
+{
+"c": "    : ",
+"t": "source.cpp"
+},
+{
+"c": "a",
+"t": "source.cpp entity.name.function.call.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp punctuation.section.arguments.begin.bracket.round.function.call.cpp"
+},
+{
+"c": "1",
+"t": "source.cpp constant.numeric.decimal.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp punctuation.section.arguments.end.bracket.round.function.call.cpp"
+},
+{
+"c": ",",
+"t": "source.cpp punctuation.separator.delimiter.comma.cpp"
+},
+{
+"c": "      ",
+"t": "source.cpp comment.line.double-slash.cpp"
+},
+{
+"c": "//",
+"t": "source.cpp comment.line.double-slash.cpp punctuation.definition.comment.cpp"
+},
+{
+"c": "     b(2),",
+"t": "source.cpp comment.line.double-slash.cpp"
+},
+{
+"c": "      ",
+"t": "source.cpp"
+},
+{
+"c": "c",
+"t": "source.cpp entity.name.function.call.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp punctuation.section.arguments.begin.bracket.round.function.call.cpp"
+},
+{
+"c": "3",
+"t": "source.cpp constant.numeric.decimal.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp punctuation.section.arguments.end.bracket.round.function.call.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp"
+},
+{
+"c": "{",
+"t": "source.cpp meta.block.cpp punctuation.section.block.begin.bracket.curly.cpp"
+},
+{
+"c": "}",
+"t": "source.cpp meta.block.cpp punctuation.section.block.end.bracket.curly.cpp"
+}
+]

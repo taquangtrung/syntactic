@@ -1,0 +1,26 @@
+[
+{
+"c": "<",
+"t": "text.html.php meta.tag.other.unrecognized.html.derivative punctuation.definition.tag.begin.html"
+},
+{
+"c": "hello",
+"t": "text.html.php meta.tag.other.unrecognized.html.derivative entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.php meta.tag.other.unrecognized.html.derivative punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.php meta.tag.other.unrecognized.html.derivative punctuation.definition.tag.begin.html"
+},
+{
+"c": "hello",
+"t": "text.html.php meta.tag.other.unrecognized.html.derivative entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.php meta.tag.other.unrecognized.html.derivative punctuation.definition.tag.end.html"
+}
+]

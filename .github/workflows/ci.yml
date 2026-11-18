@@ -1,0 +1,32 @@
+# Runs only when started by hand (Actions > CI > Run workflow, or
+# `gh workflow run ci.yml --ref <branch>`); pushes and pull requests run
+# nothing. The colorize tests need a VS Code install and skip without one.
+name: CI
+
+on:
+  workflow_dispatch:
+
+# A newer run on the same branch cancels the run before it.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # rustup installs the toolchain `rust-toolchain.toml` pins, with
+      # rustfmt and clippy, on the first cargo call.
+      - run: rustup show
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets -- -D warnings
+      - run: cargo test --release
+      - run: RUSTDOCFLAGS="-D warnings" cargo doc --no-deps

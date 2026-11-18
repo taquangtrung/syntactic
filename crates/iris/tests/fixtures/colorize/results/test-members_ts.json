@@ -1,0 +1,150 @@
+[
+{
+"c": "class",
+"t": "source.ts meta.class.ts storage.type.class.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "A2",
+"t": "source.ts meta.class.ts entity.name.type.class.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "extends",
+"t": "source.ts meta.class.ts storage.modifier.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "B1",
+"t": "source.ts meta.class.ts entity.other.inherited-class.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "{",
+"t": "source.ts meta.class.ts punctuation.definition.block.ts"
+},
+{
+"c": "\t",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "public",
+"t": "source.ts meta.class.ts storage.modifier.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.field.declaration.ts"
+},
+{
+"c": "count",
+"t": "source.ts meta.class.ts meta.field.declaration.ts meta.definition.property.ts variable.object.property.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.class.ts meta.field.declaration.ts meta.type.annotation.ts keyword.operator.type.annotation.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.field.declaration.ts meta.type.annotation.ts"
+},
+{
+"c": "number",
+"t": "source.ts meta.class.ts meta.field.declaration.ts meta.type.annotation.ts support.type.primitive.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.field.declaration.ts meta.type.annotation.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.class.ts meta.field.declaration.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.field.declaration.ts"
+},
+{
+"c": "9",
+"t": "source.ts meta.class.ts meta.field.declaration.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "source.ts meta.class.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "\t",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "public",
+"t": "source.ts meta.class.ts meta.method.declaration.ts storage.modifier.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.method.declaration.ts"
+},
+{
+"c": "resolveNextGeneration",
+"t": "source.ts meta.class.ts meta.method.declaration.ts meta.definition.method.ts entity.name.function.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.class.ts meta.method.declaration.ts meta.parameters.ts punctuation.definition.parameters.begin.ts"
+},
+{
+"c": "cell",
+"t": "source.ts meta.class.ts meta.method.declaration.ts meta.parameters.ts variable.parameter.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.method.declaration.ts meta.parameters.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.class.ts meta.method.declaration.ts meta.parameters.ts meta.type.annotation.ts keyword.operator.type.annotation.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.method.declaration.ts meta.parameters.ts meta.type.annotation.ts"
+},
+{
+"c": "A2",
+"t": "source.ts meta.class.ts meta.method.declaration.ts meta.parameters.ts meta.type.annotation.ts entity.name.type.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.class.ts meta.method.declaration.ts meta.parameters.ts punctuation.definition.parameters.end.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.method.declaration.ts"
+},
+{
+"c": "{",
+"t": "source.ts meta.class.ts meta.method.declaration.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "\t",
+"t": "source.ts meta.class.ts meta.method.declaration.ts meta.block.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.class.ts meta.method.declaration.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.class.ts punctuation.definition.block.ts"
+}
+]

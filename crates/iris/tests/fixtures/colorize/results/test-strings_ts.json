@@ -1,0 +1,210 @@
+[
+{
+"c": "var",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "x",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "`",
+"t": "source.ts meta.var.expr.ts string.template.ts punctuation.definition.string.template.begin.ts"
+},
+{
+"c": "Hello ",
+"t": "source.ts meta.var.expr.ts string.template.ts"
+},
+{
+"c": "${",
+"t": "source.ts meta.var.expr.ts string.template.ts meta.template.expression.ts punctuation.definition.template-expression.begin.ts"
+},
+{
+"c": "foo",
+"t": "source.ts meta.var.expr.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts variable.other.readwrite.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.var.expr.ts string.template.ts meta.template.expression.ts punctuation.definition.template-expression.end.ts"
+},
+{
+"c": "!",
+"t": "source.ts meta.var.expr.ts string.template.ts"
+},
+{
+"c": "`",
+"t": "source.ts meta.var.expr.ts string.template.ts punctuation.definition.string.template.end.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "console",
+"t": "source.ts meta.function-call.ts variable.other.object.ts"
+},
+{
+"c": ".",
+"t": "source.ts meta.function-call.ts punctuation.accessor.ts"
+},
+{
+"c": "log",
+"t": "source.ts meta.function-call.ts entity.name.function.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": "`",
+"t": "source.ts string.template.ts punctuation.definition.string.template.begin.ts"
+},
+{
+"c": "string text line 1",
+"t": "source.ts string.template.ts"
+},
+{
+"c": "string text line 2",
+"t": "source.ts string.template.ts"
+},
+{
+"c": "`",
+"t": "source.ts string.template.ts punctuation.definition.string.template.end.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "x",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "=",
+"t": "source.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "tag",
+"t": "source.ts entity.name.function.tagged-template.ts"
+},
+{
+"c": "`",
+"t": "source.ts string.template.ts punctuation.definition.string.template.begin.ts"
+},
+{
+"c": "Hello ",
+"t": "source.ts string.template.ts"
+},
+{
+"c": "${",
+"t": "source.ts string.template.ts meta.template.expression.ts punctuation.definition.template-expression.begin.ts"
+},
+{
+"c": " ",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts"
+},
+{
+"c": "a",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts"
+},
+{
+"c": "+",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts keyword.operator.arithmetic.ts"
+},
+{
+"c": " ",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts"
+},
+{
+"c": "b",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts"
+},
+{
+"c": "}",
+"t": "source.ts string.template.ts meta.template.expression.ts punctuation.definition.template-expression.end.ts"
+},
+{
+"c": " world ",
+"t": "source.ts string.template.ts"
+},
+{
+"c": "${",
+"t": "source.ts string.template.ts meta.template.expression.ts punctuation.definition.template-expression.begin.ts"
+},
+{
+"c": " ",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts"
+},
+{
+"c": "a",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts"
+},
+{
+"c": "*",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts keyword.operator.arithmetic.ts"
+},
+{
+"c": " ",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts"
+},
+{
+"c": "b",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "source.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts"
+},
+{
+"c": "}",
+"t": "source.ts string.template.ts meta.template.expression.ts punctuation.definition.template-expression.end.ts"
+},
+{
+"c": "`",
+"t": "source.ts string.template.ts punctuation.definition.string.template.end.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+}
+]
