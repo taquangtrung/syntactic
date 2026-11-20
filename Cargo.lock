@@ -101,6 +101,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "ferrex"
+version = "0.0.1"
+dependencies = [
+ "memchr",
+ "regex-syntax",
+ "thiserror",
+]
+
+[[package]]
 name = "find-msvc-tools"
 version = "0.1.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -165,6 +174,7 @@ version = "0.0.1"
 dependencies = [
  "boxcar",
  "fancy-regex 0.20.2",
+ "ferrex",
  "iris-grammars",
  "memchr",
  "regex-automata",

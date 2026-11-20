@@ -20,7 +20,7 @@ use super::{Groups, Scratch};
 
 /// The most backtracking steps one search of a backtracking pattern takes
 /// before it gives up and counts as not matching.
-const BACKTRACK_LIMIT: usize = 100_000;
+pub(super) const BACKTRACK_LIMIT: usize = 100_000;
 
 /// The most bytes a compiled pattern's program may take.
 const SIZE_LIMIT: usize = 64 << 20;
@@ -618,12 +618,16 @@ pub(super) fn fancy(pattern: &str) -> Result<fancy_regex::Regex, String> {
 
 #[cfg(test)]
 mod tests {
-    use super::super::Regex;
+    use super::super::Translated;
     use super::*;
 
     #[test]
     fn test_plain_patterns_run_on_automata() {
-        let engine = |source| Regex::new(source, true, true).expect("compiles").engine;
+        let engine = |source| {
+            Translated::new(source, true, true)
+                .expect("compiles")
+                .engine
+        };
         assert!(matches!(*engine(r"\b(fn|let)\b"), Engine::Automata(_)));
         assert!(matches!(*engine(r"(?<=x)a"), Engine::Filtered(_)));
         // `\G` is tried at the start alone; past it, the rest is automata.
@@ -683,7 +687,7 @@ mod tests {
             "x\n",
         ];
         for source in patterns {
-            let regex = Regex::new(source, true, false).expect("compiles");
+            let regex = Translated::new(source, true, false).expect("compiles");
             let Engine::Filtered(filtered) = &*regex.engine else {
                 panic!("{source} filtered");
             };
@@ -716,7 +720,7 @@ mod tests {
     #[test]
     fn test_a_filtered_pattern_finds_the_leftmost_match() {
         // Candidates `fn` at 0 and 5; only the one after `x ` matches.
-        let regex = Regex::new(r"(?<=x )fn\b", true, false).expect("compiles");
+        let regex = Translated::new(r"(?<=x )fn\b", true, false).expect("compiles");
         assert!(matches!(*regex.engine, Engine::Filtered(_)));
         let mut groups = Groups::new();
         assert!(regex.search("fn x fn", 0, &mut Scratch::default(), &mut groups));

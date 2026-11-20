@@ -14,6 +14,8 @@
 mod captures;
 mod engine;
 mod filter;
+#[cfg(feature = "ferrex")]
+mod native;
 mod prefilter;
 mod syntax;
 mod translate;
@@ -24,6 +26,8 @@ use regex_automata::util::captures::Captures;
 
 use self::captures::expand_subroutines;
 use self::engine::{Engine, compile_translated, fancy, fancy_search};
+#[cfg(feature = "ferrex")]
+use self::native::{Native, NativeScratch};
 use self::translate::{Options, translate};
 
 pub(crate) use self::captures::prune_captures;
@@ -36,7 +40,18 @@ pub(crate) use self::syntax::{anchors, escape, is_unicode_sensitive};
 
 /// A compiled pattern.
 #[derive(Debug)]
-pub(crate) struct Regex {
+pub(crate) enum Regex {
+    /// Run on ferrex, as written, with the `ferrex` feature.
+    #[cfg(feature = "ferrex")]
+    Native(Native),
+    /// Translated to Rust's dialect and run on the automata or fancy-regex.
+    Translated(Translated),
+}
+
+/// A pattern translated to Rust's dialect, run on the automata or
+/// fancy-regex.
+#[derive(Debug)]
+pub(crate) struct Translated {
     /// The engine that runs it: for a pattern whose `\G` may match, the
     /// pattern with `\G` never matching, for matches after the start, shared
     /// with the variant searched where `\G` never matches.
@@ -77,6 +92,9 @@ struct Caret {
 pub(crate) struct Scratch {
     /// The automata's capture slots, made on the first search.
     captures: Option<Captures>,
+    /// ferrex's search state, made on the first search.
+    #[cfg(feature = "ferrex")]
+    native: Option<NativeScratch>,
 }
 
 /// Where a match's groups are, by group number: `None` for a group that
@@ -88,6 +106,81 @@ pub(crate) type Groups = Vec<Option<(usize, usize)>>;
 // ========================================================================
 
 impl Regex {
+    /// `source` compiled as [`Translated::new`] compiles it.
+    #[cfg(test)]
+    pub(crate) fn new(source: &str, allow_a: bool, allow_g: bool) -> Result<Self, String> {
+        Translated::new(source, allow_a, allow_g).map(Self::Translated)
+    }
+
+    /// `source` compiled with `\G` never matching, for texts all ASCII
+    /// when `ascii` says: on ferrex when the `ferrex` feature is on and it
+    /// reads the pattern, translated otherwise.
+    pub(crate) fn without_g(source: &str, allow_a: bool, ascii: bool) -> Result<Self, String> {
+        #[cfg(feature = "ferrex")]
+        if let Some(native) = Native::new(source, allow_a) {
+            return Ok(Self::Native(native));
+        }
+        Translated::without_g(source, allow_a, ascii).map(Self::Translated)
+    }
+
+    /// The pattern `source`, already compiled as `self` with `\G` never
+    /// matching, compiled with `\G` matching where a search starts.
+    pub(crate) fn with_g(&self, source: &str) -> Result<Self, String> {
+        match self {
+            #[cfg(feature = "ferrex")]
+            Self::Native(native) => Ok(Self::Native(native.with_g())),
+            Self::Translated(translated) => translated.with_g(source).map(Self::Translated),
+        }
+    }
+
+    /// For a pattern whose `\G` may match, whether it matches at `at`, where
+    /// its search starts, writing the match's groups to `groups`.
+    pub(crate) fn match_at_start(&self, haystack: &str, at: usize, groups: &mut Groups) -> bool {
+        match self {
+            #[cfg(feature = "ferrex")]
+            Self::Native(native) => native.match_at_start(haystack, at, groups),
+            Self::Translated(translated) => translated.match_at_start(haystack, at, groups),
+        }
+    }
+
+    /// Searches `haystack` for the leftmost match at or after `at`, writing
+    /// its groups to `groups`; whether it found one.
+    #[cfg(test)]
+    pub(crate) fn search(
+        &self,
+        haystack: &str,
+        at: usize,
+        scratch: &mut Scratch,
+        groups: &mut Groups,
+    ) -> bool {
+        self.find(haystack, at, scratch, groups, true).is_some()
+    }
+
+    /// Searches as [`Translated::find`] does: `None` when nothing matches,
+    /// else whether every group was written.
+    pub(crate) fn find(
+        &self,
+        haystack: &str,
+        at: usize,
+        scratch: &mut Scratch,
+        groups: &mut Groups,
+        all_groups: bool,
+    ) -> Option<bool> {
+        match self {
+            #[cfg(feature = "ferrex")]
+            Self::Native(native) => native.find(haystack, at, &mut scratch.native, groups),
+            Self::Translated(translated) => {
+                translated.find(haystack, at, scratch, groups, all_groups)
+            }
+        }
+    }
+}
+
+// ========================================================================
+// Translated Implementations
+// ========================================================================
+
+impl Translated {
     /// `source` compiled, its `\A` matching only where `allow_a` says and
     /// its `\G` only where `allow_g` does; the reason when no engine reads
     /// it.

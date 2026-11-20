@@ -6,6 +6,10 @@ edition.workspace = true
 license = "MIT OR Apache-2.0"
 publish = false
 
+[features]
+# iris with its patterns on ferrex, to compare with the translated engines.
+ferrex = ["iris/ferrex"]
+
 [dependencies]
 # The TextMate engine closest to iris: VS Code's grammars, pure Rust.
 giallo = "0.6"
