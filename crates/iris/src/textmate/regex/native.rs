@@ -1,11 +1,11 @@
-//! Patterns run on ferrex, behind the `ferrex` feature: it reads Oniguruma's
+//! Patterns run on reox, behind the `reox` feature: it reads Oniguruma's
 //! syntax as written, so a pattern needs no translation and no fancy-regex,
 //! and `\A` and `\G` match where VS Code lets them, chosen per search.
 
 use std::cell::RefCell;
 use std::sync::Arc;
 
-use ferrex::{Cache, Locations, RegexBuilder, SearchOptions};
+use reox::{Cache, Locations, RegexBuilder, SearchOptions};
 
 use super::Groups;
 use super::engine::BACKTRACK_LIMIT;
@@ -14,7 +14,7 @@ use super::engine::BACKTRACK_LIMIT;
 // Data Structures
 // ========================================================================
 
-/// A pattern compiled by ferrex.
+/// A pattern compiled by reox.
 #[derive(Clone, Debug)]
 pub(crate) struct Native {
     /// Whether `\A` may match.
@@ -22,10 +22,10 @@ pub(crate) struct Native {
     /// Whether `\G` may match, where the search starts.
     allow_g: bool,
     /// The compiled pattern, shared by its variants.
-    regex: Arc<ferrex::Regex>,
+    regex: Arc<reox::Regex>,
 }
 
-/// ferrex's search state for one pattern.
+/// reox's search state for one pattern.
 #[derive(Debug)]
 pub(crate) struct NativeScratch {
     /// The backtracking stack and memo.
@@ -39,8 +39,8 @@ pub(crate) struct NativeScratch {
 // ========================================================================
 
 impl Native {
-    /// `source` compiled by ferrex with `\G` never matching; `None` when
-    /// ferrex does not read it.
+    /// `source` compiled by reox with `\G` never matching; `None` when
+    /// reox does not read it.
     pub(super) fn new(source: &str, allow_a: bool) -> Option<Self> {
         let regex = RegexBuilder::new(source)
             .backtrack_limit(BACKTRACK_LIMIT)

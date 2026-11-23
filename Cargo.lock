@@ -101,15 +101,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "ferrex"
-version = "0.0.1"
-dependencies = [
- "memchr",
- "regex-syntax",
- "thiserror",
-]
-
-[[package]]
 name = "find-msvc-tools"
 version = "0.1.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -174,11 +165,11 @@ version = "0.0.1"
 dependencies = [
  "boxcar",
  "fancy-regex 0.20.2",
- "ferrex",
  "iris-grammars",
  "memchr",
  "regex-automata",
  "regex-syntax",
+ "reox",
  "rustc-hash",
  "serde",
  "serde_json",
@@ -299,6 +290,18 @@ name = "regex-syntax"
 version = "0.8.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6"
+
+[[package]]
+name = "reox"
+version = "0.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6292d250464a8022b95d8feec5b172385603e0c9b65b3593160c8b59d119abde"
+dependencies = [
+ "memchr",
+ "regex-automata",
+ "regex-syntax",
+ "thiserror",
+]
 
 [[package]]
 name = "rustc-hash"

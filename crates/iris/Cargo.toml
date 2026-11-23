@@ -29,13 +29,12 @@ all-features = true
 # `Registry::bundled`. They are a crate of their own, as each keeps its
 # upstream notice; all are permissively licensed.
 grammars = ["dep:iris-grammars"]
+# Patterns run on reox, which reads Oniguruma's syntax as written, with
+# the translated engines kept for what it does not read.
+reox = ["dep:reox"]
 # Tree-sitter syntax trees (`SyntaxTree`), highlighted by the same names.
 # Builds tree-sitter's C library.
 tree-sitter = ["dep:streaming-iterator", "dep:tree-sitter"]
-# Patterns run on ferrex, which reads Oniguruma's syntax as written, with
-# the translated engines kept for what it does not read. Experimental: ferrex
-# is a path dependency on a checkout beside this one.
-ferrex = ["dep:ferrex"]
 
 [dependencies]
 # VS Code's grammars, with the `grammars` feature.
@@ -43,8 +42,8 @@ iris-grammars = { path = "../iris-grammars", version = "0.0.1", optional = true 
 # An append-only vector others read while it grows: the rules of grammars
 # compiled as tokenizing first reaches them.
 boxcar = "0.2"
-# Runs patterns as written, with the `ferrex` feature.
-ferrex = { path = "../../../ferrex/crates/ferrex", optional = true }
+# Runs patterns as written, with the `reox` feature.
+reox = { version = "0.0.1", optional = true }
 # Looks for the texts a pattern's matches need in a line.
 memchr = "2"
 # Patterns the `regex` crate cannot run (lookaround, back-references,

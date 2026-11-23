@@ -7,8 +7,8 @@ license = "MIT OR Apache-2.0"
 publish = false
 
 [features]
-# iris with its patterns on ferrex, to compare with the translated engines.
-ferrex = ["iris/ferrex"]
+# iris with its patterns on reox, to compare with the translated engines.
+reox = ["iris/reox"]
 
 [dependencies]
 # The TextMate engine closest to iris: VS Code's grammars, pure Rust.

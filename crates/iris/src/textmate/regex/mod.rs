@@ -14,7 +14,7 @@
 mod captures;
 mod engine;
 mod filter;
-#[cfg(feature = "ferrex")]
+#[cfg(feature = "reox")]
 mod native;
 mod prefilter;
 mod syntax;
@@ -26,7 +26,7 @@ use regex_automata::util::captures::Captures;
 
 use self::captures::expand_subroutines;
 use self::engine::{Engine, compile_translated, fancy, fancy_search};
-#[cfg(feature = "ferrex")]
+#[cfg(feature = "reox")]
 use self::native::{Native, NativeScratch};
 use self::translate::{Options, translate};
 
@@ -41,8 +41,8 @@ pub(crate) use self::syntax::{anchors, escape, is_unicode_sensitive};
 /// A compiled pattern.
 #[derive(Debug)]
 pub(crate) enum Regex {
-    /// Run on ferrex, as written, with the `ferrex` feature.
-    #[cfg(feature = "ferrex")]
+    /// Run on reox, as written, with the `reox` feature.
+    #[cfg(feature = "reox")]
     Native(Native),
     /// Translated to Rust's dialect and run on the automata or fancy-regex.
     Translated(Translated),
@@ -92,8 +92,8 @@ struct Caret {
 pub(crate) struct Scratch {
     /// The automata's capture slots, made on the first search.
     captures: Option<Captures>,
-    /// ferrex's search state, made on the first search.
-    #[cfg(feature = "ferrex")]
+    /// reox's search state, made on the first search.
+    #[cfg(feature = "reox")]
     native: Option<NativeScratch>,
 }
 
@@ -113,10 +113,10 @@ impl Regex {
     }
 
     /// `source` compiled with `\G` never matching, for texts all ASCII
-    /// when `ascii` says: on ferrex when the `ferrex` feature is on and it
+    /// when `ascii` says: on reox when the `reox` feature is on and it
     /// reads the pattern, translated otherwise.
     pub(crate) fn without_g(source: &str, allow_a: bool, ascii: bool) -> Result<Self, String> {
-        #[cfg(feature = "ferrex")]
+        #[cfg(feature = "reox")]
         if let Some(native) = Native::new(source, allow_a) {
             return Ok(Self::Native(native));
         }
@@ -127,7 +127,7 @@ impl Regex {
     /// matching, compiled with `\G` matching where a search starts.
     pub(crate) fn with_g(&self, source: &str) -> Result<Self, String> {
         match self {
-            #[cfg(feature = "ferrex")]
+            #[cfg(feature = "reox")]
             Self::Native(native) => Ok(Self::Native(native.with_g())),
             Self::Translated(translated) => translated.with_g(source).map(Self::Translated),
         }
@@ -137,7 +137,7 @@ impl Regex {
     /// its search starts, writing the match's groups to `groups`.
     pub(crate) fn match_at_start(&self, haystack: &str, at: usize, groups: &mut Groups) -> bool {
         match self {
-            #[cfg(feature = "ferrex")]
+            #[cfg(feature = "reox")]
             Self::Native(native) => native.match_at_start(haystack, at, groups),
             Self::Translated(translated) => translated.match_at_start(haystack, at, groups),
         }
@@ -167,7 +167,7 @@ impl Regex {
         all_groups: bool,
     ) -> Option<bool> {
         match self {
-            #[cfg(feature = "ferrex")]
+            #[cfg(feature = "reox")]
             Self::Native(native) => native.find(haystack, at, &mut scratch.native, groups),
             Self::Translated(translated) => {
                 translated.find(haystack, at, scratch, groups, all_groups)
