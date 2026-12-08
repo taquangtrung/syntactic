@@ -1,0 +1,86 @@
+[
+{
+"c": "#",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.id.less punctuation.definition.entity.less"
+},
+{
+"c": "f",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.id.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.selector.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "hm",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less meta.property-value.less"
+},
+{
+"c": "\"",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less string.quoted.double.less punctuation.definition.string.begin.less"
+},
+{
+"c": "broken highlighting in VS Code",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less string.quoted.double.less"
+},
+{
+"c": "\"",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less string.quoted.double.less punctuation.definition.string.end.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.selector.less meta.group.less punctuation.definition.group.end.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": "    ",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "content",
+"t": "source.css.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "\"",
+"t": "source.css.less meta.property-list.less meta.property-value.less string.quoted.double.less punctuation.definition.string.begin.less"
+},
+{
+"c": "\"",
+"t": "source.css.less meta.property-list.less meta.property-value.less string.quoted.double.less punctuation.definition.string.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "}",
+"t": "source.css.less punctuation.definition.block.end.less"
+}
+]

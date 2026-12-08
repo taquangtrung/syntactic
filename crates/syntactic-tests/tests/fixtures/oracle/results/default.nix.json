@@ -1,0 +1,633 @@
+{
+ "scope": "source.nix",
+ "lines": [
+  [
+   [
+    0,
+    "source.nix punctuation.definition.entity.function.2.nix"
+   ],
+   [
+    1,
+    "source.nix"
+   ],
+   [
+    2,
+    "source.nix variable.parameter.function.1.nix"
+   ],
+   [
+    6,
+    "source.nix"
+   ],
+   [
+    7,
+    "source.nix keyword.operator.nix"
+   ],
+   [
+    8,
+    "source.nix"
+   ],
+   [
+    9,
+    "source.nix support.function.nix"
+   ],
+   [
+    15,
+    "source.nix"
+   ],
+   [
+    16,
+    "source.nix string.unquoted.spath.nix"
+   ],
+   [
+    25,
+    "source.nix"
+   ],
+   [
+    26,
+    "source.nix punctuation.definition.attrset.nix"
+   ],
+   [
+    27,
+    "source.nix"
+   ],
+   [
+    28,
+    "source.nix punctuation.definition.attrset.nix"
+   ],
+   [
+    29,
+    "source.nix keyword.operator.nix"
+   ],
+   [
+    30,
+    "source.nix"
+   ],
+   [
+    31,
+    "source.nix variable.parameter.function.1.nix"
+   ],
+   [
+    34,
+    "source.nix keyword.operator.nix"
+   ],
+   [
+    35,
+    "source.nix"
+   ],
+   [
+    36,
+    "source.nix keyword.operator.nix"
+   ],
+   [
+    39,
+    "source.nix keyword.operator.nix"
+   ],
+   [
+    40,
+    "source.nix punctuation.definition.entity.function.nix"
+   ],
+   [
+    41,
+    "source.nix punctuation.definition.function.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix keyword.other.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ],
+   [
+    2,
+    "source.nix entity.other.attribute-name.multipart.nix"
+   ],
+   [
+    9,
+    "source.nix"
+   ],
+   [
+    10,
+    "source.nix keyword.operator.bind.nix"
+   ],
+   [
+    11,
+    "source.nix"
+   ],
+   [
+    12,
+    "source.nix string.quoted.double.nix punctuation.definition.string.double.start.nix"
+   ],
+   [
+    13,
+    "source.nix string.quoted.double.nix"
+   ],
+   [
+    18,
+    "source.nix string.quoted.double.nix punctuation.definition.string.double.end.nix"
+   ],
+   [
+    19,
+    "source.nix punctuation.terminator.bind.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ],
+   [
+    2,
+    "source.nix comment.line.number-sign.nix"
+   ],
+   [
+    3,
+    "source.nix comment.line.number-sign.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ],
+   [
+    2,
+    "source.nix entity.other.attribute-name.multipart.nix"
+   ],
+   [
+    8,
+    "source.nix"
+   ],
+   [
+    9,
+    "source.nix keyword.operator.bind.nix"
+   ],
+   [
+    10,
+    "source.nix"
+   ],
+   [
+    11,
+    "source.nix keyword.other.nix"
+   ],
+   [
+    15,
+    "source.nix"
+   ],
+   [
+    16,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    20,
+    "source.nix"
+   ],
+   [
+    21,
+    "source.nix"
+   ],
+   [
+    22,
+    "source.nix punctuation.definition.list.nix"
+   ],
+   [
+    23,
+    "source.nix"
+   ],
+   [
+    24,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    31,
+    "source.nix"
+   ],
+   [
+    32,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    42,
+    "source.nix"
+   ],
+   [
+    43,
+    "source.nix punctuation.definition.list.nix"
+   ],
+   [
+    44,
+    "source.nix punctuation.terminator.bind.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix keyword.other.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    4,
+    "source.nix keyword.operator.nix"
+   ],
+   [
+    5,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    11,
+    "source.nix keyword.operator.nix"
+   ],
+   [
+    12,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    24,
+    "source.nix"
+   ],
+   [
+    25,
+    "source.nix keyword.other.nix"
+   ],
+   [
+    28,
+    "source.nix"
+   ],
+   [
+    29,
+    "source.nix punctuation.definition.attrset.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ],
+   [
+    2,
+    "source.nix entity.other.attribute-name.multipart.nix"
+   ],
+   [
+    7,
+    "source.nix"
+   ],
+   [
+    8,
+    "source.nix keyword.operator.bind.nix"
+   ],
+   [
+    9,
+    "source.nix"
+   ],
+   [
+    10,
+    "source.nix string.quoted.double.nix punctuation.definition.string.double.start.nix"
+   ],
+   [
+    11,
+    "source.nix string.quoted.double.nix"
+   ],
+   [
+    16,
+    "source.nix string.quoted.double.nix punctuation.definition.string.double.end.nix"
+   ],
+   [
+    17,
+    "source.nix punctuation.terminator.bind.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ],
+   [
+    2,
+    "source.nix keyword.other.inherit.nix"
+   ],
+   [
+    9,
+    "source.nix"
+   ],
+   [
+    10,
+    "source.nix entity.other.attribute-name.single.nix"
+   ],
+   [
+    17,
+    "source.nix punctuation.terminator.inherit.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ],
+   [
+    2,
+    "source.nix entity.other.attribute-name.multipart.nix"
+   ],
+   [
+    5,
+    "source.nix"
+   ],
+   [
+    6,
+    "source.nix keyword.operator.bind.nix"
+   ],
+   [
+    7,
+    "source.nix"
+   ],
+   [
+    8,
+    "source.nix string.unquoted.path.nix"
+   ],
+   [
+    11,
+    "source.nix punctuation.terminator.bind.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ],
+   [
+    2,
+    "source.nix entity.other.attribute-name.multipart.nix"
+   ],
+   [
+    13,
+    "source.nix"
+   ],
+   [
+    14,
+    "source.nix keyword.operator.bind.nix"
+   ],
+   [
+    15,
+    "source.nix"
+   ],
+   [
+    16,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    22,
+    "source.nix punctuation.terminator.bind.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ],
+   [
+    2,
+    "source.nix entity.other.attribute-name.multipart.nix"
+   ],
+   [
+    6,
+    "source.nix"
+   ],
+   [
+    7,
+    "source.nix keyword.operator.bind.nix"
+   ],
+   [
+    8,
+    "source.nix"
+   ],
+   [
+    9,
+    "source.nix punctuation.definition.attrset-or-function.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ],
+   [
+    4,
+    "source.nix entity.other.attribute-name.multipart.nix"
+   ],
+   [
+    15,
+    "source.nix"
+   ],
+   [
+    16,
+    "source.nix keyword.operator.bind.nix"
+   ],
+   [
+    17,
+    "source.nix"
+   ],
+   [
+    18,
+    "source.nix string.quoted.double.nix punctuation.definition.string.double.start.nix"
+   ],
+   [
+    19,
+    "source.nix string.quoted.double.nix"
+   ],
+   [
+    41,
+    "source.nix string.quoted.double.nix meta.embedded punctuation.section.embedded.begin.nix"
+   ],
+   [
+    43,
+    "source.nix string.quoted.double.nix meta.embedded variable.parameter.name.nix"
+   ],
+   [
+    50,
+    "source.nix string.quoted.double.nix meta.embedded punctuation.section.embedded.end.nix"
+   ],
+   [
+    51,
+    "source.nix string.quoted.double.nix punctuation.definition.string.double.end.nix"
+   ],
+   [
+    52,
+    "source.nix punctuation.terminator.bind.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ],
+   [
+    4,
+    "source.nix entity.other.attribute-name.multipart.nix"
+   ],
+   [
+    11,
+    "source.nix"
+   ],
+   [
+    12,
+    "source.nix keyword.operator.bind.nix"
+   ],
+   [
+    13,
+    "source.nix"
+   ],
+   [
+    14,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    17,
+    "source.nix keyword.operator.nix"
+   ],
+   [
+    18,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    26,
+    "source.nix keyword.operator.nix"
+   ],
+   [
+    27,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    30,
+    "source.nix punctuation.terminator.bind.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ],
+   [
+    2,
+    "source.nix punctuation.definition.attrset.nix"
+   ],
+   [
+    3,
+    "source.nix punctuation.terminator.bind.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix"
+   ],
+   [
+    2,
+    "source.nix entity.other.attribute-name.multipart.nix"
+   ],
+   [
+    13,
+    "source.nix"
+   ],
+   [
+    14,
+    "source.nix keyword.operator.bind.nix"
+   ],
+   [
+    15,
+    "source.nix"
+   ],
+   [
+    16,
+    "source.nix keyword.other.nix"
+   ],
+   [
+    18,
+    "source.nix"
+   ],
+   [
+    19,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    23,
+    "source.nix keyword.operator.nix"
+   ],
+   [
+    24,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    30,
+    "source.nix keyword.operator.nix"
+   ],
+   [
+    31,
+    "source.nix variable.parameter.name.nix"
+   ],
+   [
+    38,
+    "source.nix"
+   ],
+   [
+    39,
+    "source.nix keyword.other.nix"
+   ],
+   [
+    41,
+    "source.nix keyword.other.nix"
+   ],
+   [
+    43,
+    "source.nix"
+   ],
+   [
+    44,
+    "source.nix constant.language.nix"
+   ],
+   [
+    48,
+    "source.nix"
+   ],
+   [
+    49,
+    "source.nix keyword.other.nix"
+   ],
+   [
+    51,
+    "source.nix keyword.other.nix"
+   ],
+   [
+    53,
+    "source.nix"
+   ],
+   [
+    54,
+    "source.nix constant.language.nix"
+   ],
+   [
+    59,
+    "source.nix punctuation.terminator.bind.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.nix punctuation.definition.attrset.nix"
+   ]
+  ]
+ ]
+}

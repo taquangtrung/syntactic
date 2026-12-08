@@ -1,0 +1,915 @@
+{
+ "scope": "source.elixir",
+ "lines": [
+  [
+   [
+    0,
+    "source.elixir meta.module.elixir keyword.control.module.elixir"
+   ],
+   [
+    9,
+    "source.elixir meta.module.elixir"
+   ],
+   [
+    10,
+    "source.elixir meta.module.elixir entity.name.type.module.elixir"
+   ],
+   [
+    21,
+    "source.elixir"
+   ],
+   [
+    22,
+    "source.elixir keyword.control.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ],
+   [
+    2,
+    "source.elixir comment.documentation.heredoc.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir comment.documentation.heredoc.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir comment.documentation.heredoc.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ],
+   [
+    2,
+    "source.elixir keyword.control.elixir"
+   ],
+   [
+    11,
+    "source.elixir"
+   ],
+   [
+    12,
+    "source.elixir constant.language.symbol.elixir"
+   ],
+   [
+    13,
+    "source.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    14,
+    "source.elixir"
+   ],
+   [
+    15,
+    "source.elixir constant.numeric.elixir"
+   ],
+   [
+    16,
+    "source.elixir punctuation.separator.object.elixir"
+   ],
+   [
+    17,
+    "source.elixir"
+   ],
+   [
+    18,
+    "source.elixir constant.language.symbol.elixir"
+   ],
+   [
+    19,
+    "source.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    20,
+    "source.elixir"
+   ],
+   [
+    21,
+    "source.elixir constant.numeric.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ],
+   [
+    2,
+    "source.elixir comment.documentation.string"
+   ],
+   [
+    8,
+    "source.elixir comment.documentation.string"
+   ],
+   [
+    40,
+    "source.elixir comment.documentation.string"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ],
+   [
+    2,
+    "source.elixir meta.function.definition.elixir keyword.control.elixir"
+   ],
+   [
+    5,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    6,
+    "source.elixir meta.function.definition.elixir entity.name.function.elixir"
+   ],
+   [
+    14,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    15,
+    "source.elixir meta.function.definition.elixir punctuation.definition.map.elixir"
+   ],
+   [
+    16,
+    "source.elixir meta.function.definition.elixir variable.language.elixir"
+   ],
+   [
+    26,
+    "source.elixir meta.function.definition.elixir punctuation.section.scope.elixir"
+   ],
+   [
+    27,
+    "source.elixir meta.function.definition.elixir constant.language.symbol.elixir"
+   ],
+   [
+    28,
+    "source.elixir meta.function.definition.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    29,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    30,
+    "source.elixir meta.function.definition.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    32,
+    "source.elixir meta.function.definition.elixir punctuation.separator.object.elixir"
+   ],
+   [
+    33,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    34,
+    "source.elixir meta.function.definition.elixir constant.language.symbol.elixir"
+   ],
+   [
+    35,
+    "source.elixir meta.function.definition.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    36,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    37,
+    "source.elixir meta.function.definition.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    39,
+    "source.elixir meta.function.definition.elixir punctuation.section.scope.elixir"
+   ],
+   [
+    40,
+    "source.elixir meta.function.definition.elixir punctuation.separator.object.elixir"
+   ],
+   [
+    41,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    42,
+    "source.elixir meta.function.definition.elixir punctuation.definition.map.elixir"
+   ],
+   [
+    43,
+    "source.elixir meta.function.definition.elixir variable.language.elixir"
+   ],
+   [
+    53,
+    "source.elixir meta.function.definition.elixir punctuation.section.scope.elixir"
+   ],
+   [
+    54,
+    "source.elixir meta.function.definition.elixir constant.language.symbol.elixir"
+   ],
+   [
+    55,
+    "source.elixir meta.function.definition.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    56,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    57,
+    "source.elixir meta.function.definition.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    59,
+    "source.elixir meta.function.definition.elixir punctuation.separator.object.elixir"
+   ],
+   [
+    60,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    61,
+    "source.elixir meta.function.definition.elixir constant.language.symbol.elixir"
+   ],
+   [
+    62,
+    "source.elixir meta.function.definition.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    63,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    64,
+    "source.elixir meta.function.definition.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    66,
+    "source.elixir meta.function.definition.elixir punctuation.section.scope.elixir"
+   ],
+   [
+    67,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    68,
+    "source.elixir"
+   ],
+   [
+    69,
+    "source.elixir keyword.control.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ],
+   [
+    4,
+    "source.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    5,
+    "source.elixir constant.language.symbol.elixir"
+   ],
+   [
+    9,
+    "source.elixir punctuation.separator.method.elixir"
+   ],
+   [
+    10,
+    "source.elixir entity.name.function.call.dot.elixir"
+   ],
+   [
+    14,
+    "source.elixir punctuation.section.function.elixir"
+   ],
+   [
+    15,
+    "source.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    16,
+    "source.elixir constant.language.symbol.elixir"
+   ],
+   [
+    20,
+    "source.elixir punctuation.separator.method.elixir"
+   ],
+   [
+    21,
+    "source.elixir entity.name.function.call.dot.elixir"
+   ],
+   [
+    24,
+    "source.elixir punctuation.section.function.elixir"
+   ],
+   [
+    25,
+    "source.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    27,
+    "source.elixir"
+   ],
+   [
+    28,
+    "source.elixir keyword.operator.arithmetic.elixir"
+   ],
+   [
+    29,
+    "source.elixir"
+   ],
+   [
+    30,
+    "source.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    32,
+    "source.elixir punctuation.separator.object.elixir"
+   ],
+   [
+    33,
+    "source.elixir"
+   ],
+   [
+    34,
+    "source.elixir constant.numeric.elixir"
+   ],
+   [
+    35,
+    "source.elixir punctuation.section.function.elixir"
+   ],
+   [
+    36,
+    "source.elixir"
+   ],
+   [
+    37,
+    "source.elixir keyword.operator.arithmetic.elixir"
+   ],
+   [
+    38,
+    "source.elixir"
+   ],
+   [
+    39,
+    "source.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    40,
+    "source.elixir constant.language.symbol.elixir"
+   ],
+   [
+    44,
+    "source.elixir punctuation.separator.method.elixir"
+   ],
+   [
+    45,
+    "source.elixir entity.name.function.call.dot.elixir"
+   ],
+   [
+    48,
+    "source.elixir punctuation.section.function.elixir"
+   ],
+   [
+    49,
+    "source.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    51,
+    "source.elixir"
+   ],
+   [
+    52,
+    "source.elixir keyword.operator.arithmetic.elixir"
+   ],
+   [
+    53,
+    "source.elixir"
+   ],
+   [
+    54,
+    "source.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    56,
+    "source.elixir punctuation.separator.object.elixir"
+   ],
+   [
+    57,
+    "source.elixir"
+   ],
+   [
+    58,
+    "source.elixir constant.numeric.elixir"
+   ],
+   [
+    59,
+    "source.elixir punctuation.section.function.elixir"
+   ],
+   [
+    60,
+    "source.elixir punctuation.section.function.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ],
+   [
+    2,
+    "source.elixir keyword.control.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ],
+   [
+    2,
+    "source.elixir meta.function.definition.elixir keyword.control.elixir"
+   ],
+   [
+    6,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    7,
+    "source.elixir meta.function.definition.elixir entity.name.function.elixir"
+   ],
+   [
+    12,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    13,
+    "source.elixir meta.function.definition.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    18,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    19,
+    "source.elixir punctuation.separator.object.elixir"
+   ],
+   [
+    20,
+    "source.elixir"
+   ],
+   [
+    21,
+    "source.elixir constant.language.symbol.elixir"
+   ],
+   [
+    23,
+    "source.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    24,
+    "source.elixir"
+   ],
+   [
+    25,
+    "source.elixir string.quoted.double.elixir punctuation.definition.string.begin.elixir"
+   ],
+   [
+    26,
+    "source.elixir string.quoted.double.elixir"
+   ],
+   [
+    35,
+    "source.elixir string.quoted.double.elixir meta.embedded.line.elixir punctuation.section.embedded.elixir"
+   ],
+   [
+    37,
+    "source.elixir string.quoted.double.elixir meta.embedded.line.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    42,
+    "source.elixir string.quoted.double.elixir meta.embedded.line.elixir punctuation.separator.method.elixir"
+   ],
+   [
+    43,
+    "source.elixir string.quoted.double.elixir meta.embedded.line.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    44,
+    "source.elixir string.quoted.double.elixir meta.embedded.line.elixir punctuation.section.embedded.elixir"
+   ],
+   [
+    45,
+    "source.elixir string.quoted.double.elixir"
+   ],
+   [
+    47,
+    "source.elixir string.quoted.double.elixir meta.embedded.line.elixir punctuation.section.embedded.elixir"
+   ],
+   [
+    49,
+    "source.elixir string.quoted.double.elixir meta.embedded.line.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    54,
+    "source.elixir string.quoted.double.elixir meta.embedded.line.elixir punctuation.separator.method.elixir"
+   ],
+   [
+    55,
+    "source.elixir string.quoted.double.elixir meta.embedded.line.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    56,
+    "source.elixir string.quoted.double.elixir meta.embedded.line.elixir punctuation.section.embedded.elixir"
+   ],
+   [
+    57,
+    "source.elixir string.quoted.double.elixir punctuation.definition.string.end.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ],
+   [
+    2,
+    "source.elixir meta.function.definition.elixir keyword.control.elixir"
+   ],
+   [
+    5,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    6,
+    "source.elixir meta.function.definition.elixir entity.name.function.elixir"
+   ],
+   [
+    14,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    15,
+    "source.elixir meta.function.definition.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    16,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    17,
+    "source.elixir"
+   ],
+   [
+    18,
+    "source.elixir keyword.control.elixir"
+   ],
+   [
+    22,
+    "source.elixir"
+   ],
+   [
+    23,
+    "source.elixir entity.name.function.call.local.elixir"
+   ],
+   [
+    33,
+    "source.elixir punctuation.section.function.elixir"
+   ],
+   [
+    34,
+    "source.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    35,
+    "source.elixir punctuation.section.function.elixir"
+   ],
+   [
+    36,
+    "source.elixir"
+   ],
+   [
+    37,
+    "source.elixir keyword.control.elixir"
+   ],
+   [
+    40,
+    "source.elixir"
+   ],
+   [
+    41,
+    "source.elixir variable.other.readwrite.elixir"
+   ],
+   [
+    42,
+    "source.elixir"
+   ],
+   [
+    43,
+    "source.elixir keyword.operator.comparison.elixir"
+   ],
+   [
+    44,
+    "source.elixir"
+   ],
+   [
+    45,
+    "source.elixir constant.numeric.elixir"
+   ],
+   [
+    46,
+    "source.elixir punctuation.separator.object.elixir"
+   ],
+   [
+    47,
+    "source.elixir"
+   ],
+   [
+    48,
+    "source.elixir constant.language.symbol.elixir"
+   ],
+   [
+    50,
+    "source.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    51,
+    "source.elixir"
+   ],
+   [
+    52,
+    "source.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    53,
+    "source.elixir constant.language.symbol.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ],
+   [
+    2,
+    "source.elixir meta.function.definition.elixir keyword.control.elixir"
+   ],
+   [
+    5,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    6,
+    "source.elixir meta.function.definition.elixir entity.name.function.elixir"
+   ],
+   [
+    14,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    15,
+    "source.elixir meta.function.definition.elixir comment.wildcard.elixir"
+   ],
+   [
+    16,
+    "source.elixir meta.function.definition.elixir"
+   ],
+   [
+    17,
+    "source.elixir punctuation.separator.object.elixir"
+   ],
+   [
+    18,
+    "source.elixir"
+   ],
+   [
+    19,
+    "source.elixir constant.language.symbol.elixir"
+   ],
+   [
+    21,
+    "source.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    22,
+    "source.elixir"
+   ],
+   [
+    23,
+    "source.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    24,
+    "source.elixir constant.language.symbol.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir keyword.control.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir comment.line.number-sign.elixir punctuation.definition.comment.elixir"
+   ],
+   [
+    1,
+    "source.elixir comment.line.number-sign.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir punctuation.section.array.elixir"
+   ],
+   [
+    1,
+    "source.elixir constant.numeric.elixir"
+   ],
+   [
+    2,
+    "source.elixir punctuation.separator.object.elixir"
+   ],
+   [
+    3,
+    "source.elixir"
+   ],
+   [
+    4,
+    "source.elixir constant.numeric.elixir"
+   ],
+   [
+    5,
+    "source.elixir punctuation.separator.object.elixir"
+   ],
+   [
+    6,
+    "source.elixir"
+   ],
+   [
+    7,
+    "source.elixir constant.numeric.elixir"
+   ],
+   [
+    8,
+    "source.elixir punctuation.section.array.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir keyword.operator.other.elixir"
+   ],
+   [
+    2,
+    "source.elixir"
+   ],
+   [
+    3,
+    "source.elixir entity.name.type.module.elixir"
+   ],
+   [
+    7,
+    "source.elixir punctuation.separator.method.elixir"
+   ],
+   [
+    8,
+    "source.elixir entity.name.function.call.dot.elixir"
+   ],
+   [
+    11,
+    "source.elixir punctuation.section.function.elixir"
+   ],
+   [
+    12,
+    "source.elixir keyword.operator.other.elixir"
+   ],
+   [
+    13,
+    "source.elixir punctuation.section.function.elixir"
+   ],
+   [
+    14,
+    "source.elixir variable.other.anonymous.elixir"
+   ],
+   [
+    16,
+    "source.elixir"
+   ],
+   [
+    17,
+    "source.elixir keyword.operator.arithmetic.elixir"
+   ],
+   [
+    18,
+    "source.elixir"
+   ],
+   [
+    19,
+    "source.elixir constant.numeric.elixir"
+   ],
+   [
+    20,
+    "source.elixir punctuation.section.function.elixir"
+   ],
+   [
+    21,
+    "source.elixir punctuation.section.function.elixir"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.elixir keyword.operator.other.elixir"
+   ],
+   [
+    2,
+    "source.elixir"
+   ],
+   [
+    3,
+    "source.elixir entity.name.type.module.elixir"
+   ],
+   [
+    5,
+    "source.elixir punctuation.separator.method.elixir"
+   ],
+   [
+    6,
+    "source.elixir entity.name.function.call.dot.elixir"
+   ],
+   [
+    13,
+    "source.elixir punctuation.section.function.elixir"
+   ],
+   [
+    14,
+    "source.elixir constant.language.symbol.elixir"
+   ],
+   [
+    19,
+    "source.elixir constant.language.symbol.elixir punctuation.definition.constant.elixir"
+   ],
+   [
+    20,
+    "source.elixir"
+   ],
+   [
+    21,
+    "source.elixir string.quoted.double.interpolated.elixir punctuation.definition.string.begin.elixir"
+   ],
+   [
+    24,
+    "source.elixir string.quoted.double.interpolated.elixir"
+   ],
+   [
+    31,
+    "source.elixir string.quoted.double.interpolated.elixir punctuation.definition.string.end.elixir"
+   ],
+   [
+    32,
+    "source.elixir punctuation.section.function.elixir"
+   ]
+  ]
+ ]
+}

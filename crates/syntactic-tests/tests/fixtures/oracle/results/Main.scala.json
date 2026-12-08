@@ -1,0 +1,787 @@
+{
+ "scope": "source.scala",
+ "lines": [
+  [
+   [
+    0,
+    "source.scala meta.package.scala keyword.other.package.scala"
+   ],
+   [
+    7,
+    "source.scala meta.package.scala"
+   ],
+   [
+    8,
+    "source.scala meta.package.scala entity.name.package.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala meta.import.scala keyword.other.import.scala"
+   ],
+   [
+    6,
+    "source.scala meta.import.scala"
+   ],
+   [
+    7,
+    "source.scala meta.import.scala entity.name.import.scala"
+   ],
+   [
+    12,
+    "source.scala meta.import.scala punctuation.definition.import"
+   ],
+   [
+    13,
+    "source.scala meta.import.scala entity.name.import.scala"
+   ],
+   [
+    17,
+    "source.scala meta.import.scala punctuation.definition.import"
+   ],
+   [
+    18,
+    "source.scala meta.import.scala meta.import.selector.scala meta.bracket.scala"
+   ],
+   [
+    19,
+    "source.scala meta.import.scala meta.import.selector.scala entity.name.class.import.scala"
+   ],
+   [
+    22,
+    "source.scala meta.import.scala meta.import.selector.scala"
+   ],
+   [
+    24,
+    "source.scala meta.import.scala meta.import.selector.scala entity.name.class.import.scala"
+   ],
+   [
+    31,
+    "source.scala meta.import.scala meta.import.selector.scala meta.bracket.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala keyword.declaration.scala"
+   ],
+   [
+    4,
+    "source.scala"
+   ],
+   [
+    5,
+    "source.scala keyword.declaration.scala"
+   ],
+   [
+    10,
+    "source.scala"
+   ],
+   [
+    11,
+    "source.scala entity.name.class.declaration"
+   ],
+   [
+    16,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    17,
+    "source.scala variable.parameter.scala"
+   ],
+   [
+    18,
+    "source.scala meta.colon.scala"
+   ],
+   [
+    19,
+    "source.scala"
+   ],
+   [
+    20,
+    "source.scala entity.name.class"
+   ],
+   [
+    26,
+    "source.scala"
+   ],
+   [
+    28,
+    "source.scala variable.parameter.scala"
+   ],
+   [
+    29,
+    "source.scala meta.colon.scala"
+   ],
+   [
+    30,
+    "source.scala"
+   ],
+   [
+    31,
+    "source.scala entity.name.class"
+   ],
+   [
+    37,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    38,
+    "source.scala keyword.operator.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ],
+   [
+    2,
+    "source.scala keyword.declaration.scala"
+   ],
+   [
+    5,
+    "source.scala"
+   ],
+   [
+    6,
+    "source.scala entity.name.function.declaration"
+   ],
+   [
+    7,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    8,
+    "source.scala variable.parameter.scala"
+   ],
+   [
+    13,
+    "source.scala meta.colon.scala"
+   ],
+   [
+    14,
+    "source.scala"
+   ],
+   [
+    15,
+    "source.scala entity.name.class"
+   ],
+   [
+    20,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    21,
+    "source.scala keyword.operator.scala"
+   ],
+   [
+    22,
+    "source.scala"
+   ],
+   [
+    23,
+    "source.scala entity.name.class"
+   ],
+   [
+    28,
+    "source.scala"
+   ],
+   [
+    29,
+    "source.scala keyword.operator.comparison.scala"
+   ],
+   [
+    30,
+    "source.scala"
+   ],
+   [
+    31,
+    "source.scala entity.name.class"
+   ],
+   [
+    36,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    37,
+    "source.scala"
+   ],
+   [
+    39,
+    "source.scala keyword.operator.arithmetic.scala"
+   ],
+   [
+    40,
+    "source.scala"
+   ],
+   [
+    52,
+    "source.scala keyword.operator.arithmetic.scala"
+   ],
+   [
+    53,
+    "source.scala"
+   ],
+   [
+    61,
+    "source.scala meta.bracket.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala keyword.declaration.scala"
+   ],
+   [
+    5,
+    "source.scala"
+   ],
+   [
+    6,
+    "source.scala entity.name.class.declaration"
+   ],
+   [
+    11,
+    "source.scala"
+   ],
+   [
+    12,
+    "source.scala punctuation.section.block.begin.scala"
+   ],
+   [
+    13,
+    "source.scala"
+   ],
+   [
+    14,
+    "source.scala keyword.declaration.scala"
+   ],
+   [
+    17,
+    "source.scala"
+   ],
+   [
+    18,
+    "source.scala entity.name.function.declaration"
+   ],
+   [
+    22,
+    "source.scala keyword.operator.scala"
+   ],
+   [
+    23,
+    "source.scala"
+   ],
+   [
+    24,
+    "source.scala entity.name.class"
+   ],
+   [
+    30,
+    "source.scala"
+   ],
+   [
+    31,
+    "source.scala punctuation.section.block.end.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala keyword.declaration.scala"
+   ],
+   [
+    6,
+    "source.scala"
+   ],
+   [
+    7,
+    "source.scala entity.name.class.declaration"
+   ],
+   [
+    11,
+    "source.scala"
+   ],
+   [
+    12,
+    "source.scala punctuation.section.block.begin.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ],
+   [
+    2,
+    "source.scala keyword.declaration.scala"
+   ],
+   [
+    5,
+    "source.scala"
+   ],
+   [
+    6,
+    "source.scala entity.name.function.declaration"
+   ],
+   [
+    10,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    11,
+    "source.scala variable.parameter.scala"
+   ],
+   [
+    15,
+    "source.scala meta.colon.scala"
+   ],
+   [
+    16,
+    "source.scala"
+   ],
+   [
+    17,
+    "source.scala entity.name.class"
+   ],
+   [
+    22,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    23,
+    "source.scala entity.name.class"
+   ],
+   [
+    29,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    30,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    31,
+    "source.scala keyword.operator.scala"
+   ],
+   [
+    32,
+    "source.scala"
+   ],
+   [
+    33,
+    "source.scala entity.name.class"
+   ],
+   [
+    37,
+    "source.scala"
+   ],
+   [
+    38,
+    "source.scala keyword.operator.comparison.scala"
+   ],
+   [
+    39,
+    "source.scala"
+   ],
+   [
+    40,
+    "source.scala punctuation.section.block.begin.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ],
+   [
+    4,
+    "source.scala keyword.declaration.stable.scala"
+   ],
+   [
+    7,
+    "source.scala"
+   ],
+   [
+    8,
+    "source.scala variable.stable.declaration.scala"
+   ],
+   [
+    13,
+    "source.scala"
+   ],
+   [
+    14,
+    "source.scala keyword.operator.comparison.scala"
+   ],
+   [
+    15,
+    "source.scala"
+   ],
+   [
+    16,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    17,
+    "source.scala constant.numeric.scala"
+   ],
+   [
+    18,
+    "source.scala"
+   ],
+   [
+    22,
+    "source.scala constant.numeric.scala"
+   ],
+   [
+    24,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    25,
+    "source.scala"
+   ],
+   [
+    32,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    33,
+    "source.scala"
+   ],
+   [
+    35,
+    "source.scala keyword.operator.arithmetic.scala"
+   ],
+   [
+    36,
+    "source.scala"
+   ],
+   [
+    37,
+    "source.scala constant.numeric.scala"
+   ],
+   [
+    38,
+    "source.scala"
+   ],
+   [
+    39,
+    "source.scala keyword.operator.comparison.scala"
+   ],
+   [
+    41,
+    "source.scala"
+   ],
+   [
+    42,
+    "source.scala constant.numeric.scala"
+   ],
+   [
+    43,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    44,
+    "source.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ],
+   [
+    4,
+    "source.scala keyword.declaration.stable.scala"
+   ],
+   [
+    7,
+    "source.scala"
+   ],
+   [
+    8,
+    "source.scala variable.stable.declaration.scala"
+   ],
+   [
+    16,
+    "source.scala"
+   ],
+   [
+    17,
+    "source.scala keyword.operator.comparison.scala"
+   ],
+   [
+    18,
+    "source.scala"
+   ],
+   [
+    19,
+    "source.scala keyword.interpolation.scala"
+   ],
+   [
+    20,
+    "source.scala string.quoted.double.interpolated.scala punctuation.definition.string.begin.scala"
+   ],
+   [
+    21,
+    "source.scala string.quoted.double.interpolated.scala"
+   ],
+   [
+    22,
+    "source.scala string.quoted.double.interpolated.scala"
+   ],
+   [
+    23,
+    "source.scala string.quoted.double.interpolated.scala"
+   ],
+   [
+    24,
+    "source.scala string.quoted.double.interpolated.scala"
+   ],
+   [
+    25,
+    "source.scala string.quoted.double.interpolated.scala"
+   ],
+   [
+    26,
+    "source.scala string.quoted.double.interpolated.scala"
+   ],
+   [
+    27,
+    "source.scala string.quoted.double.interpolated.scala"
+   ],
+   [
+    28,
+    "source.scala string.quoted.double.interpolated.scala"
+   ],
+   [
+    29,
+    "source.scala string.quoted.double.interpolated.scala"
+   ],
+   [
+    30,
+    "source.scala meta.template.expression.scala punctuation.definition.template-expression.begin.scala"
+   ],
+   [
+    31,
+    "source.scala meta.template.expression.scala"
+   ],
+   [
+    36,
+    "source.scala string.quoted.double.interpolated.scala punctuation.definition.string.end.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala punctuation.whitespace.comment.leading.scala"
+   ],
+   [
+    4,
+    "source.scala comment.line.double-slash.scala punctuation.definition.comment.scala"
+   ],
+   [
+    6,
+    "source.scala comment.line.double-slash.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ],
+   [
+    4,
+    "source.scala comment.block.scala punctuation.definition.comment.scala"
+   ],
+   [
+    6,
+    "source.scala comment.block.scala"
+   ],
+   [
+    23,
+    "source.scala comment.block.scala punctuation.definition.comment.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ],
+   [
+    4,
+    "source.scala entity.name.class"
+   ],
+   [
+    7,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    8,
+    "source.scala"
+   ],
+   [
+    17,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    18,
+    "source.scala"
+   ],
+   [
+    19,
+    "source.scala keyword.control.flow.scala"
+   ],
+   [
+    24,
+    "source.scala"
+   ],
+   [
+    25,
+    "source.scala punctuation.section.block.begin.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ],
+   [
+    6,
+    "source.scala keyword.control.flow.scala"
+   ],
+   [
+    10,
+    "source.scala"
+   ],
+   [
+    11,
+    "source.scala entity.name.class"
+   ],
+   [
+    18,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    19,
+    "source.scala"
+   ],
+   [
+    24,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    25,
+    "source.scala"
+   ],
+   [
+    26,
+    "source.scala keyword.operator.scala"
+   ],
+   [
+    28,
+    "source.scala"
+   ],
+   [
+    36,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    37,
+    "source.scala"
+   ],
+   [
+    42,
+    "source.scala meta.bracket.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ],
+   [
+    6,
+    "source.scala keyword.control.flow.scala"
+   ],
+   [
+    10,
+    "source.scala"
+   ],
+   [
+    26,
+    "source.scala keyword.operator.scala"
+   ],
+   [
+    28,
+    "source.scala"
+   ],
+   [
+    36,
+    "source.scala meta.bracket.scala"
+   ],
+   [
+    37,
+    "source.scala"
+   ],
+   [
+    45,
+    "source.scala meta.bracket.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ],
+   [
+    4,
+    "source.scala punctuation.section.block.end.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala"
+   ],
+   [
+    2,
+    "source.scala punctuation.section.block.end.scala"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.scala punctuation.section.block.end.scala"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,931 @@
+{
+ "scope": "source.haskell",
+ "lines": [
+  [
+   [
+    0,
+    "source.haskell meta.preprocessor.haskell"
+   ],
+   [
+    3,
+    "source.haskell meta.preprocessor.haskell"
+   ],
+   [
+    4,
+    "source.haskell meta.preprocessor.haskell keyword.other.preprocessor.pragma.haskell"
+   ],
+   [
+    12,
+    "source.haskell meta.preprocessor.haskell"
+   ],
+   [
+    13,
+    "source.haskell meta.preprocessor.haskell keyword.other.preprocessor.extension.haskell"
+   ],
+   [
+    30,
+    "source.haskell meta.preprocessor.haskell"
+   ],
+   [
+    31,
+    "source.haskell meta.preprocessor.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.declaration.module.haskell keyword.other.module.haskell"
+   ],
+   [
+    6,
+    "source.haskell meta.declaration.module.haskell"
+   ],
+   [
+    7,
+    "source.haskell meta.declaration.module.haskell entity.name.namespace.haskell"
+   ],
+   [
+    11,
+    "source.haskell meta.declaration.module.haskell"
+   ],
+   [
+    12,
+    "source.haskell meta.declaration.module.haskell meta.declaration.exports.haskell punctuation.paren.haskell"
+   ],
+   [
+    13,
+    "source.haskell meta.declaration.module.haskell meta.declaration.exports.haskell entity.name.function.haskell"
+   ],
+   [
+    17,
+    "source.haskell meta.declaration.module.haskell meta.declaration.exports.haskell punctuation.paren.haskell"
+   ],
+   [
+    18,
+    "source.haskell meta.declaration.module.haskell"
+   ],
+   [
+    19,
+    "source.haskell keyword.other.where.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.import.haskell keyword.other.import.haskell"
+   ],
+   [
+    6,
+    "source.haskell meta.import.haskell"
+   ],
+   [
+    7,
+    "source.haskell meta.import.haskell keyword.other.qualified.haskell"
+   ],
+   [
+    16,
+    "source.haskell meta.import.haskell"
+   ],
+   [
+    17,
+    "source.haskell meta.import.haskell entity.name.namespace.haskell"
+   ],
+   [
+    25,
+    "source.haskell meta.import.haskell"
+   ],
+   [
+    26,
+    "source.haskell meta.import.haskell keyword.other.as.haskell"
+   ],
+   [
+    28,
+    "source.haskell meta.import.haskell"
+   ],
+   [
+    29,
+    "source.haskell meta.import.haskell entity.name.namespace.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.import.haskell keyword.other.import.haskell"
+   ],
+   [
+    6,
+    "source.haskell meta.import.haskell"
+   ],
+   [
+    7,
+    "source.haskell meta.import.haskell entity.name.namespace.haskell"
+   ],
+   [
+    16,
+    "source.haskell meta.import.haskell"
+   ],
+   [
+    17,
+    "source.haskell meta.import.haskell meta.declaration.exports.haskell punctuation.paren.haskell"
+   ],
+   [
+    18,
+    "source.haskell meta.import.haskell meta.declaration.exports.haskell entity.name.function.haskell"
+   ],
+   [
+    24,
+    "source.haskell meta.import.haskell meta.declaration.exports.haskell punctuation.paren.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.import.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.import.haskell comment.block.documentation.haskell punctuation.whitespace.comment.leading.haskell"
+   ],
+   [
+    4,
+    "source.haskell meta.import.haskell comment.block.documentation.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.declaration.data.algebraic.haskell keyword.other.data.haskell"
+   ],
+   [
+    4,
+    "source.haskell meta.declaration.data.algebraic.haskell"
+   ],
+   [
+    5,
+    "source.haskell meta.declaration.data.algebraic.haskell storage.type.haskell"
+   ],
+   [
+    10,
+    "source.haskell meta.declaration.data.algebraic.haskell"
+   ],
+   [
+    11,
+    "source.haskell meta.declaration.data.algebraic.haskell keyword.operator.eq.haskell"
+   ],
+   [
+    12,
+    "source.haskell meta.declaration.data.algebraic.haskell"
+   ],
+   [
+    13,
+    "source.haskell meta.declaration.data.algebraic.haskell constant.other.haskell"
+   ],
+   [
+    18,
+    "source.haskell meta.declaration.data.algebraic.haskell"
+   ],
+   [
+    19,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell punctuation.brace.haskell"
+   ],
+   [
+    20,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell"
+   ],
+   [
+    21,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell variable.other.member.definition.haskell"
+   ],
+   [
+    23,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell"
+   ],
+   [
+    24,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell keyword.operator.double-colon.haskell"
+   ],
+   [
+    26,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell"
+   ],
+   [
+    27,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell storage.type.haskell"
+   ],
+   [
+    33,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell punctuation.comma.haskell"
+   ],
+   [
+    34,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell"
+   ],
+   [
+    35,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell variable.other.member.definition.haskell"
+   ],
+   [
+    37,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell"
+   ],
+   [
+    38,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell keyword.operator.double-colon.haskell"
+   ],
+   [
+    40,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell"
+   ],
+   [
+    41,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell storage.type.haskell"
+   ],
+   [
+    47,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell"
+   ],
+   [
+    48,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.record.definition.haskell punctuation.brace.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.deriving.haskell"
+   ],
+   [
+    2,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.deriving.haskell keyword.other.deriving.haskell"
+   ],
+   [
+    10,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.deriving.haskell"
+   ],
+   [
+    11,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.deriving.haskell punctuation.paren.haskell"
+   ],
+   [
+    12,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.deriving.haskell storage.type.haskell"
+   ],
+   [
+    16,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.deriving.haskell punctuation.separator.comma.haskell"
+   ],
+   [
+    17,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.deriving.haskell"
+   ],
+   [
+    18,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.deriving.haskell storage.type.haskell"
+   ],
+   [
+    20,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.deriving.haskell punctuation.paren.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.declaration.data.algebraic.haskell meta.deriving.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.declaration.class.haskell keyword.other.class.haskell"
+   ],
+   [
+    5,
+    "source.haskell meta.declaration.class.haskell"
+   ],
+   [
+    6,
+    "source.haskell meta.declaration.class.haskell storage.type.haskell"
+   ],
+   [
+    11,
+    "source.haskell meta.declaration.class.haskell"
+   ],
+   [
+    12,
+    "source.haskell meta.declaration.class.haskell variable.other.generic-type.haskell"
+   ],
+   [
+    13,
+    "source.haskell meta.declaration.class.haskell"
+   ],
+   [
+    14,
+    "source.haskell keyword.other.where.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    2,
+    "source.haskell meta.function.type-declaration.haskell entity.name.function.haskell"
+   ],
+   [
+    6,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    7,
+    "source.haskell meta.function.type-declaration.haskell keyword.operator.double-colon.haskell"
+   ],
+   [
+    9,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    10,
+    "source.haskell meta.function.type-declaration.haskell variable.other.generic-type.haskell"
+   ],
+   [
+    11,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    12,
+    "source.haskell meta.function.type-declaration.haskell keyword.operator.arrow.haskell"
+   ],
+   [
+    14,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    15,
+    "source.haskell meta.function.type-declaration.haskell storage.type.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.function.type-declaration.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.function.type-declaration.haskell entity.name.function.haskell"
+   ],
+   [
+    8,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    9,
+    "source.haskell meta.function.type-declaration.haskell keyword.operator.double-colon.haskell"
+   ],
+   [
+    11,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    12,
+    "source.haskell meta.function.type-declaration.haskell storage.type.haskell"
+   ],
+   [
+    17,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    18,
+    "source.haskell meta.function.type-declaration.haskell keyword.operator.arrow.haskell"
+   ],
+   [
+    20,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    21,
+    "source.haskell meta.function.type-declaration.haskell storage.type.haskell"
+   ],
+   [
+    26,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    27,
+    "source.haskell meta.function.type-declaration.haskell keyword.operator.arrow.haskell"
+   ],
+   [
+    29,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    30,
+    "source.haskell meta.function.type-declaration.haskell storage.type.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell"
+   ],
+   [
+    9,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    10,
+    "source.haskell constant.other.haskell"
+   ],
+   [
+    15,
+    "source.haskell"
+   ],
+   [
+    21,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    22,
+    "source.haskell"
+   ],
+   [
+    23,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    24,
+    "source.haskell constant.other.haskell"
+   ],
+   [
+    29,
+    "source.haskell"
+   ],
+   [
+    35,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    36,
+    "source.haskell"
+   ],
+   [
+    37,
+    "source.haskell keyword.operator.eq.haskell"
+   ],
+   [
+    38,
+    "source.haskell"
+   ],
+   [
+    44,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    45,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    46,
+    "source.haskell"
+   ],
+   [
+    49,
+    "source.haskell keyword.operator.infix.haskell"
+   ],
+   [
+    50,
+    "source.haskell"
+   ],
+   [
+    53,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    54,
+    "source.haskell"
+   ],
+   [
+    55,
+    "source.haskell keyword.operator.infix.haskell"
+   ],
+   [
+    56,
+    "source.haskell"
+   ],
+   [
+    57,
+    "source.haskell constant.numeric.integral.decimal.haskell"
+   ],
+   [
+    58,
+    "source.haskell"
+   ],
+   [
+    59,
+    "source.haskell keyword.operator.infix.haskell"
+   ],
+   [
+    60,
+    "source.haskell"
+   ],
+   [
+    61,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    62,
+    "source.haskell"
+   ],
+   [
+    65,
+    "source.haskell keyword.operator.infix.haskell"
+   ],
+   [
+    66,
+    "source.haskell"
+   ],
+   [
+    69,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    70,
+    "source.haskell"
+   ],
+   [
+    71,
+    "source.haskell keyword.operator.infix.haskell"
+   ],
+   [
+    72,
+    "source.haskell"
+   ],
+   [
+    73,
+    "source.haskell constant.numeric.integral.decimal.haskell"
+   ],
+   [
+    74,
+    "source.haskell punctuation.paren.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell meta.function.type-declaration.haskell entity.name.function.haskell"
+   ],
+   [
+    4,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    5,
+    "source.haskell meta.function.type-declaration.haskell keyword.operator.double-colon.haskell"
+   ],
+   [
+    7,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    8,
+    "source.haskell meta.function.type-declaration.haskell storage.type.haskell"
+   ],
+   [
+    10,
+    "source.haskell meta.function.type-declaration.haskell"
+   ],
+   [
+    11,
+    "source.haskell meta.function.type-declaration.haskell support.constant.unit.haskell punctuation.paren.haskell"
+   ],
+   [
+    12,
+    "source.haskell meta.function.type-declaration.haskell support.constant.unit.haskell punctuation.paren.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell"
+   ],
+   [
+    5,
+    "source.haskell keyword.operator.eq.haskell"
+   ],
+   [
+    6,
+    "source.haskell"
+   ],
+   [
+    7,
+    "source.haskell keyword.control.do.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell"
+   ],
+   [
+    2,
+    "source.haskell keyword.other.let.haskell"
+   ],
+   [
+    5,
+    "source.haskell"
+   ],
+   [
+    13,
+    "source.haskell keyword.operator.eq.haskell"
+   ],
+   [
+    14,
+    "source.haskell"
+   ],
+   [
+    15,
+    "source.haskell entity.name.namespace.haskell"
+   ],
+   [
+    19,
+    "source.haskell"
+   ],
+   [
+    28,
+    "source.haskell punctuation.bracket.haskell"
+   ],
+   [
+    29,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    30,
+    "source.haskell string.quoted.double.haskell punctuation.definition.string.begin.haskell"
+   ],
+   [
+    31,
+    "source.haskell string.quoted.double.haskell"
+   ],
+   [
+    32,
+    "source.haskell string.quoted.double.haskell punctuation.definition.string.end.haskell"
+   ],
+   [
+    33,
+    "source.haskell punctuation.separator.comma.haskell"
+   ],
+   [
+    34,
+    "source.haskell"
+   ],
+   [
+    35,
+    "source.haskell constant.numeric.integral.decimal.haskell"
+   ],
+   [
+    36,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    37,
+    "source.haskell punctuation.separator.comma.haskell"
+   ],
+   [
+    38,
+    "source.haskell"
+   ],
+   [
+    39,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    40,
+    "source.haskell string.quoted.double.haskell punctuation.definition.string.begin.haskell"
+   ],
+   [
+    41,
+    "source.haskell string.quoted.double.haskell"
+   ],
+   [
+    42,
+    "source.haskell string.quoted.double.haskell punctuation.definition.string.end.haskell"
+   ],
+   [
+    43,
+    "source.haskell punctuation.separator.comma.haskell"
+   ],
+   [
+    44,
+    "source.haskell"
+   ],
+   [
+    45,
+    "source.haskell constant.numeric.integral.decimal.haskell"
+   ],
+   [
+    46,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    47,
+    "source.haskell punctuation.bracket.haskell"
+   ],
+   [
+    48,
+    "source.haskell"
+   ],
+   [
+    49,
+    "source.haskell keyword.operator.double-colon.haskell"
+   ],
+   [
+    51,
+    "source.haskell"
+   ],
+   [
+    52,
+    "source.haskell entity.name.namespace.haskell"
+   ],
+   [
+    56,
+    "source.haskell storage.type.haskell"
+   ],
+   [
+    59,
+    "source.haskell"
+   ],
+   [
+    60,
+    "source.haskell storage.type.haskell"
+   ],
+   [
+    66,
+    "source.haskell"
+   ],
+   [
+    67,
+    "source.haskell storage.type.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell"
+   ],
+   [
+    14,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    15,
+    "source.haskell"
+   ],
+   [
+    26,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    27,
+    "source.haskell entity.name.namespace.haskell"
+   ],
+   [
+    31,
+    "source.haskell"
+   ],
+   [
+    44,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    45,
+    "source.haskell punctuation.paren.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.haskell"
+   ],
+   [
+    11,
+    "source.haskell keyword.operator.infix.haskell"
+   ],
+   [
+    12,
+    "source.haskell"
+   ],
+   [
+    13,
+    "source.haskell string.quoted.double.haskell punctuation.definition.string.begin.haskell"
+   ],
+   [
+    14,
+    "source.haskell string.quoted.double.haskell"
+   ],
+   [
+    23,
+    "source.haskell string.quoted.double.haskell punctuation.definition.string.end.haskell"
+   ],
+   [
+    24,
+    "source.haskell"
+   ],
+   [
+    25,
+    "source.haskell keyword.operator.infix.haskell"
+   ],
+   [
+    27,
+    "source.haskell"
+   ],
+   [
+    33,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    34,
+    "source.haskell"
+   ],
+   [
+    43,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    44,
+    "source.haskell constant.other.haskell"
+   ],
+   [
+    49,
+    "source.haskell"
+   ],
+   [
+    50,
+    "source.haskell constant.numeric.integral.decimal.haskell"
+   ],
+   [
+    51,
+    "source.haskell"
+   ],
+   [
+    52,
+    "source.haskell constant.numeric.integral.decimal.haskell"
+   ],
+   [
+    53,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    54,
+    "source.haskell"
+   ],
+   [
+    55,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    56,
+    "source.haskell constant.other.haskell"
+   ],
+   [
+    61,
+    "source.haskell"
+   ],
+   [
+    62,
+    "source.haskell constant.numeric.integral.decimal.haskell"
+   ],
+   [
+    63,
+    "source.haskell"
+   ],
+   [
+    64,
+    "source.haskell constant.numeric.integral.decimal.haskell"
+   ],
+   [
+    65,
+    "source.haskell punctuation.paren.haskell"
+   ],
+   [
+    66,
+    "source.haskell punctuation.paren.haskell"
+   ]
+  ]
+ ]
+}

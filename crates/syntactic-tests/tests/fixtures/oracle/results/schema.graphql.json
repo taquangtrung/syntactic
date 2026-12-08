@@ -1,0 +1,757 @@
+{
+ "scope": "source.graphql",
+ "lines": [
+  [
+   [
+    0,
+    "source.graphql comment.line.graphql.js"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql keyword.schema.graphql"
+   ],
+   [
+    6,
+    "source.graphql"
+   ],
+   [
+    7,
+    "source.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql"
+   ],
+   [
+    2,
+    "source.graphql variable.arguments.graphql"
+   ],
+   [
+    7,
+    "source.graphql punctuation.colon.graphql"
+   ],
+   [
+    8,
+    "source.graphql"
+   ],
+   [
+    9,
+    "source.graphql support.type.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql comment.block.documentation.graphql"
+   ],
+   [
+    3,
+    "source.graphql comment.block.documentation.graphql"
+   ],
+   [
+    24,
+    "source.graphql comment.block.documentation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql keyword.type.graphql"
+   ],
+   [
+    4,
+    "source.graphql meta.type.interface.graphql"
+   ],
+   [
+    5,
+    "source.graphql meta.type.interface.graphql support.type.graphql"
+   ],
+   [
+    10,
+    "source.graphql meta.type.interface.graphql"
+   ],
+   [
+    11,
+    "source.graphql meta.type.interface.graphql keyword.implements.graphql"
+   ],
+   [
+    21,
+    "source.graphql meta.type.interface.graphql"
+   ],
+   [
+    22,
+    "source.graphql meta.type.interface.graphql support.type.graphql"
+   ],
+   [
+    26,
+    "source.graphql meta.type.interface.graphql"
+   ],
+   [
+    27,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    2,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql variable.graphql"
+   ],
+   [
+    4,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.colon.graphql"
+   ],
+   [
+    5,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    6,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql support.type.builtin.graphql"
+   ],
+   [
+    8,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql keyword.operator.nulltype.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    2,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql variable.graphql"
+   ],
+   [
+    3,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.colon.graphql"
+   ],
+   [
+    4,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    5,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql support.type.builtin.graphql"
+   ],
+   [
+    10,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql keyword.operator.nulltype.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    2,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql variable.graphql"
+   ],
+   [
+    3,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.colon.graphql"
+   ],
+   [
+    4,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    5,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql support.type.builtin.graphql"
+   ],
+   [
+    10,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql keyword.operator.nulltype.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    2,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql variable.graphql"
+   ],
+   [
+    8,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.brace.round.graphql"
+   ],
+   [
+    9,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql variable.parameter.graphql"
+   ],
+   [
+    14,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql punctuation.colon.graphql"
+   ],
+   [
+    15,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql"
+   ],
+   [
+    16,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql support.type.builtin.graphql"
+   ],
+   [
+    19,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql"
+   ],
+   [
+    20,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql punctuation.assignment.graphql"
+   ],
+   [
+    21,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql"
+   ],
+   [
+    22,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql constant.numeric.float.graphql"
+   ],
+   [
+    24,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.brace.round.graphql"
+   ],
+   [
+    25,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.colon.graphql"
+   ],
+   [
+    26,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.type.list.graphql"
+   ],
+   [
+    27,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.type.list.graphql meta.brace.square.graphql"
+   ],
+   [
+    28,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.type.list.graphql support.type.builtin.graphql"
+   ],
+   [
+    34,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.type.list.graphql keyword.operator.nulltype.graphql"
+   ],
+   [
+    35,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.type.list.graphql meta.brace.square.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql keyword.interface.graphql"
+   ],
+   [
+    9,
+    "source.graphql meta.type.interface.graphql"
+   ],
+   [
+    10,
+    "source.graphql meta.type.interface.graphql support.type.graphql"
+   ],
+   [
+    14,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    15,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    2,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql variable.graphql"
+   ],
+   [
+    4,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.colon.graphql"
+   ],
+   [
+    5,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    6,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql support.type.builtin.graphql"
+   ],
+   [
+    8,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql keyword.operator.nulltype.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.enum.graphql keyword.enum.graphql"
+   ],
+   [
+    4,
+    "source.graphql meta.enum.graphql"
+   ],
+   [
+    5,
+    "source.graphql meta.enum.graphql support.type.enum.graphql"
+   ],
+   [
+    9,
+    "source.graphql meta.enum.graphql meta.type.object.graphql"
+   ],
+   [
+    10,
+    "source.graphql meta.enum.graphql meta.type.object.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.enum.graphql meta.type.object.graphql constant.character.enum.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.enum.graphql meta.type.object.graphql constant.character.enum.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.enum.graphql meta.type.object.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql keyword.type.graphql"
+   ],
+   [
+    4,
+    "source.graphql meta.type.interface.graphql"
+   ],
+   [
+    5,
+    "source.graphql meta.type.interface.graphql support.type.graphql"
+   ],
+   [
+    10,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    11,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    2,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql variable.graphql"
+   ],
+   [
+    7,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.brace.round.graphql"
+   ],
+   [
+    8,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql variable.parameter.graphql"
+   ],
+   [
+    10,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql punctuation.colon.graphql"
+   ],
+   [
+    11,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql"
+   ],
+   [
+    12,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql support.type.builtin.graphql"
+   ],
+   [
+    14,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql keyword.operator.nulltype.graphql"
+   ],
+   [
+    15,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.brace.round.graphql"
+   ],
+   [
+    16,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.colon.graphql"
+   ],
+   [
+    17,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    18,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql support.type.graphql"
+   ],
+   [
+    23,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    24,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql entity.name.function.directive.graphql"
+   ],
+   [
+    35,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.arguments.graphql meta.brace.round.directive.graphql"
+   ],
+   [
+    36,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.arguments.graphql variable.parameter.graphql"
+   ],
+   [
+    42,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.arguments.graphql punctuation.colon.graphql"
+   ],
+   [
+    43,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.arguments.graphql"
+   ],
+   [
+    44,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.arguments.graphql string.quoted.double.graphql punctuation.definition.string.begin.graphql"
+   ],
+   [
+    45,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.arguments.graphql string.quoted.double.graphql"
+   ],
+   [
+    55,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.arguments.graphql string.quoted.double.graphql punctuation.definition.string.end.graphql"
+   ],
+   [
+    56,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.arguments.graphql meta.brace.round.directive.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql"
+   ],
+   [
+    2,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql variable.graphql"
+   ],
+   [
+    8,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.brace.round.graphql"
+   ],
+   [
+    9,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql variable.parameter.graphql"
+   ],
+   [
+    13,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql punctuation.colon.graphql"
+   ],
+   [
+    14,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql"
+   ],
+   [
+    15,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.variables.graphql support.type.graphql"
+   ],
+   [
+    19,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.brace.round.graphql"
+   ],
+   [
+    20,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.colon.graphql"
+   ],
+   [
+    21,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.type.list.graphql"
+   ],
+   [
+    22,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.type.list.graphql meta.brace.square.graphql"
+   ],
+   [
+    23,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.type.list.graphql support.type.graphql"
+   ],
+   [
+    28,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.type.list.graphql keyword.operator.nulltype.graphql"
+   ],
+   [
+    29,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.type.list.graphql meta.brace.square.graphql"
+   ],
+   [
+    30,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql meta.type.list.graphql keyword.operator.nulltype.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.type.interface.graphql meta.type.object.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql keyword.operation.graphql"
+   ],
+   [
+    5,
+    "source.graphql"
+   ],
+   [
+    6,
+    "source.graphql entity.name.function.graphql"
+   ],
+   [
+    12,
+    "source.graphql meta.brace.round.graphql"
+   ],
+   [
+    13,
+    "source.graphql meta.variables.graphql variable.parameter.graphql"
+   ],
+   [
+    18,
+    "source.graphql meta.variables.graphql punctuation.colon.graphql"
+   ],
+   [
+    19,
+    "source.graphql meta.variables.graphql"
+   ],
+   [
+    20,
+    "source.graphql meta.variables.graphql support.type.graphql"
+   ],
+   [
+    24,
+    "source.graphql meta.brace.round.graphql"
+   ],
+   [
+    25,
+    "source.graphql meta.selectionset.graphql"
+   ],
+   [
+    26,
+    "source.graphql meta.selectionset.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.selectionset.graphql"
+   ],
+   [
+    2,
+    "source.graphql meta.selectionset.graphql variable.graphql"
+   ],
+   [
+    8,
+    "source.graphql meta.selectionset.graphql meta.arguments.graphql meta.brace.round.directive.graphql"
+   ],
+   [
+    9,
+    "source.graphql meta.selectionset.graphql meta.arguments.graphql variable.parameter.graphql"
+   ],
+   [
+    13,
+    "source.graphql meta.selectionset.graphql meta.arguments.graphql punctuation.colon.graphql"
+   ],
+   [
+    14,
+    "source.graphql meta.selectionset.graphql meta.arguments.graphql"
+   ],
+   [
+    15,
+    "source.graphql meta.selectionset.graphql meta.arguments.graphql variable.graphql"
+   ],
+   [
+    20,
+    "source.graphql meta.selectionset.graphql meta.arguments.graphql meta.brace.round.directive.graphql"
+   ],
+   [
+    21,
+    "source.graphql meta.selectionset.graphql meta.selectionset.graphql"
+   ],
+   [
+    22,
+    "source.graphql meta.selectionset.graphql meta.selectionset.graphql punctuation.operation.graphql"
+   ],
+   [
+    23,
+    "source.graphql meta.selectionset.graphql meta.selectionset.graphql"
+   ],
+   [
+    24,
+    "source.graphql meta.selectionset.graphql meta.selectionset.graphql variable.graphql"
+   ],
+   [
+    26,
+    "source.graphql meta.selectionset.graphql meta.selectionset.graphql"
+   ],
+   [
+    27,
+    "source.graphql meta.selectionset.graphql meta.selectionset.graphql keyword.operator.spread.graphql"
+   ],
+   [
+    30,
+    "source.graphql meta.selectionset.graphql meta.selectionset.graphql variable.fragment.graphql"
+   ],
+   [
+    41,
+    "source.graphql meta.selectionset.graphql meta.selectionset.graphql"
+   ],
+   [
+    42,
+    "source.graphql meta.selectionset.graphql meta.selectionset.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.selectionset.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.graphql meta.fragment.graphql keyword.fragment.graphql"
+   ],
+   [
+    8,
+    "source.graphql meta.fragment.graphql"
+   ],
+   [
+    9,
+    "source.graphql meta.fragment.graphql entity.name.fragment.graphql"
+   ],
+   [
+    20,
+    "source.graphql meta.fragment.graphql"
+   ],
+   [
+    21,
+    "source.graphql meta.fragment.graphql keyword.on.graphql"
+   ],
+   [
+    23,
+    "source.graphql meta.fragment.graphql"
+   ],
+   [
+    24,
+    "source.graphql meta.fragment.graphql support.type.graphql"
+   ],
+   [
+    29,
+    "source.graphql meta.fragment.graphql meta.selectionset.graphql"
+   ],
+   [
+    30,
+    "source.graphql meta.fragment.graphql meta.selectionset.graphql punctuation.operation.graphql"
+   ],
+   [
+    31,
+    "source.graphql meta.fragment.graphql meta.selectionset.graphql"
+   ],
+   [
+    32,
+    "source.graphql meta.fragment.graphql meta.selectionset.graphql variable.graphql"
+   ],
+   [
+    33,
+    "source.graphql meta.fragment.graphql meta.selectionset.graphql"
+   ],
+   [
+    34,
+    "source.graphql meta.fragment.graphql meta.selectionset.graphql variable.graphql"
+   ],
+   [
+    35,
+    "source.graphql meta.fragment.graphql meta.selectionset.graphql"
+   ],
+   [
+    36,
+    "source.graphql meta.fragment.graphql meta.selectionset.graphql punctuation.operation.graphql"
+   ]
+  ]
+ ]
+}

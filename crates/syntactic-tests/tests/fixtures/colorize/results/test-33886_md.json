@@ -1,0 +1,122 @@
+[
+{
+"c": "#",
+"t": "text.html.markdown markup.heading.markdown heading.1.markdown punctuation.definition.heading.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.heading.markdown heading.1.markdown"
+},
+{
+"c": "h",
+"t": "text.html.markdown markup.heading.markdown heading.1.markdown entity.name.section.markdown"
+},
+{
+"c": "<",
+"t": "text.html.markdown meta.tag.structure.pre.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "pre",
+"t": "text.html.markdown meta.tag.structure.pre.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.markdown meta.tag.structure.pre.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "<",
+"t": "text.html.markdown meta.tag.inline.code.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "code",
+"t": "text.html.markdown meta.tag.inline.code.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.markdown meta.tag.inline.code.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "# a",
+"t": "text.html.markdown"
+},
+{
+"c": "</",
+"t": "text.html.markdown meta.tag.inline.code.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "code",
+"t": "text.html.markdown meta.tag.inline.code.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.markdown meta.tag.inline.code.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "</",
+"t": "text.html.markdown meta.tag.structure.pre.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "pre",
+"t": "text.html.markdown meta.tag.structure.pre.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.markdown meta.tag.structure.pre.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "#",
+"t": "text.html.markdown markup.heading.markdown heading.1.markdown punctuation.definition.heading.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.heading.markdown heading.1.markdown"
+},
+{
+"c": "h",
+"t": "text.html.markdown markup.heading.markdown heading.1.markdown entity.name.section.markdown"
+},
+{
+"c": "<",
+"t": "text.html.markdown meta.tag.structure.pre.start.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "pre",
+"t": "text.html.markdown meta.tag.structure.pre.start.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.markdown meta.tag.structure.pre.start.html punctuation.definition.tag.end.html"
+},
+{
+"c": "# a",
+"t": "text.html.markdown"
+},
+{
+"c": "a",
+"t": "text.html.markdown"
+},
+{
+"c": "</",
+"t": "text.html.markdown meta.tag.structure.pre.end.html punctuation.definition.tag.begin.html"
+},
+{
+"c": "pre",
+"t": "text.html.markdown meta.tag.structure.pre.end.html entity.name.tag.html"
+},
+{
+"c": ">",
+"t": "text.html.markdown meta.tag.structure.pre.end.html punctuation.definition.tag.end.html"
+},
+{
+"c": "#",
+"t": "text.html.markdown markup.heading.markdown heading.1.markdown punctuation.definition.heading.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.heading.markdown heading.1.markdown"
+},
+{
+"c": "h",
+"t": "text.html.markdown markup.heading.markdown heading.1.markdown entity.name.section.markdown"
+}
+]

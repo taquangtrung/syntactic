@@ -1,0 +1,934 @@
+[
+{
+"c": "#",
+"t": "source.julia comment.line.number-sign.julia punctuation.definition.comment.julia"
+},
+{
+"c": " n-queens (nqueens) solver, for nsquaresx-by-nsquaresy board",
+"t": "source.julia comment.line.number-sign.julia"
+},
+{
+"c": "struct",
+"t": "source.julia keyword.other.julia"
+},
+{
+"c": " Queen",
+"t": "source.julia"
+},
+{
+"c": "    x",
+"t": "source.julia"
+},
+{
+"c": "::",
+"t": "source.julia keyword.operator.relation.types.julia"
+},
+{
+"c": "Int",
+"t": "source.julia support.type.julia"
+},
+{
+"c": "    y",
+"t": "source.julia"
+},
+{
+"c": "::",
+"t": "source.julia keyword.operator.relation.types.julia"
+},
+{
+"c": "Int",
+"t": "source.julia support.type.julia"
+},
+{
+"c": "end",
+"t": "source.julia keyword.control.end.julia"
+},
+{
+"c": "hitshorz",
+"t": "source.julia entity.name.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "queena",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " queenb",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "=",
+"t": "source.julia keyword.operator.update.julia"
+},
+{
+"c": " queena",
+"t": "source.julia"
+},
+{
+"c": ".",
+"t": "source.julia keyword.operator.dots.julia"
+},
+{
+"c": "x ",
+"t": "source.julia"
+},
+{
+"c": "==",
+"t": "source.julia keyword.operator.relation.julia"
+},
+{
+"c": " queenb",
+"t": "source.julia"
+},
+{
+"c": ".",
+"t": "source.julia keyword.operator.dots.julia"
+},
+{
+"c": "x",
+"t": "source.julia"
+},
+{
+"c": "hitsvert",
+"t": "source.julia entity.name.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "queena",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " queenb",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "=",
+"t": "source.julia keyword.operator.update.julia"
+},
+{
+"c": " queena",
+"t": "source.julia"
+},
+{
+"c": ".",
+"t": "source.julia keyword.operator.dots.julia"
+},
+{
+"c": "y ",
+"t": "source.julia"
+},
+{
+"c": "==",
+"t": "source.julia keyword.operator.relation.julia"
+},
+{
+"c": " queenb",
+"t": "source.julia"
+},
+{
+"c": ".",
+"t": "source.julia keyword.operator.dots.julia"
+},
+{
+"c": "y",
+"t": "source.julia"
+},
+{
+"c": "hitsdiag",
+"t": "source.julia entity.name.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "queena",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " queenb",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "=",
+"t": "source.julia keyword.operator.update.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "abs",
+"t": "source.julia support.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "queena",
+"t": "source.julia"
+},
+{
+"c": ".",
+"t": "source.julia keyword.operator.dots.julia"
+},
+{
+"c": "x ",
+"t": "source.julia"
+},
+{
+"c": "-",
+"t": "source.julia keyword.operator.arithmetic.julia"
+},
+{
+"c": " queenb",
+"t": "source.julia"
+},
+{
+"c": ".",
+"t": "source.julia keyword.operator.dots.julia"
+},
+{
+"c": "x",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "==",
+"t": "source.julia keyword.operator.relation.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "abs",
+"t": "source.julia support.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "queena",
+"t": "source.julia"
+},
+{
+"c": ".",
+"t": "source.julia keyword.operator.dots.julia"
+},
+{
+"c": "y ",
+"t": "source.julia"
+},
+{
+"c": "-",
+"t": "source.julia keyword.operator.arithmetic.julia"
+},
+{
+"c": " queenb",
+"t": "source.julia"
+},
+{
+"c": ".",
+"t": "source.julia keyword.operator.dots.julia"
+},
+{
+"c": "y",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "hitshvd",
+"t": "source.julia entity.name.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "qa",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " qb",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "=",
+"t": "source.julia keyword.operator.update.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "hitshorz",
+"t": "source.julia support.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "qa",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " qb",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "||",
+"t": "source.julia keyword.operator.boolean.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "hitsvert",
+"t": "source.julia support.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "qa",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " qb",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "||",
+"t": "source.julia keyword.operator.boolean.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "hitsdiag",
+"t": "source.julia support.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "qa",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " qb",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "hitsany",
+"t": "source.julia entity.name.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "testqueen",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " queens",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "=",
+"t": "source.julia keyword.operator.update.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "any",
+"t": "source.julia support.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "q ",
+"t": "source.julia"
+},
+{
+"c": "->",
+"t": "source.julia keyword.operator.arrow.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "hitshvd",
+"t": "source.julia support.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "testqueen",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " q",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " queens",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "function",
+"t": "source.julia keyword.other.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "trysolve",
+"t": "source.julia entity.name.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "nsquaresx",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " nsquaresy",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " nqueens",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " presqueens ",
+"t": "source.julia"
+},
+{
+"c": "=",
+"t": "source.julia keyword.operator.update.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "())",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "    nqueens ",
+"t": "source.julia"
+},
+{
+"c": "==",
+"t": "source.julia keyword.operator.relation.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "0",
+"t": "source.julia constant.numeric.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "&&",
+"t": "source.julia keyword.operator.boolean.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "return",
+"t": "source.julia keyword.control.julia"
+},
+{
+"c": " presqueens",
+"t": "source.julia"
+},
+{
+"c": "    ",
+"t": "source.julia"
+},
+{
+"c": "for",
+"t": "source.julia keyword.control.julia"
+},
+{
+"c": " xsquare ",
+"t": "source.julia"
+},
+{
+"c": "in",
+"t": "source.julia keyword.operator.relation.in.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "1",
+"t": "source.julia constant.numeric.julia"
+},
+{
+"c": ":",
+"t": "source.julia keyword.operator.range.julia"
+},
+{
+"c": "nsquaresx",
+"t": "source.julia"
+},
+{
+"c": "        ",
+"t": "source.julia"
+},
+{
+"c": "for",
+"t": "source.julia keyword.control.julia"
+},
+{
+"c": " ysquare ",
+"t": "source.julia"
+},
+{
+"c": "in",
+"t": "source.julia keyword.operator.relation.in.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "1",
+"t": "source.julia constant.numeric.julia"
+},
+{
+"c": ":",
+"t": "source.julia keyword.operator.range.julia"
+},
+{
+"c": "nsquaresy",
+"t": "source.julia"
+},
+{
+"c": "            testqueen ",
+"t": "source.julia"
+},
+{
+"c": "=",
+"t": "source.julia keyword.operator.update.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "Queen",
+"t": "source.julia support.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "xsquare",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " ysquare",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "            ",
+"t": "source.julia"
+},
+{
+"c": "if",
+"t": "source.julia keyword.control.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "!",
+"t": "source.julia keyword.operator.boolean.julia"
+},
+{
+"c": "hitsany",
+"t": "source.julia support.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "testqueen",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " presqueens",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "                tryqueens ",
+"t": "source.julia"
+},
+{
+"c": "=",
+"t": "source.julia keyword.operator.update.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "presqueens",
+"t": "source.julia"
+},
+{
+"c": "...",
+"t": "source.julia keyword.operator.dots.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " testqueen",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "                maybesol ",
+"t": "source.julia"
+},
+{
+"c": "=",
+"t": "source.julia keyword.operator.update.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "trysolve",
+"t": "source.julia support.function.julia"
+},
+{
+"c": "(",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "nsquaresx",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " nsquaresy",
+"t": "source.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " nqueens ",
+"t": "source.julia"
+},
+{
+"c": "-",
+"t": "source.julia keyword.operator.arithmetic.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "1",
+"t": "source.julia constant.numeric.julia"
+},
+{
+"c": ",",
+"t": "source.julia punctuation.separator.comma.julia"
+},
+{
+"c": " tryqueens",
+"t": "source.julia"
+},
+{
+"c": ")",
+"t": "source.julia meta.bracket.julia"
+},
+{
+"c": "                maybesol ",
+"t": "source.julia"
+},
+{
+"c": "!=",
+"t": "source.julia keyword.operator.relation.julia"
+},
+{
+"c": "=",
+"t": "source.julia keyword.operator.update.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "nothing",
+"t": "source.julia constant.language.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "&&",
+"t": "source.julia keyword.operator.boolean.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "return",
+"t": "source.julia keyword.control.julia"
+},
+{
+"c": " maybesol",
+"t": "source.julia"
+},
+{
+"c": "            ",
+"t": "source.julia"
+},
+{
+"c": "end",
+"t": "source.julia keyword.control.end.julia"
+},
+{
+"c": "        ",
+"t": "source.julia"
+},
+{
+"c": "end",
+"t": "source.julia keyword.control.end.julia"
+},
+{
+"c": "    ",
+"t": "source.julia"
+},
+{
+"c": "end",
+"t": "source.julia keyword.control.end.julia"
+},
+{
+"c": "    ",
+"t": "source.julia"
+},
+{
+"c": "return",
+"t": "source.julia keyword.control.julia"
+},
+{
+"c": " ",
+"t": "source.julia"
+},
+{
+"c": "nothing",
+"t": "source.julia constant.language.julia"
+},
+{
+"c": "end",
+"t": "source.julia keyword.control.end.julia"
+}
+]

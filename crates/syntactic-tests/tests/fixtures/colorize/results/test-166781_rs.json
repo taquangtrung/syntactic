@@ -1,0 +1,378 @@
+[
+{
+"c": "let",
+"t": "source.rust keyword.other.rust storage.type.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "_",
+"t": "source.rust variable.other.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "=",
+"t": "source.rust keyword.operator.assignment.equal.rust"
+},
+{
+"c": " ",
+"t": "source.rust"
+},
+{
+"c": "b",
+"t": "source.rust string.quoted.double.rust string.quoted.byte.raw.rust"
+},
+{
+"c": "\"",
+"t": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x00",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x01",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x02",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x03",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x04",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x05",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x06",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x07",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x08",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x09",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x0a",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x0b",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x0c",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x0d",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x0e",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x0f",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.bit.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "a0",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "a1",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "a2",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "a3",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "a4",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "a5",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "a6",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "a7",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "a8",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "a9",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "aa",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "ab",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "ac",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "ad",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "ae",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "x",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "af\\",
+"t": "source.rust string.quoted.double.rust"
+},
+{
+"c": "\\",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust constant.character.escape.backslash.rust"
+},
+{
+"c": "n",
+"t": "source.rust string.quoted.double.rust constant.character.escape.rust"
+},
+{
+"c": "\"",
+"t": "source.rust string.quoted.double.rust punctuation.definition.string.rust"
+},
+{
+"c": ";",
+"t": "source.rust punctuation.semi.rust"
+}
+]

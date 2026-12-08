@@ -1,0 +1,46 @@
+[package]
+name = "syntactic"
+description = "Unified syntax highlighting: TextMate and tree-sitter grammars, one set of highlight names."
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license = "MIT OR Apache-2.0"
+rust-version.workspace = true
+repository.workspace = true
+keywords = ["syntax-highlighting", "textmate", "tree-sitter", "highlight", "editor"]
+categories = ["text-processing", "parser-implementations"]
+include = [
+    "/Cargo.toml",
+    "/LICENSE-APACHE",
+    "/LICENSE-MIT",
+    "/README.md",
+    "/src/**/*.rs",
+]
+
+[lints]
+workspace = true
+
+[package.metadata.docs.rs]
+all-features = true
+
+[features]
+grammars = ["dep:syntactic-grammars"]
+tree-sitter = ["dep:streaming-iterator", "dep:tree-sitter"]
+
+[dependencies]
+syntactic-grammars = { path = "../syntactic-grammars", version = "0.1.0", optional = true }
+boxcar = "0.2"
+unire = "0.1.1"
+memchr = "2"
+regex-automata = "0.4"
+regex-syntax = "0.8"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+thiserror = "2"
+streaming-iterator = { version = "0.1", optional = true }
+tree-sitter = { version = "0.25", optional = true }
+rustc-hash = "2"
+
+[dev-dependencies]
+tree-sitter-md = "0.5"
+tree-sitter-rust = "0.24"

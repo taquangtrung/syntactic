@@ -1,0 +1,765 @@
+{
+ "scope": "source.wit",
+ "lines": [
+  [
+   [
+    0,
+    "source.wit meta.package-decl.wit storage.modifier.package-decl.wit"
+   ],
+   [
+    7,
+    "source.wit meta.package-decl.wit"
+   ],
+   [
+    8,
+    "source.wit meta.package-decl.wit meta.id.package-decl.wit meta.package-identifier.wit entity.name.namespace.package-identifier.wit entity.name.type.id.wit"
+   ],
+   [
+    13,
+    "source.wit meta.package-decl.wit meta.id.package-decl.wit meta.package-identifier.wit keyword.operator.namespace.package-identifier.wit"
+   ],
+   [
+    14,
+    "source.wit meta.package-decl.wit meta.id.package-decl.wit meta.package-identifier.wit entity.name.type.package-identifier.wit entity.name.type.id.wit"
+   ],
+   [
+    22,
+    "source.wit meta.package-decl.wit meta.id.package-decl.wit meta.package-identifier.wit keyword.operator.versioning.package-identifier.wit"
+   ],
+   [
+    23,
+    "source.wit meta.package-decl.wit meta.id.package-decl.wit meta.package-identifier.wit constant.numeric.versioning.package-identifier.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit comment.line.documentation.wit"
+   ],
+   [
+    3,
+    "source.wit comment.line.documentation.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit keyword.declaration.interface.interface-item.wit storage.type.wit"
+   ],
+   [
+    9,
+    "source.wit meta.interface-item.wit"
+   ],
+   [
+    10,
+    "source.wit meta.interface-item.wit entity.name.type.id.interface-item.wit"
+   ],
+   [
+    16,
+    "source.wit meta.interface-item.wit"
+   ],
+   [
+    17,
+    "source.wit meta.interface-item.wit punctuation.brackets.curly.begin.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.whitespace.wit"
+   ],
+   [
+    4,
+    "source.wit meta.interface-item.wit meta.record-item.wit keyword.declaration.record.record-item.wit"
+   ],
+   [
+    10,
+    "source.wit meta.interface-item.wit meta.record-item.wit"
+   ],
+   [
+    11,
+    "source.wit meta.interface-item.wit meta.record-item.wit entity.name.type.id.record-item.wit"
+   ],
+   [
+    16,
+    "source.wit meta.interface-item.wit meta.record-item.wit"
+   ],
+   [
+    17,
+    "source.wit meta.interface-item.wit meta.record-item.wit punctuation.brackets.curly.begin.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.whitespace.wit"
+   ],
+   [
+    8,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.record-fields.wit variable.declaration.id.record-fields.wit"
+   ],
+   [
+    9,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.record-fields.wit keyword.operator.key-value.wit"
+   ],
+   [
+    10,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.record-fields.wit meta.whitespace.wit"
+   ],
+   [
+    11,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.record-fields.wit entity.name.type.id.wit"
+   ],
+   [
+    14,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.record-fields.wit punctuation.comma.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.whitespace.wit"
+   ],
+   [
+    8,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.record-fields.wit variable.declaration.id.record-fields.wit"
+   ],
+   [
+    9,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.record-fields.wit keyword.operator.key-value.wit"
+   ],
+   [
+    10,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.record-fields.wit meta.whitespace.wit"
+   ],
+   [
+    11,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.record-fields.wit entity.name.type.id.wit"
+   ],
+   [
+    14,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.record-fields.wit punctuation.comma.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.record-item.wit meta.whitespace.wit"
+   ],
+   [
+    4,
+    "source.wit meta.interface-item.wit meta.record-item.wit punctuation.brackets.curly.end.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.whitespace.wit"
+   ],
+   [
+    4,
+    "source.wit meta.interface-item.wit meta.variant.wit keyword.other.variant.wit"
+   ],
+   [
+    11,
+    "source.wit meta.interface-item.wit meta.variant.wit"
+   ],
+   [
+    12,
+    "source.wit meta.interface-item.wit meta.variant.wit entity.name.type.id.variant.wit"
+   ],
+   [
+    17,
+    "source.wit meta.interface-item.wit meta.variant.wit"
+   ],
+   [
+    18,
+    "source.wit meta.interface-item.wit meta.variant.wit punctuation.brackets.curly.begin.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.whitespace.wit"
+   ],
+   [
+    8,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.variant-cases.wit variable.other.enummember.id.variant-cases.wit"
+   ],
+   [
+    14,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.variant-cases.wit punctuation.brackets.round.begin.wit"
+   ],
+   [
+    15,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.variant-cases.wit entity.name.type.id.wit"
+   ],
+   [
+    18,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.variant-cases.wit punctuation.brackets.round.end.wit"
+   ],
+   [
+    19,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.variant-cases.wit punctuation.comma.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.whitespace.wit"
+   ],
+   [
+    8,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.variant-cases.wit variable.other.enummember.id.variant-cases.wit"
+   ],
+   [
+    14,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.variant-cases.wit punctuation.brackets.round.begin.wit"
+   ],
+   [
+    15,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.variant-cases.wit entity.name.type.id.wit"
+   ],
+   [
+    18,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.variant-cases.wit punctuation.brackets.round.end.wit"
+   ],
+   [
+    19,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.variant-cases.wit punctuation.comma.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.variant.wit meta.whitespace.wit"
+   ],
+   [
+    4,
+    "source.wit meta.interface-item.wit meta.variant.wit punctuation.brackets.curly.end.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.whitespace.wit"
+   ],
+   [
+    4,
+    "source.wit meta.interface-item.wit meta.enum-items.wit keyword.other.enum.enum-items.wit"
+   ],
+   [
+    8,
+    "source.wit meta.interface-item.wit meta.enum-items.wit"
+   ],
+   [
+    9,
+    "source.wit meta.interface-item.wit meta.enum-items.wit entity.name.type.id.enum-items.wit"
+   ],
+   [
+    13,
+    "source.wit meta.interface-item.wit meta.enum-items.wit"
+   ],
+   [
+    14,
+    "source.wit meta.interface-item.wit meta.enum-items.wit punctuation.brackets.curly.begin.wit"
+   ],
+   [
+    15,
+    "source.wit meta.interface-item.wit meta.enum-items.wit meta.whitespace.wit"
+   ],
+   [
+    16,
+    "source.wit meta.interface-item.wit meta.enum-items.wit variable.other.enummember.id.enum-cases.wit"
+   ],
+   [
+    22,
+    "source.wit meta.interface-item.wit meta.enum-items.wit punctuation.comma.wit"
+   ],
+   [
+    23,
+    "source.wit meta.interface-item.wit meta.enum-items.wit meta.whitespace.wit"
+   ],
+   [
+    24,
+    "source.wit meta.interface-item.wit meta.enum-items.wit variable.other.enummember.id.enum-cases.wit"
+   ],
+   [
+    30,
+    "source.wit meta.interface-item.wit meta.enum-items.wit meta.whitespace.wit"
+   ],
+   [
+    31,
+    "source.wit meta.interface-item.wit meta.enum-items.wit punctuation.brackets.curly.end.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.whitespace.wit"
+   ],
+   [
+    4,
+    "source.wit meta.interface-item.wit meta.resource-item.wit keyword.other.resource.wit"
+   ],
+   [
+    12,
+    "source.wit meta.interface-item.wit meta.resource-item.wit"
+   ],
+   [
+    13,
+    "source.wit meta.interface-item.wit meta.resource-item.wit entity.name.type.id.resource.wit"
+   ],
+   [
+    19,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.whitespace.wit"
+   ],
+   [
+    20,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit punctuation.brackets.curly.begin.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.whitespace.wit"
+   ],
+   [
+    8,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit keyword.other.constructor.constructor-type.wit"
+   ],
+   [
+    19,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit meta.param-list.wit punctuation.brackets.round.begin.wit"
+   ],
+   [
+    20,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit meta.param-list.wit meta.named-type-list.wit variable.parameter.id.named-type.wit"
+   ],
+   [
+    25,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit meta.param-list.wit meta.named-type-list.wit keyword.operator.key-value.wit"
+   ],
+   [
+    26,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit meta.param-list.wit meta.named-type-list.wit meta.whitespace.wit"
+   ],
+   [
+    27,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit meta.param-list.wit meta.named-type-list.wit entity.name.type.numeric.wit"
+   ],
+   [
+    30,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit meta.param-list.wit meta.named-type-list.wit punctuation.comma.wit"
+   ],
+   [
+    31,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit meta.param-list.wit meta.whitespace.wit"
+   ],
+   [
+    32,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit meta.param-list.wit meta.named-type-list.wit variable.parameter.id.named-type.wit"
+   ],
+   [
+    38,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit meta.param-list.wit meta.named-type-list.wit keyword.operator.key-value.wit"
+   ],
+   [
+    39,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit meta.param-list.wit meta.named-type-list.wit meta.whitespace.wit"
+   ],
+   [
+    40,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit meta.param-list.wit meta.named-type-list.wit entity.name.type.numeric.wit"
+   ],
+   [
+    43,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit meta.param-list.wit punctuation.brackets.round.end.wit"
+   ],
+   [
+    44,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.constructor-type.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.whitespace.wit"
+   ],
+   [
+    8,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit entity.name.function.id.func-item.wit meta.word.wit"
+   ],
+   [
+    12,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit keyword.operator.key-value.wit"
+   ],
+   [
+    13,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.whitespace.wit"
+   ],
+   [
+    14,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit keyword.other.func.func-type.wit"
+   ],
+   [
+    18,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.param-list.wit punctuation.brackets.round.begin.wit"
+   ],
+   [
+    19,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit variable.parameter.id.named-type.wit"
+   ],
+   [
+    20,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit keyword.operator.key-value.wit"
+   ],
+   [
+    21,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit meta.whitespace.wit"
+   ],
+   [
+    22,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit entity.name.type.id.wit"
+   ],
+   [
+    27,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.param-list.wit punctuation.brackets.round.end.wit"
+   ],
+   [
+    28,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.whitespace.wit"
+   ],
+   [
+    29,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.result-list.wit keyword.operator.arrow.skinny.wit"
+   ],
+   [
+    31,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.result-list.wit meta.whitespace.wit"
+   ],
+   [
+    32,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.result-list.wit meta.result.ty.wit entity.name.type.result.wit"
+   ],
+   [
+    38,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.result-list.wit meta.result.ty.wit punctuation.brackets.angle.begin.wit"
+   ],
+   [
+    39,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.result-list.wit meta.result.ty.wit variable.other.inferred-type.result.wit"
+   ],
+   [
+    40,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.result-list.wit meta.result.ty.wit punctuation.comma.wit"
+   ],
+   [
+    41,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.result-list.wit meta.result.ty.wit meta.whitespace.wit"
+   ],
+   [
+    42,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.result-list.wit meta.result.ty.wit entity.name.type.string.wit"
+   ],
+   [
+    48,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.result-list.wit meta.result.ty.wit punctuation.brackets.angle.end.wit"
+   ],
+   [
+    49,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.func-item.wit meta.function.wit meta.result-list.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit meta.whitespace.wit"
+   ],
+   [
+    4,
+    "source.wit meta.interface-item.wit meta.resource-item.wit meta.resource-methods.wit punctuation.brackets.curly.end.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit meta.whitespace.wit"
+   ],
+   [
+    4,
+    "source.wit meta.interface-item.wit meta.func-item.wit entity.name.function.id.func-item.wit meta.word.wit"
+   ],
+   [
+    12,
+    "source.wit meta.interface-item.wit meta.func-item.wit keyword.operator.key-value.wit"
+   ],
+   [
+    13,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.whitespace.wit"
+   ],
+   [
+    14,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit keyword.other.func.func-type.wit"
+   ],
+   [
+    18,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.param-list.wit punctuation.brackets.round.begin.wit"
+   ],
+   [
+    19,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit variable.parameter.id.named-type.wit"
+   ],
+   [
+    20,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit keyword.operator.key-value.wit"
+   ],
+   [
+    21,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit meta.whitespace.wit"
+   ],
+   [
+    22,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit entity.name.type.id.wit"
+   ],
+   [
+    27,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit punctuation.comma.wit"
+   ],
+   [
+    28,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.whitespace.wit"
+   ],
+   [
+    29,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit variable.parameter.id.named-type.wit"
+   ],
+   [
+    30,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit keyword.operator.key-value.wit"
+   ],
+   [
+    31,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit meta.whitespace.wit"
+   ],
+   [
+    32,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit entity.name.type.id.wit"
+   ],
+   [
+    37,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.param-list.wit punctuation.brackets.round.end.wit"
+   ],
+   [
+    38,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.whitespace.wit"
+   ],
+   [
+    39,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.result-list.wit keyword.operator.arrow.skinny.wit"
+   ],
+   [
+    41,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.result-list.wit meta.whitespace.wit"
+   ],
+   [
+    42,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.result-list.wit entity.name.type.id.wit"
+   ],
+   [
+    45,
+    "source.wit meta.interface-item.wit meta.func-item.wit meta.function.wit meta.result-list.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.interface-item.wit punctuation.brackets.curly.end.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.world-item.wit keyword.declaration.world.world-item.wit storage.type.wit"
+   ],
+   [
+    5,
+    "source.wit meta.world-item.wit"
+   ],
+   [
+    6,
+    "source.wit meta.world-item.wit entity.name.type.id.world-item.wit"
+   ],
+   [
+    11,
+    "source.wit meta.world-item.wit"
+   ],
+   [
+    12,
+    "source.wit meta.world-item.wit punctuation.brackets.curly.begin.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.world-item.wit meta.whitespace.wit"
+   ],
+   [
+    4,
+    "source.wit meta.world-item.wit meta.import-item.wit keyword.control.import.import-item.wit"
+   ],
+   [
+    10,
+    "source.wit meta.world-item.wit meta.import-item.wit"
+   ],
+   [
+    11,
+    "source.wit meta.world-item.wit meta.import-item.wit meta.id.import-item.wit variable.other.id.import-item.wit"
+   ],
+   [
+    17,
+    "source.wit meta.world-item.wit meta.import-item.wit meta.id.import-item.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.world-item.wit meta.whitespace.wit"
+   ],
+   [
+    4,
+    "source.wit meta.world-item.wit meta.export-item.wit keyword.control.export.export-item.wit"
+   ],
+   [
+    10,
+    "source.wit meta.world-item.wit meta.export-item.wit"
+   ],
+   [
+    11,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.id.export-item.wit variable.other.constant.id.export-item.wit"
+   ],
+   [
+    14,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.id.export-item.wit"
+   ],
+   [
+    15,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.whitespace.wit"
+   ],
+   [
+    16,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit keyword.other.func.func-type.wit"
+   ],
+   [
+    20,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.param-list.wit punctuation.brackets.round.begin.wit"
+   ],
+   [
+    21,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit variable.parameter.id.named-type.wit"
+   ],
+   [
+    25,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit keyword.operator.key-value.wit"
+   ],
+   [
+    26,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit meta.whitespace.wit"
+   ],
+   [
+    27,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit meta.list.ty.wit entity.name.type.list.wit"
+   ],
+   [
+    31,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit meta.list.ty.wit punctuation.brackets.angle.begin.wit"
+   ],
+   [
+    32,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit meta.list.ty.wit entity.name.type.string.wit"
+   ],
+   [
+    38,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.param-list.wit meta.named-type-list.wit meta.list.ty.wit punctuation.brackets.angle.end.wit"
+   ],
+   [
+    39,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.param-list.wit punctuation.brackets.round.end.wit"
+   ],
+   [
+    40,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.whitespace.wit"
+   ],
+   [
+    41,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.result-list.wit keyword.operator.arrow.skinny.wit"
+   ],
+   [
+    43,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.result-list.wit meta.whitespace.wit"
+   ],
+   [
+    44,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.result-list.wit meta.option.ty.wit entity.name.type.option.wit"
+   ],
+   [
+    50,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.result-list.wit meta.option.ty.wit punctuation.brackets.angle.begin.wit"
+   ],
+   [
+    51,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.result-list.wit meta.option.ty.wit entity.name.type.numeric.wit"
+   ],
+   [
+    54,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.result-list.wit meta.option.ty.wit punctuation.brackets.angle.end.wit"
+   ],
+   [
+    55,
+    "source.wit meta.world-item.wit meta.export-item.wit meta.function.wit meta.result-list.wit"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.wit meta.world-item.wit punctuation.brackets.curly.end.wit"
+   ]
+  ]
+ ]
+}

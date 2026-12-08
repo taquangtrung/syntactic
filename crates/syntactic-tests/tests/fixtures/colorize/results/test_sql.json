@@ -1,0 +1,142 @@
+[
+{
+"c": "CREATE",
+"t": "source.sql meta.create.sql keyword.other.create.sql"
+},
+{
+"c": " ",
+"t": "source.sql meta.create.sql"
+},
+{
+"c": "VIEW",
+"t": "source.sql meta.create.sql keyword.other.sql"
+},
+{
+"c": " ",
+"t": "source.sql meta.create.sql"
+},
+{
+"c": "METRIC_STATS",
+"t": "source.sql meta.create.sql entity.name.function.sql"
+},
+{
+"c": " (ID, ",
+"t": "source.sql"
+},
+{
+"c": "MONTH",
+"t": "source.sql keyword.other.sql"
+},
+{
+"c": ", TEMP_C, RAIN_C) ",
+"t": "source.sql"
+},
+{
+"c": "AS",
+"t": "source.sql keyword.other.alias.sql"
+},
+{
+"c": "SELECT",
+"t": "source.sql keyword.other.DML.sql"
+},
+{
+"c": " ID,",
+"t": "source.sql"
+},
+{
+"c": "MONTH",
+"t": "source.sql keyword.other.sql"
+},
+{
+"c": ",",
+"t": "source.sql"
+},
+{
+"c": "(TEMP_F ",
+"t": "source.sql"
+},
+{
+"c": "-",
+"t": "source.sql keyword.operator.math.sql"
+},
+{
+"c": " ",
+"t": "source.sql"
+},
+{
+"c": "32",
+"t": "source.sql constant.numeric.sql"
+},
+{
+"c": ") ",
+"t": "source.sql"
+},
+{
+"c": "*",
+"t": "source.sql keyword.operator.star.sql"
+},
+{
+"c": " ",
+"t": "source.sql"
+},
+{
+"c": "5",
+"t": "source.sql constant.numeric.sql"
+},
+{
+"c": " ",
+"t": "source.sql"
+},
+{
+"c": "/",
+"t": "source.sql keyword.operator.math.sql"
+},
+{
+"c": "9",
+"t": "source.sql constant.numeric.sql"
+},
+{
+"c": ",",
+"t": "source.sql"
+},
+{
+"c": "RAIN_I ",
+"t": "source.sql"
+},
+{
+"c": "*",
+"t": "source.sql keyword.operator.star.sql"
+},
+{
+"c": " ",
+"t": "source.sql"
+},
+{
+"c": "0",
+"t": "source.sql constant.numeric.sql"
+},
+{
+"c": ".",
+"t": "source.sql"
+},
+{
+"c": "3937",
+"t": "source.sql constant.numeric.sql"
+},
+{
+"c": "FROM",
+"t": "source.sql keyword.other.DML.sql"
+},
+{
+"c": " ",
+"t": "source.sql"
+},
+{
+"c": "STATS",
+"t": "source.sql keyword.other.sql"
+},
+{
+"c": ";",
+"t": "source.sql"
+}
+]

@@ -1,0 +1,922 @@
+[
+{
+"c": "using",
+"t": "source.cs keyword.other.directive.using.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "System",
+"t": "source.cs entity.name.type.namespace.cs"
+},
+{
+"c": ";",
+"t": "source.cs punctuation.terminator.statement.cs"
+},
+{
+"c": "namespace",
+"t": "source.cs storage.type.namespace.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "SampleNamespace",
+"t": "source.cs entity.name.type.namespace.cs"
+},
+{
+"c": "{",
+"t": "source.cs punctuation.curlybrace.open.cs"
+},
+{
+"c": "    ",
+"t": "source.cs"
+},
+{
+"c": "class",
+"t": "source.cs storage.type.class.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "TestClass",
+"t": "source.cs entity.name.type.class.cs"
+},
+{
+"c": "    ",
+"t": "source.cs"
+},
+{
+"c": "{",
+"t": "source.cs punctuation.curlybrace.open.cs"
+},
+{
+"c": "        ",
+"t": "source.cs"
+},
+{
+"c": "static",
+"t": "source.cs storage.modifier.static.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "void",
+"t": "source.cs keyword.type.void.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "Main",
+"t": "source.cs entity.name.function.cs"
+},
+{
+"c": "(",
+"t": "source.cs punctuation.parenthesis.open.cs"
+},
+{
+"c": "string",
+"t": "source.cs keyword.type.string.cs"
+},
+{
+"c": "[",
+"t": "source.cs punctuation.squarebracket.open.cs"
+},
+{
+"c": "]",
+"t": "source.cs punctuation.squarebracket.close.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "args",
+"t": "source.cs entity.name.variable.parameter.cs"
+},
+{
+"c": ")",
+"t": "source.cs punctuation.parenthesis.close.cs"
+},
+{
+"c": "        ",
+"t": "source.cs"
+},
+{
+"c": "{",
+"t": "source.cs punctuation.curlybrace.open.cs"
+},
+{
+"c": "\t\t\t",
+"t": "source.cs"
+},
+{
+"c": "if",
+"t": "source.cs keyword.control.conditional.if.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "(",
+"t": "source.cs punctuation.parenthesis.open.cs"
+},
+{
+"c": "currentTab",
+"t": "source.cs variable.other.readwrite.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "<",
+"t": "source.cs keyword.operator.relational.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "lastTab",
+"t": "source.cs variable.other.readwrite.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "&&",
+"t": "source.cs keyword.operator.logical.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "setTabWithoutUpdate",
+"t": "source.cs entity.name.function.cs"
+},
+{
+"c": "(",
+"t": "source.cs punctuation.parenthesis.open.cs"
+},
+{
+"c": "currentTab",
+"t": "source.cs variable.other.readwrite.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "+",
+"t": "source.cs keyword.operator.arithmetic.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "1",
+"t": "source.cs constant.numeric.decimal.cs"
+},
+{
+"c": "))",
+"t": "source.cs punctuation.parenthesis.close.cs"
+},
+{
+"c": "            ",
+"t": "source.cs"
+},
+{
+"c": "{",
+"t": "source.cs punctuation.curlybrace.open.cs"
+},
+{
+"c": "                ",
+"t": "source.cs"
+},
+{
+"c": "System",
+"t": "source.cs variable.other.object.cs"
+},
+{
+"c": ".",
+"t": "source.cs punctuation.accessor.cs"
+},
+{
+"c": "Console",
+"t": "source.cs variable.other.object.property.cs"
+},
+{
+"c": ".",
+"t": "source.cs punctuation.accessor.cs"
+},
+{
+"c": "WriteLine",
+"t": "source.cs entity.name.function.cs"
+},
+{
+"c": "(",
+"t": "source.cs punctuation.parenthesis.open.cs"
+},
+{
+"c": "\"",
+"t": "source.cs string.quoted.double.cs punctuation.definition.string.begin.cs"
+},
+{
+"c": "Tests #195098",
+"t": "source.cs string.quoted.double.cs"
+},
+{
+"c": "\"",
+"t": "source.cs string.quoted.double.cs punctuation.definition.string.end.cs"
+},
+{
+"c": ")",
+"t": "source.cs punctuation.parenthesis.close.cs"
+},
+{
+"c": ";",
+"t": "source.cs punctuation.terminator.statement.cs"
+},
+{
+"c": "            ",
+"t": "source.cs"
+},
+{
+"c": "}",
+"t": "source.cs punctuation.curlybrace.close.cs"
+},
+{
+"c": "            ",
+"t": "source.cs"
+},
+{
+"c": "int",
+"t": "source.cs keyword.type.int.cs"
+},
+{
+"c": "[",
+"t": "source.cs punctuation.squarebracket.open.cs"
+},
+{
+"c": "]",
+"t": "source.cs punctuation.squarebracket.close.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "radii",
+"t": "source.cs entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "=",
+"t": "source.cs keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "{",
+"t": "source.cs punctuation.curlybrace.open.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "15",
+"t": "source.cs constant.numeric.decimal.cs"
+},
+{
+"c": ",",
+"t": "source.cs punctuation.separator.comma.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "32",
+"t": "source.cs constant.numeric.decimal.cs"
+},
+{
+"c": ",",
+"t": "source.cs punctuation.separator.comma.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "108",
+"t": "source.cs constant.numeric.decimal.cs"
+},
+{
+"c": ",",
+"t": "source.cs punctuation.separator.comma.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "74",
+"t": "source.cs constant.numeric.decimal.cs"
+},
+{
+"c": ",",
+"t": "source.cs punctuation.separator.comma.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "9",
+"t": "source.cs constant.numeric.decimal.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "}",
+"t": "source.cs punctuation.curlybrace.close.cs"
+},
+{
+"c": ";",
+"t": "source.cs punctuation.terminator.statement.cs"
+},
+{
+"c": "            ",
+"t": "source.cs"
+},
+{
+"c": "const",
+"t": "source.cs storage.modifier.const.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "double",
+"t": "source.cs keyword.type.double.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "pi",
+"t": "source.cs entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "=",
+"t": "source.cs keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "3",
+"t": "source.cs constant.numeric.decimal.cs"
+},
+{
+"c": ".",
+"t": "source.cs constant.numeric.other.separator.decimals.cs"
+},
+{
+"c": "14159",
+"t": "source.cs constant.numeric.decimal.cs"
+},
+{
+"c": ";",
+"t": "source.cs punctuation.terminator.statement.cs"
+},
+{
+"c": "            ",
+"t": "source.cs"
+},
+{
+"c": "foreach",
+"t": "source.cs keyword.control.loop.foreach.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "(",
+"t": "source.cs punctuation.parenthesis.open.cs"
+},
+{
+"c": "int",
+"t": "source.cs keyword.type.int.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "radius",
+"t": "source.cs entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "in",
+"t": "source.cs keyword.control.loop.in.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "radii",
+"t": "source.cs variable.other.readwrite.cs"
+},
+{
+"c": ")",
+"t": "source.cs punctuation.parenthesis.close.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "{",
+"t": "source.cs punctuation.curlybrace.open.cs"
+},
+{
+"c": "                ",
+"t": "source.cs"
+},
+{
+"c": "double",
+"t": "source.cs keyword.type.double.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "circumference",
+"t": "source.cs entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "=",
+"t": "source.cs keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "pi",
+"t": "source.cs variable.other.readwrite.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "*",
+"t": "source.cs keyword.operator.arithmetic.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "(",
+"t": "source.cs punctuation.parenthesis.open.cs"
+},
+{
+"c": "2",
+"t": "source.cs constant.numeric.decimal.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "*",
+"t": "source.cs keyword.operator.arithmetic.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "radius",
+"t": "source.cs variable.other.readwrite.cs"
+},
+{
+"c": ")",
+"t": "source.cs punctuation.parenthesis.close.cs"
+},
+{
+"c": ";",
+"t": "source.cs punctuation.terminator.statement.cs"
+},
+{
+"c": "                ",
+"t": "source.cs comment.line.double-slash.cs punctuation.whitespace.comment.leading.cs"
+},
+{
+"c": "//",
+"t": "source.cs comment.line.double-slash.cs punctuation.definition.comment.cs"
+},
+{
+"c": " Display the number of command line arguments:",
+"t": "source.cs comment.line.double-slash.cs"
+},
+{
+"c": "                ",
+"t": "source.cs"
+},
+{
+"c": "System",
+"t": "source.cs variable.other.object.cs"
+},
+{
+"c": ".",
+"t": "source.cs punctuation.accessor.cs"
+},
+{
+"c": "Console",
+"t": "source.cs variable.other.object.property.cs"
+},
+{
+"c": ".",
+"t": "source.cs punctuation.accessor.cs"
+},
+{
+"c": "WriteLine",
+"t": "source.cs entity.name.function.cs"
+},
+{
+"c": "(",
+"t": "source.cs punctuation.parenthesis.open.cs"
+},
+{
+"c": "\"",
+"t": "source.cs string.quoted.double.cs punctuation.definition.string.begin.cs"
+},
+{
+"c": "Circumference = {0:N2}",
+"t": "source.cs string.quoted.double.cs"
+},
+{
+"c": "\"",
+"t": "source.cs string.quoted.double.cs punctuation.definition.string.end.cs"
+},
+{
+"c": ",",
+"t": "source.cs punctuation.separator.comma.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "circumference",
+"t": "source.cs variable.other.readwrite.cs"
+},
+{
+"c": ")",
+"t": "source.cs punctuation.parenthesis.close.cs"
+},
+{
+"c": ";",
+"t": "source.cs punctuation.terminator.statement.cs"
+},
+{
+"c": "            ",
+"t": "source.cs"
+},
+{
+"c": "}",
+"t": "source.cs punctuation.curlybrace.close.cs"
+},
+{
+"c": "        ",
+"t": "source.cs"
+},
+{
+"c": "}",
+"t": "source.cs punctuation.curlybrace.close.cs"
+},
+{
+"c": "        ",
+"t": "source.cs"
+},
+{
+"c": "public",
+"t": "source.cs storage.modifier.public.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "void",
+"t": "source.cs keyword.type.void.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "TestMethod",
+"t": "source.cs entity.name.function.cs"
+},
+{
+"c": "(",
+"t": "source.cs punctuation.parenthesis.open.cs"
+},
+{
+"c": ")",
+"t": "source.cs punctuation.parenthesis.close.cs"
+},
+{
+"c": "        ",
+"t": "source.cs"
+},
+{
+"c": "{",
+"t": "source.cs punctuation.curlybrace.open.cs"
+},
+{
+"c": "            ",
+"t": "source.cs"
+},
+{
+"c": "ListField",
+"t": "source.cs variable.other.readwrite.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "=",
+"t": "source.cs keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "new",
+"t": "source.cs keyword.operator.expression.new.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "List",
+"t": "source.cs entity.name.type.cs"
+},
+{
+"c": "<",
+"t": "source.cs punctuation.definition.typeparameters.begin.cs"
+},
+{
+"c": "int",
+"t": "source.cs keyword.type.int.cs"
+},
+{
+"c": ">",
+"t": "source.cs punctuation.definition.typeparameters.end.cs"
+},
+{
+"c": "(",
+"t": "source.cs punctuation.parenthesis.open.cs"
+},
+{
+"c": ")",
+"t": "source.cs punctuation.parenthesis.close.cs"
+},
+{
+"c": ";",
+"t": "source.cs punctuation.terminator.statement.cs"
+},
+{
+"c": "            ",
+"t": "source.cs"
+},
+{
+"c": "List",
+"t": "source.cs entity.name.type.cs"
+},
+{
+"c": "<",
+"t": "source.cs punctuation.definition.typeparameters.begin.cs"
+},
+{
+"c": "int",
+"t": "source.cs keyword.type.int.cs"
+},
+{
+"c": ">",
+"t": "source.cs punctuation.definition.typeparameters.end.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "localVar",
+"t": "source.cs entity.name.variable.local.cs"
+},
+{
+"c": ";",
+"t": "source.cs punctuation.terminator.statement.cs"
+},
+{
+"c": "            ",
+"t": "source.cs"
+},
+{
+"c": "localVar",
+"t": "source.cs variable.other.readwrite.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "=",
+"t": "source.cs keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "new",
+"t": "source.cs keyword.operator.expression.new.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "List",
+"t": "source.cs entity.name.type.cs"
+},
+{
+"c": "<",
+"t": "source.cs punctuation.definition.typeparameters.begin.cs"
+},
+{
+"c": "int",
+"t": "source.cs keyword.type.int.cs"
+},
+{
+"c": ">",
+"t": "source.cs punctuation.definition.typeparameters.end.cs"
+},
+{
+"c": "(",
+"t": "source.cs punctuation.parenthesis.open.cs"
+},
+{
+"c": ")",
+"t": "source.cs punctuation.parenthesis.close.cs"
+},
+{
+"c": ";",
+"t": "source.cs punctuation.terminator.statement.cs"
+},
+{
+"c": "            ",
+"t": "source.cs"
+},
+{
+"c": "List",
+"t": "source.cs entity.name.type.cs"
+},
+{
+"c": "<",
+"t": "source.cs punctuation.definition.typeparameters.begin.cs"
+},
+{
+"c": "int",
+"t": "source.cs keyword.type.int.cs"
+},
+{
+"c": ">",
+"t": "source.cs punctuation.definition.typeparameters.end.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "localVar2",
+"t": "source.cs entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "=",
+"t": "source.cs keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "new",
+"t": "source.cs keyword.operator.expression.new.cs"
+},
+{
+"c": " ",
+"t": "source.cs"
+},
+{
+"c": "List",
+"t": "source.cs entity.name.type.cs"
+},
+{
+"c": "<",
+"t": "source.cs punctuation.definition.typeparameters.begin.cs"
+},
+{
+"c": "int",
+"t": "source.cs keyword.type.int.cs"
+},
+{
+"c": ">",
+"t": "source.cs punctuation.definition.typeparameters.end.cs"
+},
+{
+"c": "(",
+"t": "source.cs punctuation.parenthesis.open.cs"
+},
+{
+"c": ")",
+"t": "source.cs punctuation.parenthesis.close.cs"
+},
+{
+"c": ";",
+"t": "source.cs punctuation.terminator.statement.cs"
+},
+{
+"c": "        ",
+"t": "source.cs"
+},
+{
+"c": "}",
+"t": "source.cs punctuation.curlybrace.close.cs"
+},
+{
+"c": "    ",
+"t": "source.cs"
+},
+{
+"c": "}",
+"t": "source.cs punctuation.curlybrace.close.cs"
+},
+{
+"c": "}",
+"t": "source.cs punctuation.curlybrace.close.cs"
+}
+]

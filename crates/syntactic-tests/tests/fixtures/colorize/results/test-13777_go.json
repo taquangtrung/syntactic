@@ -1,0 +1,54 @@
+[
+{
+"c": "var",
+"t": "source.go keyword.var.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "e",
+"t": "source.go variable.other.assignment.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "[",
+"t": "source.go punctuation.definition.begin.bracket.square.go"
+},
+{
+"c": "]",
+"t": "source.go punctuation.definition.end.bracket.square.go"
+},
+{
+"c": "[",
+"t": "source.go punctuation.definition.begin.bracket.square.go"
+},
+{
+"c": "]",
+"t": "source.go punctuation.definition.end.bracket.square.go"
+},
+{
+"c": "*",
+"t": "source.go keyword.operator.address.go"
+},
+{
+"c": "aType",
+"t": "source.go entity.name.type.go"
+},
+{
+"c": " ",
+"t": "source.go"
+},
+{
+"c": "//",
+"t": "source.go comment.line.double-slash.go punctuation.definition.comment.go"
+},
+{
+"c": " ( comments after var are now green )",
+"t": "source.go comment.line.double-slash.go"
+}
+]

@@ -1,0 +1,210 @@
+[
+{
+"c": "Shader",
+"t": "source.shaderlab storage.type.structure.shaderlab"
+},
+{
+"c": " ",
+"t": "source.shaderlab"
+},
+{
+"c": "\"Example/Diffuse Simple\"",
+"t": "source.shaderlab string.quoted.double.shaderlab"
+},
+{
+"c": " {",
+"t": "source.shaderlab"
+},
+{
+"c": "    ",
+"t": "source.shaderlab"
+},
+{
+"c": "SubShader",
+"t": "source.shaderlab storage.type.structure.shaderlab"
+},
+{
+"c": " {",
+"t": "source.shaderlab"
+},
+{
+"c": "      ",
+"t": "source.shaderlab"
+},
+{
+"c": "Tags",
+"t": "source.shaderlab support.type.propertyname.shaderlab"
+},
+{
+"c": " { ",
+"t": "source.shaderlab"
+},
+{
+"c": "\"RenderType\"",
+"t": "source.shaderlab string.quoted.double.shaderlab"
+},
+{
+"c": " = ",
+"t": "source.shaderlab"
+},
+{
+"c": "\"Opaque\"",
+"t": "source.shaderlab string.quoted.double.shaderlab"
+},
+{
+"c": " }",
+"t": "source.shaderlab"
+},
+{
+"c": "      ",
+"t": "source.shaderlab"
+},
+{
+"c": "CGPROGRAM",
+"t": "source.shaderlab meta.cgblock keyword.other"
+},
+{
+"c": "      #pragma",
+"t": "source.shaderlab meta.cgblock keyword.preprocessor.hlsl"
+},
+{
+"c": " surface surf Lambert",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "      ",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "struct",
+"t": "source.shaderlab meta.cgblock storage.type.structured.hlsl"
+},
+{
+"c": " ",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "Input",
+"t": "source.shaderlab meta.cgblock support.class.surface.shaderlab"
+},
+{
+"c": " {",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "          ",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "float4",
+"t": "source.shaderlab meta.cgblock storage.type.basic.hlsl"
+},
+{
+"c": " color : ",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "COLOR",
+"t": "source.shaderlab meta.cgblock support.variable.semantic.hlsl"
+},
+{
+"c": ";",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "      };",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "      ",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "void",
+"t": "source.shaderlab meta.cgblock storage.type.basic.hlsl"
+},
+{
+"c": " ",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "surf",
+"t": "source.shaderlab meta.cgblock support.function.hlsl"
+},
+{
+"c": " (",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "Input",
+"t": "source.shaderlab meta.cgblock support.class.surface.shaderlab"
+},
+{
+"c": " IN, ",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "inout",
+"t": "source.shaderlab meta.cgblock storage.modifier.hlsl"
+},
+{
+"c": " ",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "SurfaceOutput",
+"t": "source.shaderlab meta.cgblock support.class.surface.shaderlab"
+},
+{
+"c": " o) {",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "          o.Albedo = ",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "1",
+"t": "source.shaderlab meta.cgblock constant.numeric.decimal.hlsl"
+},
+{
+"c": ";",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "      }",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "      ",
+"t": "source.shaderlab meta.cgblock"
+},
+{
+"c": "ENDCG",
+"t": "source.shaderlab meta.cgblock keyword.other"
+},
+{
+"c": "    }",
+"t": "source.shaderlab"
+},
+{
+"c": "    ",
+"t": "source.shaderlab"
+},
+{
+"c": "Fallback",
+"t": "source.shaderlab support.type.propertyname.shaderlab"
+},
+{
+"c": " ",
+"t": "source.shaderlab"
+},
+{
+"c": "\"Diffuse\"",
+"t": "source.shaderlab string.quoted.double.shaderlab"
+},
+{
+"c": "  }",
+"t": "source.shaderlab"
+}
+]

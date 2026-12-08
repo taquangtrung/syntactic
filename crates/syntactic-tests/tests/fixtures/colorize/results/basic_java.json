@@ -1,0 +1,842 @@
+[
+{
+"c": "package",
+"t": "source.java meta.package.java keyword.other.package.java"
+},
+{
+"c": " ",
+"t": "source.java meta.package.java"
+},
+{
+"c": "foo",
+"t": "source.java meta.package.java storage.modifier.package.java"
+},
+{
+"c": ";",
+"t": "source.java meta.package.java punctuation.terminator.java"
+},
+{
+"c": "import",
+"t": "source.java meta.import.java keyword.other.import.java"
+},
+{
+"c": " ",
+"t": "source.java meta.import.java"
+},
+{
+"c": "org",
+"t": "source.java meta.import.java storage.modifier.import.java"
+},
+{
+"c": ".",
+"t": "source.java meta.import.java storage.modifier.import.java punctuation.separator.java"
+},
+{
+"c": "junit",
+"t": "source.java meta.import.java storage.modifier.import.java"
+},
+{
+"c": ".",
+"t": "source.java meta.import.java storage.modifier.import.java punctuation.separator.java"
+},
+{
+"c": "Test",
+"t": "source.java meta.import.java storage.modifier.import.java"
+},
+{
+"c": ";",
+"t": "source.java meta.import.java punctuation.terminator.java"
+},
+{
+"c": "import",
+"t": "source.java meta.import.java keyword.other.import.java"
+},
+{
+"c": " ",
+"t": "source.java meta.import.java"
+},
+{
+"c": "org",
+"t": "source.java meta.import.java storage.modifier.import.java"
+},
+{
+"c": ".",
+"t": "source.java meta.import.java storage.modifier.import.java punctuation.separator.java"
+},
+{
+"c": "junit",
+"t": "source.java meta.import.java storage.modifier.import.java"
+},
+{
+"c": ".",
+"t": "source.java meta.import.java storage.modifier.import.java punctuation.separator.java"
+},
+{
+"c": "runners",
+"t": "source.java meta.import.java storage.modifier.import.java"
+},
+{
+"c": ".",
+"t": "source.java meta.import.java storage.modifier.import.java punctuation.separator.java"
+},
+{
+"c": "*",
+"t": "source.java meta.import.java storage.modifier.import.java variable.language.wildcard.java"
+},
+{
+"c": ";",
+"t": "source.java meta.import.java punctuation.terminator.java"
+},
+{
+"c": "/*",
+"t": "source.java comment.block.java punctuation.definition.comment.java"
+},
+{
+"c": " * Multi line comment",
+"t": "source.java comment.block.java"
+},
+{
+"c": " ",
+"t": "source.java comment.block.java"
+},
+{
+"c": "*/",
+"t": "source.java comment.block.java punctuation.definition.comment.java"
+},
+{
+"c": "public",
+"t": "source.java meta.class.java storage.modifier.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java"
+},
+{
+"c": "class",
+"t": "source.java meta.class.java meta.class.identifier.java storage.modifier.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.identifier.java"
+},
+{
+"c": "TestClass",
+"t": "source.java meta.class.java meta.class.identifier.java entity.name.type.class.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java"
+},
+{
+"c": "{",
+"t": "source.java meta.class.java punctuation.section.class.begin.bracket.curly.java"
+},
+{
+"c": "\t",
+"t": "source.java meta.class.java meta.class.body.java"
+},
+{
+"c": "private",
+"t": "source.java meta.class.java meta.class.body.java storage.modifier.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java"
+},
+{
+"c": "String",
+"t": "source.java meta.class.java meta.class.body.java meta.definition.variable.java storage.type.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.definition.variable.java"
+},
+{
+"c": "aString",
+"t": "source.java meta.class.java meta.class.body.java meta.definition.variable.java variable.other.definition.java"
+},
+{
+"c": ";",
+"t": "source.java meta.class.java meta.class.body.java punctuation.terminator.java"
+},
+{
+"c": "\t",
+"t": "source.java meta.class.java meta.class.body.java comment.block.javadoc.java"
+},
+{
+"c": "/**",
+"t": "source.java meta.class.java meta.class.body.java comment.block.javadoc.java punctuation.definition.comment.java"
+},
+{
+"c": "\t * <p>Note:</p> Hello",
+"t": "source.java meta.class.java meta.class.body.java comment.block.javadoc.java"
+},
+{
+"c": "\t * ",
+"t": "source.java meta.class.java meta.class.body.java comment.block.javadoc.java"
+},
+{
+"c": "@param",
+"t": "source.java meta.class.java meta.class.body.java comment.block.javadoc.java keyword.other.documentation.javadoc.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java comment.block.javadoc.java"
+},
+{
+"c": "args",
+"t": "source.java meta.class.java meta.class.body.java comment.block.javadoc.java variable.parameter.java"
+},
+{
+"c": "\t ",
+"t": "source.java meta.class.java meta.class.body.java comment.block.javadoc.java"
+},
+{
+"c": "*/",
+"t": "source.java meta.class.java meta.class.body.java comment.block.javadoc.java punctuation.definition.comment.java"
+},
+{
+"c": "\t",
+"t": "source.java meta.class.java meta.class.body.java"
+},
+{
+"c": "public",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java storage.modifier.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java"
+},
+{
+"c": "void",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.return-type.java storage.type.primitive.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java"
+},
+{
+"c": "doSomething",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java entity.name.function.java"
+},
+{
+"c": "(",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java punctuation.definition.parameters.begin.bracket.round.java"
+},
+{
+"c": "int",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java storage.type.primitive.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java"
+},
+{
+"c": "a",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java variable.parameter.java"
+},
+{
+"c": ")",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java punctuation.definition.parameters.end.bracket.round.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java"
+},
+{
+"c": "{",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java punctuation.section.method.begin.bracket.curly.java"
+},
+{
+"c": "\t\t",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "double",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java storage.type.primitive.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+},
+{
+"c": "b",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java variable.other.definition.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+},
+{
+"c": "=",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.operator.assignment.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "0.0",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java constant.numeric.decimal.java"
+},
+{
+"c": ";",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+},
+{
+"c": "\t\t",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "double",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java storage.type.primitive.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+},
+{
+"c": "c",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java variable.other.definition.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+},
+{
+"c": "=",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.operator.assignment.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "10e3",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java constant.numeric.decimal.java"
+},
+{
+"c": ";",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+},
+{
+"c": "\t\t",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "long",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java storage.type.primitive.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+},
+{
+"c": "l",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java variable.other.definition.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+},
+{
+"c": "=",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.operator.assignment.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "134l",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java constant.numeric.decimal.java"
+},
+{
+"c": ";",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+},
+{
+"c": "\t",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "}",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java punctuation.section.method.end.bracket.curly.java"
+},
+{
+"c": "\t",
+"t": "source.java meta.class.java meta.class.body.java"
+},
+{
+"c": "/*",
+"t": "source.java meta.class.java meta.class.body.java comment.block.java punctuation.definition.comment.java"
+},
+{
+"c": "\t * multiline comment",
+"t": "source.java meta.class.java meta.class.body.java comment.block.java"
+},
+{
+"c": "\t ",
+"t": "source.java meta.class.java meta.class.body.java comment.block.java"
+},
+{
+"c": "*/",
+"t": "source.java meta.class.java meta.class.body.java comment.block.java punctuation.definition.comment.java"
+},
+{
+"c": "\t",
+"t": "source.java meta.class.java meta.class.body.java"
+},
+{
+"c": "@",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java punctuation.definition.annotation.java"
+},
+{
+"c": "SuppressWarnings",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java storage.type.annotation.java"
+},
+{
+"c": "(",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java punctuation.definition.annotation-arguments.begin.bracket.round.java"
+},
+{
+"c": "value",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java constant.other.key.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java"
+},
+{
+"c": "=",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java keyword.operator.assignment.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java"
+},
+{
+"c": "\"",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java string.quoted.double.java punctuation.definition.string.begin.java"
+},
+{
+"c": "aString",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java string.quoted.double.java"
+},
+{
+"c": "\"",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java string.quoted.double.java punctuation.definition.string.end.java"
+},
+{
+"c": ")",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java punctuation.definition.annotation-arguments.end.bracket.round.java"
+},
+{
+"c": "\t",
+"t": "source.java meta.class.java meta.class.body.java"
+},
+{
+"c": "private",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java storage.modifier.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java"
+},
+{
+"c": "long",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.return-type.java storage.type.primitive.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java"
+},
+{
+"c": "privateMethod",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java entity.name.function.java"
+},
+{
+"c": "(",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java punctuation.definition.parameters.begin.bracket.round.java"
+},
+{
+"c": "long",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java storage.type.primitive.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java"
+},
+{
+"c": "b",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java variable.parameter.java"
+},
+{
+"c": ")",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java punctuation.definition.parameters.end.bracket.round.java"
+},
+{
+"c": "{",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java punctuation.section.method.begin.bracket.curly.java"
+},
+{
+"c": "\t\t",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "for",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.control.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "(",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.bracket.round.java"
+},
+{
+"c": "int",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java storage.type.primitive.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+},
+{
+"c": "i",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java variable.other.definition.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+},
+{
+"c": "=",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.operator.assignment.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "0",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java constant.numeric.decimal.java"
+},
+{
+"c": ";",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+},
+{
+"c": " i ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "<",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.operator.comparison.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "9",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java constant.numeric.decimal.java"
+},
+{
+"c": ";",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+},
+{
+"c": " i",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "++",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.operator.increment-decrement.java"
+},
+{
+"c": ")",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.bracket.round.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "{",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.section.block.begin.bracket.curly.java"
+},
+{
+"c": "\t\t\t",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "System",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java variable.other.object.java"
+},
+{
+"c": ".",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.separator.period.java"
+},
+{
+"c": "out",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java variable.other.object.property.java"
+},
+{
+"c": ".",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.separator.period.java"
+},
+{
+"c": "println",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java entity.name.function.java"
+},
+{
+"c": "(",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.begin.bracket.round.java"
+},
+{
+"c": "\"",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java string.quoted.double.java punctuation.definition.string.begin.java"
+},
+{
+"c": "Hello",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java string.quoted.double.java"
+},
+{
+"c": "\"",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java string.quoted.double.java punctuation.definition.string.end.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java"
+},
+{
+"c": "+",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java keyword.operator.arithmetic.java"
+},
+{
+"c": " i",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java"
+},
+{
+"c": ")",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.method-call.java punctuation.definition.parameters.end.bracket.round.java"
+},
+{
+"c": ";",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+},
+{
+"c": "\t\t",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "}",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.section.block.end.bracket.curly.java"
+},
+{
+"c": "\t\t",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "return",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.control.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "10",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java constant.numeric.decimal.java"
+},
+{
+"c": ";",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+},
+{
+"c": "\t",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "}",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java punctuation.section.method.end.bracket.curly.java"
+},
+{
+"c": "\t",
+"t": "source.java meta.class.java meta.class.body.java punctuation.whitespace.comment.leading.java"
+},
+{
+"c": "//",
+"t": "source.java meta.class.java meta.class.body.java comment.line.double-slash.java punctuation.definition.comment.java"
+},
+{
+"c": "single line comment",
+"t": "source.java meta.class.java meta.class.body.java comment.line.double-slash.java"
+},
+{
+"c": "\t",
+"t": "source.java meta.class.java meta.class.body.java"
+},
+{
+"c": "@",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java punctuation.definition.annotation.java"
+},
+{
+"c": "Test",
+"t": "source.java meta.class.java meta.class.body.java meta.declaration.annotation.java storage.type.annotation.java"
+},
+{
+"c": "\t",
+"t": "source.java meta.class.java meta.class.body.java"
+},
+{
+"c": "public",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java storage.modifier.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java"
+},
+{
+"c": "void",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.return-type.java storage.type.primitive.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java"
+},
+{
+"c": "someTests",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java entity.name.function.java"
+},
+{
+"c": "(",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java punctuation.definition.parameters.begin.bracket.round.java"
+},
+{
+"c": ")",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.identifier.java punctuation.definition.parameters.end.bracket.round.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java"
+},
+{
+"c": "{",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java punctuation.section.method.begin.bracket.curly.java"
+},
+{
+"c": "\t\t",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "int",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java storage.type.primitive.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+},
+{
+"c": "hex",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java variable.other.definition.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+},
+{
+"c": "=",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.operator.assignment.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "0x5",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java constant.numeric.hex.java"
+},
+{
+"c": ";",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+},
+{
+"c": "\t\t",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "Vector",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java storage.type.java"
+},
+{
+"c": "<",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java punctuation.bracket.angle.java"
+},
+{
+"c": "Number",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java storage.type.generic.java"
+},
+{
+"c": ">",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java punctuation.bracket.angle.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+},
+{
+"c": "v",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java variable.other.definition.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.definition.variable.java"
+},
+{
+"c": "=",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.operator.assignment.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "new",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java keyword.control.new.java"
+},
+{
+"c": " ",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "Vector",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.function-call.java entity.name.function.java"
+},
+{
+"c": "(",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.function-call.java punctuation.definition.parameters.begin.bracket.round.java"
+},
+{
+"c": ")",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java meta.function-call.java punctuation.definition.parameters.end.bracket.round.java"
+},
+{
+"c": ";",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java punctuation.terminator.java"
+},
+{
+"c": "\t",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java meta.method.body.java"
+},
+{
+"c": "}",
+"t": "source.java meta.class.java meta.class.body.java meta.method.java punctuation.section.method.end.bracket.curly.java"
+},
+{
+"c": "}",
+"t": "source.java meta.class.java punctuation.section.class.end.bracket.curly.java"
+}
+]

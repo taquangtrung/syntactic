@@ -1,0 +1,19 @@
+[workspace]
+members = ["crates/*"]
+default-members = ["crates/syntactic"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["Trung Ta <taquangtrungvn@gmail.com>"]
+rust-version = "1.88"
+repository = "https://github.com/taquangtrung/syntactic"
+
+[workspace.lints.rust]
+missing_docs = "deny"
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+todo = "warn"

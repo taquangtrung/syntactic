@@ -1,0 +1,170 @@
+[
+{
+"c": ";",
+"t": "source.ini comment.line.semicolon.ini punctuation.definition.comment.ini"
+},
+{
+"c": " last modified 1 April 2001 by John Doe",
+"t": "source.ini comment.line.semicolon.ini"
+},
+{
+"c": "[",
+"t": "source.ini entity.name.section.group-title.ini punctuation.definition.entity.ini"
+},
+{
+"c": "owner",
+"t": "source.ini entity.name.section.group-title.ini"
+},
+{
+"c": "]",
+"t": "source.ini entity.name.section.group-title.ini punctuation.definition.entity.ini"
+},
+{
+"c": "name",
+"t": "source.ini keyword.other.definition.ini"
+},
+{
+"c": "=",
+"t": "source.ini punctuation.separator.key-value.ini"
+},
+{
+"c": "John Doe",
+"t": "source.ini"
+},
+{
+"c": "organization",
+"t": "source.ini keyword.other.definition.ini"
+},
+{
+"c": "=",
+"t": "source.ini punctuation.separator.key-value.ini"
+},
+{
+"c": "Acme Widgets Inc.",
+"t": "source.ini"
+},
+{
+"c": "[",
+"t": "source.ini entity.name.section.group-title.ini punctuation.definition.entity.ini"
+},
+{
+"c": "database",
+"t": "source.ini entity.name.section.group-title.ini"
+},
+{
+"c": "]",
+"t": "source.ini entity.name.section.group-title.ini punctuation.definition.entity.ini"
+},
+{
+"c": ";",
+"t": "source.ini comment.line.semicolon.ini punctuation.definition.comment.ini"
+},
+{
+"c": " use IP address in case network name resolution is not working",
+"t": "source.ini comment.line.semicolon.ini"
+},
+{
+"c": "server",
+"t": "source.ini keyword.other.definition.ini"
+},
+{
+"c": "=",
+"t": "source.ini punctuation.separator.key-value.ini"
+},
+{
+"c": "192.0.2.62",
+"t": "source.ini"
+},
+{
+"c": "port",
+"t": "source.ini keyword.other.definition.ini"
+},
+{
+"c": "=",
+"t": "source.ini punctuation.separator.key-value.ini"
+},
+{
+"c": "143",
+"t": "source.ini"
+},
+{
+"c": "file",
+"t": "source.ini keyword.other.definition.ini"
+},
+{
+"c": "=",
+"t": "source.ini punctuation.separator.key-value.ini"
+},
+{
+"c": "\"",
+"t": "source.ini string.quoted.double.ini punctuation.definition.string.begin.ini"
+},
+{
+"c": "payroll.dat",
+"t": "source.ini string.quoted.double.ini"
+},
+{
+"c": "\"",
+"t": "source.ini string.quoted.double.ini punctuation.definition.string.end.ini"
+},
+{
+"c": "user",
+"t": "source.ini keyword.other.definition.ini"
+},
+{
+"c": "=",
+"t": "source.ini punctuation.separator.key-value.ini"
+},
+{
+"c": "u",
+"t": "source.ini"
+},
+{
+"c": "#",
+"t": "source.ini comment.line.number-sign.ini punctuation.definition.comment.ini"
+},
+{
+"c": "ser",
+"t": "source.ini comment.line.number-sign.ini"
+},
+{
+"c": "test",
+"t": "source.ini keyword.other.definition.ini"
+},
+{
+"c": "=",
+"t": "source.ini punctuation.separator.key-value.ini"
+},
+{
+"c": "te",
+"t": "source.ini"
+},
+{
+"c": ";",
+"t": "source.ini comment.line.semicolon.ini punctuation.definition.comment.ini"
+},
+{
+"c": "st",
+"t": "source.ini comment.line.semicolon.ini"
+},
+{
+"c": "quote",
+"t": "source.ini keyword.other.definition.ini"
+},
+{
+"c": "=",
+"t": "source.ini punctuation.separator.key-value.ini"
+},
+{
+"c": "qu",
+"t": "source.ini"
+},
+{
+"c": "'",
+"t": "source.ini string.quoted.single.ini punctuation.definition.string.begin.ini"
+},
+{
+"c": "ote",
+"t": "source.ini string.quoted.single.ini"
+}
+]

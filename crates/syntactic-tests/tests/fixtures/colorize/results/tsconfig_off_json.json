@@ -1,0 +1,82 @@
+[
+{
+"c": "{",
+"t": "source.json meta.structure.dictionary.json punctuation.definition.dictionary.begin.json"
+},
+{
+"c": "\t",
+"t": "source.json meta.structure.dictionary.json"
+},
+{
+"c": "\"",
+"t": "source.json meta.structure.dictionary.json string.json support.type.property-name.json punctuation.support.type.property-name.begin.json"
+},
+{
+"c": "compilerOptions",
+"t": "source.json meta.structure.dictionary.json string.json support.type.property-name.json"
+},
+{
+"c": "\"",
+"t": "source.json meta.structure.dictionary.json string.json support.type.property-name.json punctuation.support.type.property-name.end.json"
+},
+{
+"c": ":",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json punctuation.separator.dictionary.key-value.json"
+},
+{
+"c": " ",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json"
+},
+{
+"c": "{",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json punctuation.definition.dictionary.begin.json"
+},
+{
+"c": "\t\t",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json"
+},
+{
+"c": "\"",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json string.json support.type.property-name.json punctuation.support.type.property-name.begin.json"
+},
+{
+"c": "target",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json string.json support.type.property-name.json"
+},
+{
+"c": "\"",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json string.json support.type.property-name.json punctuation.support.type.property-name.end.json"
+},
+{
+"c": ":",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json punctuation.separator.dictionary.key-value.json"
+},
+{
+"c": " ",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json"
+},
+{
+"c": "\"",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json string.quoted.double.json punctuation.definition.string.begin.json"
+},
+{
+"c": "es6",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json string.quoted.double.json"
+},
+{
+"c": "\"",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json string.quoted.double.json punctuation.definition.string.end.json"
+},
+{
+"c": "\t",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json"
+},
+{
+"c": "}",
+"t": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json punctuation.definition.dictionary.end.json"
+},
+{
+"c": "}",
+"t": "source.json meta.structure.dictionary.json punctuation.definition.dictionary.end.json"
+}
+]

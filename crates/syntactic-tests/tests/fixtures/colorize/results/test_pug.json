@@ -1,0 +1,726 @@
+[
+{
+"c": "// h1(name=maintainer.name)",
+"t": "text.pug string.comment.buffered.block.pug"
+},
+{
+"c": "//   | Maintainer:",
+"t": "text.pug string.comment.buffered.block.pug"
+},
+{
+"c": "//   = ' ' + maintainer.name",
+"t": "text.pug string.comment.buffered.block.pug"
+},
+{
+"c": "table",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "  ",
+"t": "text.pug"
+},
+{
+"c": "tr",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "    ",
+"t": "text.pug"
+},
+{
+"c": "td",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "(",
+"t": "text.pug meta.tag.other constant.name.attribute.tag.pug"
+},
+{
+"c": "style",
+"t": "text.pug meta.tag.other entity.other.attribute-name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "'",
+"t": "text.pug meta.tag.other attribute_value string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "width: ",
+"t": "text.pug meta.tag.other attribute_value string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "text.pug meta.tag.other attribute_value string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": "+",
+"t": "text.pug meta.tag.other attribute_value keyword.operator.arithmetic.js"
+},
+{
+"c": "(",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "100",
+"t": "text.pug meta.tag.other attribute_value constant.numeric.decimal.js"
+},
+{
+"c": "/",
+"t": "text.pug meta.tag.other attribute_value keyword.operator.arithmetic.js"
+},
+{
+"c": "2",
+"t": "text.pug meta.tag.other attribute_value constant.numeric.decimal.js"
+},
+{
+"c": ")",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "+",
+"t": "text.pug meta.tag.other attribute_value keyword.operator.arithmetic.js"
+},
+{
+"c": "'",
+"t": "text.pug meta.tag.other attribute_value string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "%",
+"t": "text.pug meta.tag.other attribute_value string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "text.pug meta.tag.other attribute_value string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ")",
+"t": "text.pug meta.tag.other constant.name.attribute.tag.pug"
+},
+{
+"c": ".",
+"t": "text.pug storage.type.function.pug.dot-block-dot"
+},
+{
+"c": "      ",
+"t": "text.pug"
+},
+{
+"c": "Twitter",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "    ",
+"t": "text.pug"
+},
+{
+"c": "td",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug source.js constant"
+},
+{
+"c": " ",
+"t": "text.pug source.js"
+},
+{
+"c": "maintainer",
+"t": "text.pug source.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "text.pug source.js punctuation.accessor.js"
+},
+{
+"c": "twitter",
+"t": "text.pug source.js variable.other.property.js"
+},
+{
+"c": "  ",
+"t": "text.pug"
+},
+{
+"c": "tr",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "    ",
+"t": "text.pug"
+},
+{
+"c": "td",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "(",
+"t": "text.pug meta.tag.other constant.name.attribute.tag.pug"
+},
+{
+"c": "style",
+"t": "text.pug meta.tag.other entity.other.attribute-name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "'",
+"t": "text.pug meta.tag.other attribute_value string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "width: ",
+"t": "text.pug meta.tag.other attribute_value string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "text.pug meta.tag.other attribute_value string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": "+",
+"t": "text.pug meta.tag.other attribute_value keyword.operator.arithmetic.js"
+},
+{
+"c": "(",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "100",
+"t": "text.pug meta.tag.other attribute_value constant.numeric.decimal.js"
+},
+{
+"c": "/",
+"t": "text.pug meta.tag.other attribute_value keyword.operator.arithmetic.js"
+},
+{
+"c": "2",
+"t": "text.pug meta.tag.other attribute_value constant.numeric.decimal.js"
+},
+{
+"c": ")",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "+",
+"t": "text.pug meta.tag.other attribute_value keyword.operator.arithmetic.js"
+},
+{
+"c": "'",
+"t": "text.pug meta.tag.other attribute_value string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "%",
+"t": "text.pug meta.tag.other attribute_value string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "text.pug meta.tag.other attribute_value string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ")",
+"t": "text.pug meta.tag.other constant.name.attribute.tag.pug"
+},
+{
+"c": ".",
+"t": "text.pug storage.type.function.pug.dot-block-dot"
+},
+{
+"c": "      ",
+"t": "text.pug"
+},
+{
+"c": "Blog",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "    ",
+"t": "text.pug"
+},
+{
+"c": "td",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug source.js constant"
+},
+{
+"c": " ",
+"t": "text.pug source.js"
+},
+{
+"c": "maintainer",
+"t": "text.pug source.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "text.pug source.js punctuation.accessor.js"
+},
+{
+"c": "blog",
+"t": "text.pug source.js variable.other.property.js"
+},
+{
+"c": "- ",
+"t": "text.pug source.js"
+},
+{
+"c": "var",
+"t": "text.pug source.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "text.pug source.js meta.var.expr.js"
+},
+{
+"c": "user",
+"t": "text.pug source.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "text.pug source.js meta.var.expr.js meta.var-single-variable.expr.js"
+},
+{
+"c": "=",
+"t": "text.pug source.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "text.pug source.js meta.var.expr.js"
+},
+{
+"c": "{",
+"t": "text.pug source.js meta.var.expr.js meta.objectliteral.js punctuation.definition.block.js"
+},
+{
+"c": " ",
+"t": "text.pug source.js meta.var.expr.js meta.objectliteral.js"
+},
+{
+"c": "name",
+"t": "text.pug source.js meta.var.expr.js meta.objectliteral.js meta.object.member.js meta.object-literal.key.js"
+},
+{
+"c": ":",
+"t": "text.pug source.js meta.var.expr.js meta.objectliteral.js meta.object.member.js meta.object-literal.key.js punctuation.separator.key-value.js"
+},
+{
+"c": " ",
+"t": "text.pug source.js meta.var.expr.js meta.objectliteral.js meta.object.member.js"
+},
+{
+"c": "'",
+"t": "text.pug source.js meta.var.expr.js meta.objectliteral.js meta.object.member.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "John",
+"t": "text.pug source.js meta.var.expr.js meta.objectliteral.js meta.object.member.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "text.pug source.js meta.var.expr.js meta.objectliteral.js meta.object.member.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": " ",
+"t": "text.pug source.js meta.var.expr.js meta.objectliteral.js meta.object.member.js"
+},
+{
+"c": "}",
+"t": "text.pug source.js meta.var.expr.js meta.objectliteral.js punctuation.definition.block.js"
+},
+{
+"c": "if",
+"t": "text.pug meta.control.flow.pug storage.type.function.pug"
+},
+{
+"c": " ",
+"t": "text.pug meta.control.flow.pug"
+},
+{
+"c": "user",
+"t": "text.pug meta.control.flow.pug js.embedded.control.flow.pug variable.other.readwrite.js"
+},
+{
+"c": "  ",
+"t": "text.pug"
+},
+{
+"c": "div",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": ".welcomebox",
+"t": "text.pug meta.selector.css entity.other.attribute-name.class.css.pug"
+},
+{
+"c": "    // Filtered inline output",
+"t": "text.pug string.comment.buffered.block.pug"
+},
+{
+"c": "    ",
+"t": "text.pug"
+},
+{
+"c": "p",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": ".",
+"t": "text.pug storage.type.function.pug.dot-block-dot"
+},
+{
+"c": "      Welcome, ",
+"t": "text.pug text.block.pug"
+},
+{
+"c": "#{",
+"t": "text.pug text.block.pug string.interpolated.pug"
+},
+{
+"c": "user",
+"t": "text.pug text.block.pug string.interpolated.pug variable.other.object.js"
+},
+{
+"c": ".",
+"t": "text.pug text.block.pug string.interpolated.pug punctuation.accessor.js"
+},
+{
+"c": "name",
+"t": "text.pug text.block.pug string.interpolated.pug variable.other.property.js"
+},
+{
+"c": "}",
+"t": "text.pug text.block.pug string.interpolated.pug"
+},
+{
+"c": "else",
+"t": "text.pug meta.control.flow.pug storage.type.function.pug"
+},
+{
+"c": "  ",
+"t": "text.pug"
+},
+{
+"c": "div",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": ".loginbox",
+"t": "text.pug meta.selector.css entity.other.attribute-name.class.css.pug"
+},
+{
+"c": "    ",
+"t": "text.pug"
+},
+{
+"c": "form",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "(",
+"t": "text.pug meta.tag.other constant.name.attribute.tag.pug"
+},
+{
+"c": "name",
+"t": "text.pug meta.tag.other entity.other.attribute-name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.begin.js"
+},
+{
+"c": "login",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.end.js"
+},
+{
+"c": ", ",
+"t": "text.pug meta.tag.other"
+},
+{
+"c": "action",
+"t": "text.pug meta.tag.other entity.other.attribute-name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.begin.js"
+},
+{
+"c": "/login",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.end.js"
+},
+{
+"c": ", ",
+"t": "text.pug meta.tag.other"
+},
+{
+"c": "method",
+"t": "text.pug meta.tag.other entity.other.attribute-name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.begin.js"
+},
+{
+"c": "post",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.end.js"
+},
+{
+"c": ")",
+"t": "text.pug meta.tag.other constant.name.attribute.tag.pug"
+},
+{
+"c": "      ",
+"t": "text.pug"
+},
+{
+"c": "input",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "(",
+"t": "text.pug meta.tag.other constant.name.attribute.tag.pug"
+},
+{
+"c": "type",
+"t": "text.pug meta.tag.other entity.other.attribute-name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.begin.js"
+},
+{
+"c": "text",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.end.js"
+},
+{
+"c": ", ",
+"t": "text.pug meta.tag.other"
+},
+{
+"c": "name",
+"t": "text.pug meta.tag.other entity.other.attribute-name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.begin.js"
+},
+{
+"c": "user",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.end.js"
+},
+{
+"c": ")",
+"t": "text.pug meta.tag.other constant.name.attribute.tag.pug"
+},
+{
+"c": "      ",
+"t": "text.pug"
+},
+{
+"c": "input",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "(",
+"t": "text.pug meta.tag.other constant.name.attribute.tag.pug"
+},
+{
+"c": "type",
+"t": "text.pug meta.tag.other entity.other.attribute-name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.begin.js"
+},
+{
+"c": "password",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.end.js"
+},
+{
+"c": ", ",
+"t": "text.pug meta.tag.other"
+},
+{
+"c": "name",
+"t": "text.pug meta.tag.other entity.other.attribute-name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.begin.js"
+},
+{
+"c": "pass",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.end.js"
+},
+{
+"c": ")",
+"t": "text.pug meta.tag.other constant.name.attribute.tag.pug"
+},
+{
+"c": "      ",
+"t": "text.pug"
+},
+{
+"c": "input",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": "(",
+"t": "text.pug meta.tag.other constant.name.attribute.tag.pug"
+},
+{
+"c": "type",
+"t": "text.pug meta.tag.other entity.other.attribute-name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.begin.js"
+},
+{
+"c": "submit",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.end.js"
+},
+{
+"c": ", ",
+"t": "text.pug meta.tag.other"
+},
+{
+"c": "value",
+"t": "text.pug meta.tag.other entity.other.attribute-name.tag.pug"
+},
+{
+"c": "=",
+"t": "text.pug meta.tag.other attribute_value"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.begin.js"
+},
+{
+"c": "login",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js"
+},
+{
+"c": "\"",
+"t": "text.pug meta.tag.other attribute_value string.quoted.double.js punctuation.definition.string.end.js"
+},
+{
+"c": ")",
+"t": "text.pug meta.tag.other constant.name.attribute.tag.pug"
+},
+{
+"c": "p",
+"t": "text.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": " ",
+"t": "text.pug"
+},
+{
+"c": "#[",
+"t": "text.pug inline.pug entity.name.function.pug"
+},
+{
+"c": "code",
+"t": "text.pug inline.pug tag.inline.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": " samp",
+"t": "text.pug inline.pug"
+},
+{
+"c": "]",
+"t": "text.pug inline.pug entity.name.function.pug"
+},
+{
+"c": " — Regular text. ",
+"t": "text.pug"
+},
+{
+"c": "#[",
+"t": "text.pug inline.pug entity.name.function.pug"
+},
+{
+"c": "samp",
+"t": "text.pug inline.pug tag.inline.pug meta.tag.other entity.name.tag.pug"
+},
+{
+"c": " This is sample text",
+"t": "text.pug inline.pug"
+},
+{
+"c": "]",
+"t": "text.pug inline.pug entity.name.function.pug"
+},
+{
+"c": " more text.",
+"t": "text.pug"
+}
+]

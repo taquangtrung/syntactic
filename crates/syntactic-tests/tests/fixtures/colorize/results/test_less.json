@@ -1,0 +1,1338 @@
+[
+{
+"c": "@",
+"t": "source.css.less meta.at-rule.import.less keyword.control.at-rule.import.less punctuation.definition.keyword.less"
+},
+{
+"c": "import",
+"t": "source.css.less meta.at-rule.import.less keyword.control.at-rule.import.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.at-rule.import.less"
+},
+{
+"c": "\"",
+"t": "source.css.less meta.at-rule.import.less string.quoted.double.less punctuation.definition.string.begin.less"
+},
+{
+"c": "mystyle.css",
+"t": "source.css.less meta.at-rule.import.less string.quoted.double.less"
+},
+{
+"c": "\"",
+"t": "source.css.less meta.at-rule.import.less string.quoted.double.less punctuation.definition.string.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.at-rule.import.less punctuation.terminator.rule.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.at-rule.import.less keyword.control.at-rule.import.less punctuation.definition.keyword.less"
+},
+{
+"c": "import",
+"t": "source.css.less meta.at-rule.import.less keyword.control.at-rule.import.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.at-rule.import.less"
+},
+{
+"c": "url",
+"t": "source.css.less meta.at-rule.import.less meta.function-call.less support.function.url.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.at-rule.import.less meta.function-call.less punctuation.definition.group.begin.less"
+},
+{
+"c": "\"",
+"t": "source.css.less meta.at-rule.import.less meta.function-call.less string.quoted.double.less punctuation.definition.string.begin.less"
+},
+{
+"c": "mystyle.css",
+"t": "source.css.less meta.at-rule.import.less meta.function-call.less string.quoted.double.less"
+},
+{
+"c": "\"",
+"t": "source.css.less meta.at-rule.import.less meta.function-call.less string.quoted.double.less punctuation.definition.string.end.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.at-rule.import.less meta.function-call.less punctuation.definition.group.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.at-rule.import.less punctuation.terminator.rule.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.at-rule.import.less keyword.control.at-rule.import.less punctuation.definition.keyword.less"
+},
+{
+"c": "import",
+"t": "source.css.less meta.at-rule.import.less keyword.control.at-rule.import.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.at-rule.import.less"
+},
+{
+"c": "url",
+"t": "source.css.less meta.at-rule.import.less meta.function-call.less support.function.url.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.at-rule.import.less meta.function-call.less punctuation.definition.group.begin.less"
+},
+{
+"c": "\"",
+"t": "source.css.less meta.at-rule.import.less meta.function-call.less string.quoted.double.less punctuation.definition.string.begin.less"
+},
+{
+"c": "bluish.css",
+"t": "source.css.less meta.at-rule.import.less meta.function-call.less string.quoted.double.less"
+},
+{
+"c": "\"",
+"t": "source.css.less meta.at-rule.import.less meta.function-call.less string.quoted.double.less punctuation.definition.string.end.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.at-rule.import.less meta.function-call.less punctuation.definition.group.end.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.at-rule.import.less"
+},
+{
+"c": "projection",
+"t": "source.css.less meta.at-rule.import.less support.constant.media.less"
+},
+{
+"c": ",",
+"t": "source.css.less meta.at-rule.import.less punctuation.definition.arbitrary-repetition.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.at-rule.import.less"
+},
+{
+"c": "tv",
+"t": "source.css.less meta.at-rule.import.less support.constant.media.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.at-rule.import.less punctuation.terminator.rule.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "base",
+"t": "source.css.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-value.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-value.less meta.property-value.less"
+},
+{
+"c": "#",
+"t": "source.css.less meta.property-value.less constant.other.color.rgb-value.less punctuation.definition.constant.less"
+},
+{
+"c": "f938ab",
+"t": "source.css.less meta.property-value.less constant.other.color.rgb-value.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-value.less punctuation.terminator.rule.less"
+},
+{
+"c": ".",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.class.less punctuation.definition.entity.less"
+},
+{
+"c": "box-shadow",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.class.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.selector.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "style",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ",",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less punctuation.separator.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "c",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.selector.less meta.group.less punctuation.definition.group.end.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less"
+},
+{
+"c": "when",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less keyword.control.conditional.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "iscolor",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less meta.group.less meta.function-call.less support.function.type.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less meta.group.less meta.function-call.less punctuation.definition.group.begin.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less meta.group.less meta.function-call.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "c",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less meta.group.less meta.function-call.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less meta.group.less meta.function-call.less punctuation.definition.group.end.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less punctuation.definition.group.end.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "border-radius",
+"t": "source.css.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less variable.other.readwrite.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-list.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "style",
+"t": "source.css.less meta.property-list.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less variable.other.readwrite.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-list.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "c",
+"t": "source.css.less meta.property-list.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "}",
+"t": "source.css.less punctuation.definition.block.end.less"
+},
+{
+"c": ".",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.class.less punctuation.definition.entity.less"
+},
+{
+"c": "box-shadow",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.class.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.selector.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "style",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ",",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less punctuation.separator.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "alpha",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less meta.property-value.less"
+},
+{
+"c": "50",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less constant.numeric.less"
+},
+{
+"c": "%",
+"t": "source.css.less meta.selector.less meta.group.less meta.property-value.less constant.numeric.less keyword.other.unit.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.selector.less meta.group.less punctuation.definition.group.end.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less"
+},
+{
+"c": "when",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less keyword.control.conditional.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "isnumber",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less meta.group.less meta.function-call.less support.function.type.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less meta.group.less meta.function-call.less punctuation.definition.group.begin.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less meta.group.less meta.function-call.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "alpha",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less meta.group.less meta.function-call.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less meta.group.less meta.function-call.less punctuation.definition.group.end.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less punctuation.definition.group.end.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less meta.conditional.guarded-namespace.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": ".",
+"t": "source.css.less meta.property-list.less meta.selector.less entity.other.attribute-name.class.less punctuation.definition.entity.less"
+},
+{
+"c": "box-shadow",
+"t": "source.css.less meta.property-list.less meta.selector.less entity.other.attribute-name.class.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "style",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ",",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less punctuation.separator.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less"
+},
+{
+"c": "rgba",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less support.function.color.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less punctuation.definition.group.begin.less"
+},
+{
+"c": "0",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less constant.numeric.less"
+},
+{
+"c": ",",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less punctuation.separator.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less"
+},
+{
+"c": "0",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less constant.numeric.less"
+},
+{
+"c": ",",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less punctuation.separator.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less"
+},
+{
+"c": "0",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less constant.numeric.less"
+},
+{
+"c": ",",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less punctuation.separator.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "alpha",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less meta.property-value.less meta.function-call.less punctuation.definition.group.end.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.selector.less meta.group.less punctuation.definition.group.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "}",
+"t": "source.css.less punctuation.definition.block.end.less"
+},
+{
+"c": ".",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.class.less punctuation.definition.entity.less"
+},
+{
+"c": "box",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.class.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "color",
+"t": "source.css.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "saturate",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less support.function.color-operation.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less punctuation.definition.group.begin.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "base",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ",",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less punctuation.separator.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less"
+},
+{
+"c": "5",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less constant.numeric.less"
+},
+{
+"c": "%",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less constant.numeric.less keyword.other.unit.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less punctuation.definition.group.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "border-color",
+"t": "source.css.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "lighten",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less support.function.color-operation.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less punctuation.definition.group.begin.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "base",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ",",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less punctuation.separator.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less"
+},
+{
+"c": "30",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less constant.numeric.less"
+},
+{
+"c": "%",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less constant.numeric.less keyword.other.unit.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less punctuation.definition.group.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "div",
+"t": "source.css.less meta.property-list.less meta.selector.less entity.name.tag.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.selector.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": "\t\t",
+"t": "source.css.less meta.property-list.less meta.property-list.less"
+},
+{
+"c": ".",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less entity.other.attribute-name.class.less punctuation.definition.entity.less"
+},
+{
+"c": "box-shadow",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less entity.other.attribute-name.class.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "0",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less meta.group.less constant.numeric.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less meta.group.less"
+},
+{
+"c": "0",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less meta.group.less constant.numeric.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less meta.group.less"
+},
+{
+"c": "5",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less meta.group.less constant.numeric.less"
+},
+{
+"c": "px",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less meta.group.less constant.numeric.less keyword.other.unit.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less meta.group.less punctuation.definition.group.end.less"
+},
+{
+"c": ",",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less punctuation.separator.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less"
+},
+{
+"c": "30",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less constant.numeric.less"
+},
+{
+"c": "%",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less constant.numeric.less keyword.other.unit.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less meta.group.less punctuation.definition.group.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "}",
+"t": "source.css.less meta.property-list.less punctuation.definition.block.end.less"
+},
+{
+"c": "}",
+"t": "source.css.less punctuation.definition.block.end.less"
+},
+{
+"c": "#",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.id.less punctuation.definition.entity.less"
+},
+{
+"c": "header",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.id.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "h1",
+"t": "source.css.less meta.property-list.less meta.selector.less entity.name.tag.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.selector.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": "\t\t",
+"t": "source.css.less meta.property-list.less meta.property-list.less"
+},
+{
+"c": "font-size",
+"t": "source.css.less meta.property-list.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "26",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-value.less constant.numeric.less"
+},
+{
+"c": "px",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-value.less constant.numeric.less keyword.other.unit.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "\t\t",
+"t": "source.css.less meta.property-list.less meta.property-list.less"
+},
+{
+"c": "font-weight",
+"t": "source.css.less meta.property-list.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "bold",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-value.less support.constant.property-value.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "}",
+"t": "source.css.less meta.property-list.less punctuation.definition.block.end.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "p",
+"t": "source.css.less meta.property-list.less meta.selector.less entity.name.tag.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.selector.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less"
+},
+{
+"c": "font-size",
+"t": "source.css.less meta.property-list.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "12",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-value.less constant.numeric.less"
+},
+{
+"c": "px",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-value.less constant.numeric.less keyword.other.unit.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "\t\t",
+"t": "source.css.less meta.property-list.less meta.property-list.less"
+},
+{
+"c": "a",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less entity.name.tag.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.selector.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less"
+},
+{
+"c": "text-decoration",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "none",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-value.less support.constant.property-value.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "\t\t\t",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less"
+},
+{
+"c": "&",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.selector.less entity.other.attribute-name.parent.less punctuation.definition.entity.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.selector.less meta.function-call.less punctuation.definition.entity.less"
+},
+{
+"c": "hover",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.selector.less meta.function-call.less entity.other.attribute-name.pseudo-class.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.selector.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-list.less"
+},
+{
+"c": "border-width",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "1",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-value.less constant.numeric.less"
+},
+{
+"c": "px",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-value.less constant.numeric.less keyword.other.unit.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "}",
+"t": "source.css.less meta.property-list.less meta.property-list.less meta.property-list.less punctuation.definition.block.end.less"
+},
+{
+"c": "\t\t",
+"t": "source.css.less meta.property-list.less meta.property-list.less"
+},
+{
+"c": "}",
+"t": "source.css.less meta.property-list.less meta.property-list.less punctuation.definition.block.end.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "}",
+"t": "source.css.less meta.property-list.less punctuation.definition.block.end.less"
+},
+{
+"c": "}",
+"t": "source.css.less punctuation.definition.block.end.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "the-border",
+"t": "source.css.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-value.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-value.less meta.property-value.less"
+},
+{
+"c": "1",
+"t": "source.css.less meta.property-value.less constant.numeric.less"
+},
+{
+"c": "px",
+"t": "source.css.less meta.property-value.less constant.numeric.less keyword.other.unit.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-value.less punctuation.terminator.rule.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "base-color",
+"t": "source.css.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-value.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-value.less meta.property-value.less"
+},
+{
+"c": "#",
+"t": "source.css.less meta.property-value.less constant.other.color.rgb-value.less punctuation.definition.constant.less"
+},
+{
+"c": "111",
+"t": "source.css.less meta.property-value.less constant.other.color.rgb-value.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-value.less punctuation.terminator.rule.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "red",
+"t": "source.css.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-value.less punctuation.separator.key-value.less"
+},
+{
+"c": "        ",
+"t": "source.css.less meta.property-value.less meta.property-value.less"
+},
+{
+"c": "#",
+"t": "source.css.less meta.property-value.less constant.other.color.rgb-value.less punctuation.definition.constant.less"
+},
+{
+"c": "842210",
+"t": "source.css.less meta.property-value.less constant.other.color.rgb-value.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-value.less punctuation.terminator.rule.less"
+},
+{
+"c": "#",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.id.less punctuation.definition.entity.less"
+},
+{
+"c": "header",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.id.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "color",
+"t": "source.css.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "base-color",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less"
+},
+{
+"c": "*",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less keyword.operator.arithmetic.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less"
+},
+{
+"c": "3",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less constant.numeric.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less punctuation.definition.group.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "border-left",
+"t": "source.css.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-list.less meta.property-value.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "the-border",
+"t": "source.css.less meta.property-list.less meta.property-value.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "border-right",
+"t": "source.css.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "the-border",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less"
+},
+{
+"c": "*",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less keyword.operator.arithmetic.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less"
+},
+{
+"c": "2",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less constant.numeric.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less punctuation.definition.group.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "}",
+"t": "source.css.less punctuation.definition.block.end.less"
+},
+{
+"c": "#",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.id.less punctuation.definition.entity.less"
+},
+{
+"c": "footer",
+"t": "source.css.less meta.selector.less entity.other.attribute-name.id.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "color",
+"t": "source.css.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "base-color",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less"
+},
+{
+"c": "+",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less keyword.operator.arithmetic.less"
+},
+{
+"c": " #",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less"
+},
+{
+"c": "003300",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less constant.numeric.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less punctuation.definition.group.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "\t",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "border-color",
+"t": "source.css.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "desaturate",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less support.function.color-operation.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less punctuation.definition.group.begin.less"
+},
+{
+"c": "@",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less variable.other.readwrite.less punctuation.definition.variable.less"
+},
+{
+"c": "red",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less variable.other.readwrite.less support.other.variable.less"
+},
+{
+"c": ",",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less punctuation.separator.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less"
+},
+{
+"c": "10",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less constant.numeric.less"
+},
+{
+"c": "%",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less constant.numeric.less keyword.other.unit.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less punctuation.definition.group.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "}",
+"t": "source.css.less punctuation.definition.block.end.less"
+}
+]

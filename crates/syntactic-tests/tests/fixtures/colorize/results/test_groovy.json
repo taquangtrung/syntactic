@@ -1,0 +1,3794 @@
+[
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " Hello World",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Hello world!",
+"t": "source.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "/*",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "  Variables:",
+"t": "source.groovy comment.block.groovy"
+},
+{
+"c": "  You can assign values to variables for later use",
+"t": "source.groovy comment.block.groovy"
+},
+{
+"c": "*/",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "x",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "1",
+"t": "source.groovy meta.definition.variable.groovy constant.numeric.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " x",
+"t": "source.groovy"
+},
+{
+"c": "x ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "new",
+"t": "source.groovy keyword.control.new.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "java.util.Date",
+"t": "source.groovy storage.type.groovy"
+},
+{
+"c": "()",
+"t": "source.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " x",
+"t": "source.groovy"
+},
+{
+"c": "x ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "-3.1499392",
+"t": "source.groovy constant.numeric.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " x",
+"t": "source.groovy"
+},
+{
+"c": "x ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "false",
+"t": "source.groovy constant.language.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " x",
+"t": "source.groovy"
+},
+{
+"c": "x ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Groovy!",
+"t": "source.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " x",
+"t": "source.groovy"
+},
+{
+"c": "/*",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "  Collections and maps",
+"t": "source.groovy comment.block.groovy"
+},
+{
+"c": "*/",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Creating an empty list",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "technologies",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "[",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy punctuation.definition.structure.begin.groovy"
+},
+{
+"c": "]",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy punctuation.definition.structure.end.groovy"
+},
+{
+"c": "/*",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "** Adding a elements to the list **",
+"t": "source.groovy comment.block.groovy"
+},
+{
+"c": "*/",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " As with Java",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "technologies",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "add",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.method-call.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Grails",
+"t": "source.groovy meta.method-call.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.method-call.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " Left shift adds, and returns the list",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "technologies ",
+"t": "source.groovy"
+},
+{
+"c": "<<",
+"t": "source.groovy keyword.operator.leftshift.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Groovy",
+"t": "source.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " Add multiple elements",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "technologies",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "addAll",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "[",
+"t": "source.groovy meta.method-call.groovy meta.structure.groovy punctuation.definition.structure.begin.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.method-call.groovy meta.structure.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Gradle",
+"t": "source.groovy meta.method-call.groovy meta.structure.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.method-call.groovy meta.structure.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.method-call.groovy meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.method-call.groovy meta.structure.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Griffon",
+"t": "source.groovy meta.method-call.groovy meta.structure.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.method-call.groovy meta.structure.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "]",
+"t": "source.groovy meta.method-call.groovy meta.structure.groovy punctuation.definition.structure.end.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "/*",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "** Removing elements from the list **",
+"t": "source.groovy comment.block.groovy"
+},
+{
+"c": "*/",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " As with Java",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "technologies",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "remove",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.method-call.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Griffon",
+"t": "source.groovy meta.method-call.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.method-call.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " Subtraction works also",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "technologies ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " technologies ",
+"t": "source.groovy"
+},
+{
+"c": "-",
+"t": "source.groovy keyword.operator.arithmetic.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Grails",
+"t": "source.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "/*",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "** Iterating Lists **",
+"t": "source.groovy comment.block.groovy"
+},
+{
+"c": "*/",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " Iterate over elements of a list",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "technologies",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "each { ",
+"t": "source.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Technology: ",
+"t": "source.groovy string.quoted.double.groovy"
+},
+{
+"c": "$i",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy"
+},
+{
+"c": "t",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy variable.other.interpolated.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "}",
+"t": "source.groovy"
+},
+{
+"c": "technologies",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "eachWithIndex {",
+"t": "source.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "it",
+"t": "source.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.closure.parameters.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "i",
+"t": "source.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "->",
+"t": "source.groovy keyword.operator.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "$i",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy"
+},
+{
+"c": ": ",
+"t": "source.groovy string.quoted.double.groovy"
+},
+{
+"c": "$i",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy"
+},
+{
+"c": "t",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy variable.other.interpolated.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "}",
+"t": "source.groovy"
+},
+{
+"c": "/*",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "** Checking List contents **",
+"t": "source.groovy comment.block.groovy"
+},
+{
+"c": "*/",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Evaluate if a list contains element(s) (boolean)",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "contained ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " technologies",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "contains",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Groovy",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " Or",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "contained ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Groovy",
+"t": "source.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "in",
+"t": "source.groovy keyword.operator.in.groovy"
+},
+{
+"c": " technologies",
+"t": "source.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " To sort without mutating original, you can do:",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "sortedTechnologies ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " technologies",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "sort",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": "false",
+"t": "source.groovy meta.method-call.groovy constant.language.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Replace all elements in the list",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "Collections",
+"t": "source.groovy storage.type.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "replaceAll",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "technologies",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.seperator.parameter.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Gradle",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.seperator.parameter.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "gradle",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Shuffle a list",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "Collections",
+"t": "source.groovy storage.type.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "shuffle",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "technologies",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.seperator.parameter.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": "new",
+"t": "source.groovy meta.method-call.groovy keyword.control.new.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": "Random",
+"t": "source.groovy meta.method-call.groovy storage.type.groovy"
+},
+{
+"c": "()",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Clear a list",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "technologies",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "clear",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Creating an empty map",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "devMap",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "[",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy punctuation.definition.structure.begin.groovy"
+},
+{
+"c": ":",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy"
+},
+{
+"c": "]",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy punctuation.definition.structure.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Add values",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "devMap ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "[",
+"t": "source.groovy meta.structure.groovy punctuation.definition.structure.begin.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "name",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ":",
+"t": "source.groovy meta.structure.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Roberto",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.structure.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "framework",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ":",
+"t": "source.groovy meta.structure.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Grails",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.structure.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "language",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ":",
+"t": "source.groovy meta.structure.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Groovy",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "]",
+"t": "source.groovy meta.structure.groovy punctuation.definition.structure.end.groovy"
+},
+{
+"c": "devMap",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "put",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "lastName",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.seperator.parameter.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Perez",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.method-call.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Iterate over elements of a map",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "devMap",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "each { ",
+"t": "source.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "$i",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy"
+},
+{
+"c": "t",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy variable.other.interpolated.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy keyword.other.dereference.groovy"
+},
+{
+"c": "key",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy variable.other.interpolated.groovy"
+},
+{
+"c": ": ",
+"t": "source.groovy string.quoted.double.groovy"
+},
+{
+"c": "$i",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy"
+},
+{
+"c": "t",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy variable.other.interpolated.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy keyword.other.dereference.groovy"
+},
+{
+"c": "value",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy variable.other.interpolated.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": " }",
+"t": "source.groovy"
+},
+{
+"c": "devMap",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "eachWithIndex {",
+"t": "source.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "it",
+"t": "source.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.closure.parameters.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "i",
+"t": "source.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "->",
+"t": "source.groovy keyword.operator.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "$i",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy"
+},
+{
+"c": ": ",
+"t": "source.groovy string.quoted.double.groovy"
+},
+{
+"c": "$i",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy"
+},
+{
+"c": "t",
+"t": "source.groovy string.quoted.double.groovy variable.other.interpolated.groovy variable.other.interpolated.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "}",
+"t": "source.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Evaluate if a map contains a key",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "assert",
+"t": "source.groovy meta.declaration.assertion.groovy keyword.control.assert.groovy"
+},
+{
+"c": " devMap",
+"t": "source.groovy meta.declaration.assertion.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy meta.declaration.assertion.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "containsKey",
+"t": "source.groovy meta.declaration.assertion.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.declaration.assertion.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.declaration.assertion.groovy meta.method-call.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "name",
+"t": "source.groovy meta.declaration.assertion.groovy meta.method-call.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.declaration.assertion.groovy meta.method-call.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.declaration.assertion.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Get the keys of a map",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " devMap",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "keySet",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "class",
+"t": "source.groovy meta.definition.class.groovy meta.class.identifier.groovy storage.modifier.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.class.groovy meta.class.identifier.groovy"
+},
+{
+"c": "Foo",
+"t": "source.groovy meta.definition.class.groovy meta.class.identifier.groovy entity.name.type.class.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.class.groovy"
+},
+{
+"c": "{",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " read only property",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy"
+},
+{
+"c": "final",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy storage.modifier.final.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy"
+},
+{
+"c": "String",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy storage.type.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy"
+},
+{
+"c": "name",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Roberto",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " read only property with public getter and protected setter",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy"
+},
+{
+"c": "String",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy storage.type.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy"
+},
+{
+"c": "language",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy"
+},
+{
+"c": "protected",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.method.return-type.java storage.modifier.access-control.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.method.return-type.java"
+},
+{
+"c": "void",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.method.return-type.java storage.type.primitive.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.method.return-type.java"
+},
+{
+"c": "setLanguage",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.definition.method.signature.java entity.name.function.java"
+},
+{
+"c": "(",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.definition.method.signature.java"
+},
+{
+"c": "String",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy storage.type.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy"
+},
+{
+"c": "language",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.definition.method.signature.java"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy"
+},
+{
+"c": "{ ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "this",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.method.body.java variable.language.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.method.body.java keyword.operator.navigation.groovy"
+},
+{
+"c": "language ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.method.body.java keyword.operator.assignment.groovy"
+},
+{
+"c": " language ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "}",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.method.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " dynamically typed property",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy"
+},
+{
+"c": "lastName",
+"t": "source.groovy meta.definition.class.groovy meta.class.body.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": "}",
+"t": "source.groovy meta.definition.class.groovy punctuation.section.class.end.groovy"
+},
+{
+"c": "/*",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "  Logical Branching and Looping",
+"t": "source.groovy comment.block.groovy"
+},
+{
+"c": "*/",
+"t": "source.groovy comment.block.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Groovy supports the usual if - else syntax",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "x",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "3",
+"t": "source.groovy meta.definition.variable.groovy constant.numeric.groovy"
+},
+{
+"c": "if",
+"t": "source.groovy keyword.control.groovy"
+},
+{
+"c": "(x",
+"t": "source.groovy"
+},
+{
+"c": "==",
+"t": "source.groovy keyword.operator.comparison.groovy"
+},
+{
+"c": "1",
+"t": "source.groovy constant.numeric.groovy"
+},
+{
+"c": ") {",
+"t": "source.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "One",
+"t": "source.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "} ",
+"t": "source.groovy"
+},
+{
+"c": "else",
+"t": "source.groovy keyword.control.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "if",
+"t": "source.groovy keyword.control.groovy"
+},
+{
+"c": "(x",
+"t": "source.groovy"
+},
+{
+"c": "==",
+"t": "source.groovy keyword.operator.comparison.groovy"
+},
+{
+"c": "2",
+"t": "source.groovy constant.numeric.groovy"
+},
+{
+"c": ") {",
+"t": "source.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Two",
+"t": "source.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "} ",
+"t": "source.groovy"
+},
+{
+"c": "else",
+"t": "source.groovy keyword.control.groovy"
+},
+{
+"c": " {",
+"t": "source.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "X greater than Two",
+"t": "source.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "}",
+"t": "source.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Groovy also supports the ternary operator:",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "y",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "10",
+"t": "source.groovy meta.definition.variable.groovy constant.numeric.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "x",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " (y ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": ">",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.comparison.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "1",
+"t": "source.groovy meta.definition.variable.groovy constant.numeric.groovy"
+},
+{
+"c": ") ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "?",
+"t": "source.groovy meta.definition.variable.groovy meta.evaluation.ternary.groovy keyword.operator.ternary.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy meta.evaluation.ternary.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.variable.groovy meta.evaluation.ternary.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "worked",
+"t": "source.groovy meta.definition.variable.groovy meta.evaluation.ternary.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.variable.groovy meta.evaluation.ternary.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy meta.evaluation.ternary.groovy"
+},
+{
+"c": ":",
+"t": "source.groovy meta.definition.variable.groovy meta.evaluation.ternary.groovy keyword.operator.ternary.expression-seperator.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy meta.evaluation.ternary.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.variable.groovy meta.evaluation.ternary.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "failed",
+"t": "source.groovy meta.definition.variable.groovy meta.evaluation.ternary.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.variable.groovy meta.evaluation.ternary.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "assert",
+"t": "source.groovy meta.declaration.assertion.groovy keyword.control.assert.groovy"
+},
+{
+"c": " x ",
+"t": "source.groovy meta.declaration.assertion.groovy"
+},
+{
+"c": "==",
+"t": "source.groovy meta.declaration.assertion.groovy keyword.operator.comparison.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.declaration.assertion.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.declaration.assertion.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "worked",
+"t": "source.groovy meta.declaration.assertion.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.declaration.assertion.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Groovy supports 'The Elvis Operator' too!",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Instead of using the ternary operator:",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "displayName ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " user",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "name ",
+"t": "source.groovy"
+},
+{
+"c": "?",
+"t": "source.groovy meta.evaluation.ternary.groovy keyword.operator.ternary.groovy"
+},
+{
+"c": " user",
+"t": "source.groovy meta.evaluation.ternary.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy meta.evaluation.ternary.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "name ",
+"t": "source.groovy meta.evaluation.ternary.groovy"
+},
+{
+"c": ":",
+"t": "source.groovy meta.evaluation.ternary.groovy keyword.operator.ternary.expression-seperator.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.evaluation.ternary.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.evaluation.ternary.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Anonymous",
+"t": "source.groovy meta.evaluation.ternary.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.evaluation.ternary.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "We can write it:",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "displayName ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " user",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "name ",
+"t": "source.groovy"
+},
+{
+"c": "?:",
+"t": "source.groovy keyword.operator.elvis.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Anonymous",
+"t": "source.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "For loop",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Iterate over a range",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "x",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "0",
+"t": "source.groovy meta.definition.variable.groovy constant.numeric.groovy"
+},
+{
+"c": "for",
+"t": "source.groovy keyword.control.groovy"
+},
+{
+"c": " (i ",
+"t": "source.groovy"
+},
+{
+"c": "in",
+"t": "source.groovy keyword.operator.in.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "0",
+"t": "source.groovy constant.numeric.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "..",
+"t": "source.groovy keyword.operator.range.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "30",
+"t": "source.groovy constant.numeric.groovy"
+},
+{
+"c": ") {",
+"t": "source.groovy"
+},
+{
+"c": "    x ",
+"t": "source.groovy"
+},
+{
+"c": "+",
+"t": "source.groovy keyword.operator.arithmetic.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " i",
+"t": "source.groovy"
+},
+{
+"c": "}",
+"t": "source.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Iterate over a list",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "x ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "0",
+"t": "source.groovy constant.numeric.groovy"
+},
+{
+"c": "for",
+"t": "source.groovy keyword.control.groovy"
+},
+{
+"c": "( i ",
+"t": "source.groovy"
+},
+{
+"c": "in",
+"t": "source.groovy keyword.operator.in.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "[",
+"t": "source.groovy meta.structure.groovy punctuation.definition.structure.begin.groovy"
+},
+{
+"c": "5",
+"t": "source.groovy meta.structure.groovy constant.numeric.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": "3",
+"t": "source.groovy meta.structure.groovy constant.numeric.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": "2",
+"t": "source.groovy meta.structure.groovy constant.numeric.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": "1",
+"t": "source.groovy meta.structure.groovy constant.numeric.groovy"
+},
+{
+"c": "]",
+"t": "source.groovy meta.structure.groovy punctuation.definition.structure.end.groovy"
+},
+{
+"c": " ) {",
+"t": "source.groovy"
+},
+{
+"c": "    x ",
+"t": "source.groovy"
+},
+{
+"c": "+",
+"t": "source.groovy keyword.operator.arithmetic.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " i",
+"t": "source.groovy"
+},
+{
+"c": "}",
+"t": "source.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Iterate over an array",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "array ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " (",
+"t": "source.groovy"
+},
+{
+"c": "0",
+"t": "source.groovy constant.numeric.groovy"
+},
+{
+"c": "..",
+"t": "source.groovy keyword.operator.range.groovy"
+},
+{
+"c": "20",
+"t": "source.groovy constant.numeric.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "toArray",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "x ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "0",
+"t": "source.groovy constant.numeric.groovy"
+},
+{
+"c": "for",
+"t": "source.groovy keyword.control.groovy"
+},
+{
+"c": " (i ",
+"t": "source.groovy"
+},
+{
+"c": "in",
+"t": "source.groovy keyword.operator.in.groovy"
+},
+{
+"c": " array) {",
+"t": "source.groovy"
+},
+{
+"c": "    x ",
+"t": "source.groovy"
+},
+{
+"c": "+",
+"t": "source.groovy keyword.operator.arithmetic.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " i",
+"t": "source.groovy"
+},
+{
+"c": "}",
+"t": "source.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Iterate over a map",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "map",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "[",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy punctuation.definition.structure.begin.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "name",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ":",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Roberto",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "framework",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ":",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Grails",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "language",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ":",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Groovy",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "]",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy punctuation.definition.structure.end.groovy"
+},
+{
+"c": "x ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "0",
+"t": "source.groovy constant.numeric.groovy"
+},
+{
+"c": "for",
+"t": "source.groovy keyword.control.groovy"
+},
+{
+"c": " ( e ",
+"t": "source.groovy"
+},
+{
+"c": "in",
+"t": "source.groovy keyword.operator.in.groovy"
+},
+{
+"c": " map ) {",
+"t": "source.groovy"
+},
+{
+"c": "    x ",
+"t": "source.groovy"
+},
+{
+"c": "+",
+"t": "source.groovy keyword.operator.arithmetic.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " e",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "value",
+"t": "source.groovy"
+},
+{
+"c": "}",
+"t": "source.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "technologies",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "[",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy punctuation.definition.structure.begin.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Groovy",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Grails",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Gradle",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy"
+},
+{
+"c": "'",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy string.quoted.single.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "]",
+"t": "source.groovy meta.definition.variable.groovy meta.structure.groovy punctuation.definition.structure.end.groovy"
+},
+{
+"c": "technologies",
+"t": "source.groovy"
+},
+{
+"c": "*",
+"t": "source.groovy keyword.operator.arithmetic.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "toUpperCase",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " = to technologies.collect { it?.toUpperCase() }",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "user",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "User",
+"t": "source.groovy meta.definition.variable.groovy storage.type.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "get",
+"t": "source.groovy meta.definition.variable.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.definition.variable.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "1",
+"t": "source.groovy meta.definition.variable.groovy meta.method-call.groovy constant.numeric.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.definition.variable.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "username",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " user",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "?.",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.safe-navigation.groovy"
+},
+{
+"c": "username",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "clos",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " { ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy meta.definition.variable.groovy support.function.print.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.variable.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Hello World!",
+"t": "source.groovy meta.definition.variable.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.variable.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": " }",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "sum",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " {",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "a",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "b",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "->",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy meta.definition.variable.groovy support.function.print.groovy"
+},
+{
+"c": " a",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "+",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.arithmetic.groovy"
+},
+{
+"c": "b }",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "sum",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "2",
+"t": "source.groovy meta.method-call.groovy constant.numeric.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.seperator.parameter.groovy"
+},
+{
+"c": "4",
+"t": "source.groovy meta.method-call.groovy constant.numeric.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "x",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "5",
+"t": "source.groovy meta.definition.variable.groovy constant.numeric.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "multiplyBy",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " {",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "num",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "->",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.groovy"
+},
+{
+"c": " num ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "*",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.arithmetic.groovy"
+},
+{
+"c": " x }",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "println",
+"t": "source.groovy support.function.print.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy"
+},
+{
+"c": "multiplyBy",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "10",
+"t": "source.groovy meta.method-call.groovy constant.numeric.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "clos",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " { ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "print",
+"t": "source.groovy meta.definition.variable.groovy support.function.print.groovy"
+},
+{
+"c": " it }",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "clos",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.method-call.groovy string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "hi",
+"t": "source.groovy meta.method-call.groovy string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.method-call.groovy string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.variable.groovy storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "cl",
+"t": "source.groovy meta.definition.variable.groovy meta.definition.variable.name.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " {",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "a",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "b",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy meta.closure.parameters.groovy meta.closure.parameter.groovy"
+},
+{
+"c": "->",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "sleep",
+"t": "source.groovy meta.definition.variable.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.definition.variable.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "3000",
+"t": "source.groovy meta.definition.variable.groovy meta.method-call.groovy constant.numeric.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.definition.variable.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy meta.definition.variable.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": " simulate some time consuming processing",
+"t": "source.groovy meta.definition.variable.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "    a ",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "+",
+"t": "source.groovy meta.definition.variable.groovy keyword.operator.arithmetic.groovy"
+},
+{
+"c": " b",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "}",
+"t": "source.groovy meta.definition.variable.groovy"
+},
+{
+"c": "mem ",
+"t": "source.groovy"
+},
+{
+"c": "=",
+"t": "source.groovy keyword.operator.assignment.groovy"
+},
+{
+"c": " cl",
+"t": "source.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy keyword.operator.navigation.groovy"
+},
+{
+"c": "memoize",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.method.groovy meta.method.return-type.java storage.type.def.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy meta.method.return-type.java"
+},
+{
+"c": "callClosure",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java entity.name.function.java"
+},
+{
+"c": "(",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java"
+},
+{
+"c": "a",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy"
+},
+{
+"c": "b",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy"
+},
+{
+"c": "{",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "def",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java storage.type.def.groovy"
+},
+{
+"c": " start ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "System",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java storage.type.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java keyword.operator.navigation.groovy"
+},
+{
+"c": "currentTimeMillis",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "mem",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "a",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.method-call.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.method-call.groovy punctuation.definition.seperator.parameter.groovy"
+},
+{
+"c": " b",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.method-call.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "println",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java support.function.print.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Inputs(a = ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy"
+},
+{
+"c": "$a",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy variable.other.interpolated.groovy"
+},
+{
+"c": ", b = ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy"
+},
+{
+"c": "$b",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy variable.other.interpolated.groovy"
+},
+{
+"c": ") - took ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy"
+},
+{
+"c": "${",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy source.groovy.embedded.source punctuation.section.embedded.groovy"
+},
+{
+"c": "System.currentTimeMillis() - start",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy source.groovy.embedded.source"
+},
+{
+"c": "}",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy source.groovy.embedded.source punctuation.section.embedded.groovy"
+},
+{
+"c": " msecs.",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "}",
+"t": "source.groovy meta.definition.method.groovy"
+},
+{
+"c": "callClosure",
+"t": "source.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "1",
+"t": "source.groovy meta.method-call.groovy constant.numeric.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.seperator.parameter.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.method-call.groovy"
+},
+{
+"c": "2",
+"t": "source.groovy meta.method-call.groovy constant.numeric.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "Another example:",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "import",
+"t": "source.groovy meta.import.groovy keyword.other.import.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.import.groovy"
+},
+{
+"c": "groovy",
+"t": "source.groovy meta.import.groovy storage.modifier.import.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy meta.import.groovy storage.modifier.import.groovy punctuation.separator.groovy"
+},
+{
+"c": "transform",
+"t": "source.groovy meta.import.groovy storage.modifier.import.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy meta.import.groovy storage.modifier.import.groovy punctuation.separator.groovy"
+},
+{
+"c": "TypeChecked",
+"t": "source.groovy meta.import.groovy storage.modifier.import.groovy"
+},
+{
+"c": "@TypeChecked",
+"t": "source.groovy storage.type.annotation.groovy"
+},
+{
+"c": "Integer",
+"t": "source.groovy meta.definition.method.groovy meta.method.return-type.java storage.type.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy meta.method.return-type.java"
+},
+{
+"c": "test",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java entity.name.function.java"
+},
+{
+"c": "()",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy"
+},
+{
+"c": "{",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "Integer",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java storage.type.groovy"
+},
+{
+"c": " num ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "1",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "Integer",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java storage.type.object.array.groovy"
+},
+{
+"c": "[",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy punctuation.definition.structure.begin.groovy"
+},
+{
+"c": "]",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy punctuation.definition.structure.end.groovy"
+},
+{
+"c": " numbers ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java keyword.operator.assignment.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "[",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy punctuation.definition.structure.begin.groovy"
+},
+{
+"c": "1",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy constant.numeric.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": "2",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy constant.numeric.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": "3",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy constant.numeric.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy punctuation.definition.separator.groovy"
+},
+{
+"c": "4",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy constant.numeric.groovy"
+},
+{
+"c": "]",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy punctuation.definition.structure.end.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "Date",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java storage.type.groovy"
+},
+{
+"c": " date ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "=",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java keyword.operator.assignment.groovy"
+},
+{
+"c": " numbers",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "[",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy punctuation.definition.structure.begin.groovy"
+},
+{
+"c": "1",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy constant.numeric.groovy"
+},
+{
+"c": "]",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java meta.structure.groovy punctuation.definition.structure.end.groovy"
+},
+{
+"c": "    ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "return",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java keyword.control.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy punctuation.definition.string.begin.groovy"
+},
+{
+"c": "Test",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy"
+},
+{
+"c": "\"",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java string.quoted.double.groovy punctuation.definition.string.end.groovy"
+},
+{
+"c": "}",
+"t": "source.groovy meta.definition.method.groovy"
+},
+{
+"c": "//",
+"t": "source.groovy comment.line.double-slash.groovy punctuation.definition.comment.groovy"
+},
+{
+"c": "CompileStatic example:",
+"t": "source.groovy comment.line.double-slash.groovy"
+},
+{
+"c": "import",
+"t": "source.groovy meta.import.groovy keyword.other.import.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.import.groovy"
+},
+{
+"c": "groovy",
+"t": "source.groovy meta.import.groovy storage.modifier.import.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy meta.import.groovy storage.modifier.import.groovy punctuation.separator.groovy"
+},
+{
+"c": "transform",
+"t": "source.groovy meta.import.groovy storage.modifier.import.groovy"
+},
+{
+"c": ".",
+"t": "source.groovy meta.import.groovy storage.modifier.import.groovy punctuation.separator.groovy"
+},
+{
+"c": "CompileStatic",
+"t": "source.groovy meta.import.groovy storage.modifier.import.groovy"
+},
+{
+"c": "@CompileStatic",
+"t": "source.groovy storage.type.annotation.groovy"
+},
+{
+"c": "int",
+"t": "source.groovy meta.definition.method.groovy meta.method.return-type.java storage.type.primitive.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy meta.method.return-type.java"
+},
+{
+"c": "sum",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java entity.name.function.java"
+},
+{
+"c": "(",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java"
+},
+{
+"c": "int",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy storage.type.primitive.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy"
+},
+{
+"c": "x",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy"
+},
+{
+"c": "int",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy storage.type.primitive.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy"
+},
+{
+"c": "y",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java meta.method.parameters.groovy meta.method.parameter.groovy variable.parameter.method.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.definition.method.groovy meta.definition.method.signature.java"
+},
+{
+"c": " ",
+"t": "source.groovy meta.definition.method.groovy"
+},
+{
+"c": "{",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "    x ",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "+",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java keyword.operator.arithmetic.groovy"
+},
+{
+"c": " y",
+"t": "source.groovy meta.definition.method.groovy meta.method.body.java"
+},
+{
+"c": "}",
+"t": "source.groovy meta.definition.method.groovy"
+},
+{
+"c": "assert",
+"t": "source.groovy meta.declaration.assertion.groovy keyword.control.assert.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.declaration.assertion.groovy"
+},
+{
+"c": "sum",
+"t": "source.groovy meta.declaration.assertion.groovy meta.method-call.groovy meta.method.groovy"
+},
+{
+"c": "(",
+"t": "source.groovy meta.declaration.assertion.groovy meta.method-call.groovy punctuation.definition.method-parameters.begin.groovy"
+},
+{
+"c": "2",
+"t": "source.groovy meta.declaration.assertion.groovy meta.method-call.groovy constant.numeric.groovy"
+},
+{
+"c": ",",
+"t": "source.groovy meta.declaration.assertion.groovy meta.method-call.groovy punctuation.definition.seperator.parameter.groovy"
+},
+{
+"c": "5",
+"t": "source.groovy meta.declaration.assertion.groovy meta.method-call.groovy constant.numeric.groovy"
+},
+{
+"c": ")",
+"t": "source.groovy meta.declaration.assertion.groovy meta.method-call.groovy punctuation.definition.method-parameters.end.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.declaration.assertion.groovy"
+},
+{
+"c": "==",
+"t": "source.groovy meta.declaration.assertion.groovy keyword.operator.comparison.groovy"
+},
+{
+"c": " ",
+"t": "source.groovy meta.declaration.assertion.groovy"
+},
+{
+"c": "7",
+"t": "source.groovy meta.declaration.assertion.groovy constant.numeric.groovy"
+}
+]

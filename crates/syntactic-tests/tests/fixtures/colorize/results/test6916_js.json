@@ -1,0 +1,186 @@
+[
+{
+"c": "for",
+"t": "source.js keyword.control.loop.js"
+},
+{
+"c": "(",
+"t": "source.js meta.brace.round.js"
+},
+{
+"c": "var",
+"t": "source.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "i",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": "=",
+"t": "source.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": "0",
+"t": "source.js meta.var.expr.js constant.numeric.decimal.js"
+},
+{
+"c": ";",
+"t": "source.js punctuation.terminator.statement.js"
+},
+{
+"c": "i",
+"t": "source.js variable.other.readwrite.js"
+},
+{
+"c": "<",
+"t": "source.js keyword.operator.relational.js"
+},
+{
+"c": "9",
+"t": "source.js constant.numeric.decimal.js"
+},
+{
+"c": ";",
+"t": "source.js punctuation.terminator.statement.js"
+},
+{
+"c": "i",
+"t": "source.js variable.other.readwrite.js"
+},
+{
+"c": "++",
+"t": "source.js keyword.operator.increment.js"
+},
+{
+"c": ")",
+"t": "source.js meta.brace.round.js"
+},
+{
+"c": "{",
+"t": "source.js meta.block.js punctuation.definition.block.js"
+},
+{
+"c": "for",
+"t": "source.js meta.block.js keyword.control.loop.js"
+},
+{
+"c": "(",
+"t": "source.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "var",
+"t": "source.js meta.block.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "source.js meta.block.js meta.var.expr.js"
+},
+{
+"c": "j",
+"t": "source.js meta.block.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": ";",
+"t": "source.js meta.block.js punctuation.terminator.statement.js"
+},
+{
+"c": "j",
+"t": "source.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": "<",
+"t": "source.js meta.block.js keyword.operator.relational.js"
+},
+{
+"c": "i",
+"t": "source.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": ";",
+"t": "source.js meta.block.js punctuation.terminator.statement.js"
+},
+{
+"c": "j",
+"t": "source.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": "++",
+"t": "source.js meta.block.js keyword.operator.increment.js"
+},
+{
+"c": ")",
+"t": "source.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "{",
+"t": "source.js meta.block.js meta.block.js punctuation.definition.block.js"
+},
+{
+"c": "if",
+"t": "source.js meta.block.js meta.block.js keyword.control.conditional.js"
+},
+{
+"c": "(",
+"t": "source.js meta.block.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "j",
+"t": "source.js meta.block.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": "+",
+"t": "source.js meta.block.js meta.block.js keyword.operator.arithmetic.js"
+},
+{
+"c": "i",
+"t": "source.js meta.block.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": "<",
+"t": "source.js meta.block.js meta.block.js keyword.operator.relational.js"
+},
+{
+"c": "3",
+"t": "source.js meta.block.js meta.block.js constant.numeric.decimal.js"
+},
+{
+"c": ")",
+"t": "source.js meta.block.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "return",
+"t": "source.js meta.block.js meta.block.js keyword.control.flow.js"
+},
+{
+"c": " ",
+"t": "source.js meta.block.js meta.block.js"
+},
+{
+"c": "i",
+"t": "source.js meta.block.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": "<",
+"t": "source.js meta.block.js meta.block.js keyword.operator.relational.js"
+},
+{
+"c": "j",
+"t": "source.js meta.block.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": ";",
+"t": "source.js meta.block.js meta.block.js punctuation.terminator.statement.js"
+},
+{
+"c": "}",
+"t": "source.js meta.block.js meta.block.js punctuation.definition.block.js"
+},
+{
+"c": "}",
+"t": "source.js meta.block.js punctuation.definition.block.js"
+}
+]

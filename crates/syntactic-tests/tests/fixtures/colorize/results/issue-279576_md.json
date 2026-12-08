@@ -1,0 +1,1170 @@
+[
+{
+"c": "```",
+"t": "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+},
+{
+"c": "c#",
+"t": "text.html.markdown markup.fenced_code.block.markdown fenced_code.block.language.markdown"
+},
+{
+"c": "public",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp storage.modifier.public.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "class",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp storage.type.class.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "A",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp entity.name.type.class.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.curlybrace.open.cs"
+},
+{
+"c": "\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "public",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp storage.modifier.public.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "unsafe",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp storage.modifier.unsafe.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "void",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.type.void.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "F",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp entity.name.function.cs"
+},
+{
+"c": "(",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.parenthesis.open.cs"
+},
+{
+"c": "int",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.type.int.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp entity.name.variable.parameter.cs"
+},
+{
+"c": ",",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.separator.comma.cs"
+},
+{
+"c": " Data* ptr",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": ")",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.parenthesis.close.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.curlybrace.open.cs"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "var",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp storage.type.var.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp variable.other.readwrite.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": ">",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.operator.relational.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp constant.numeric.decimal.cs"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.terminator.statement.cs"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "var",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp storage.type.var.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "b",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp variable.other.readwrite.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": ">>",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.operator.bitwise.shift.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp constant.numeric.decimal.cs"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.terminator.statement.cs"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "var",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp storage.type.var.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "c",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp variable.other.readwrite.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": ">>=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.operator.assignment.compound.bitwise.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp constant.numeric.decimal.cs"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.terminator.statement.cs"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "var",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp storage.type.var.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "d",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp variable.other.readwrite.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": ">>>=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.operator.assignment.compound.bitwise.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp constant.numeric.decimal.cs"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.terminator.statement.cs"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "int",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.type.int.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "G",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp entity.name.function.cs"
+},
+{
+"c": "(",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.parenthesis.open.cs"
+},
+{
+"c": ")",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.parenthesis.close.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "=>",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.operator.arrow.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp variable.other.readwrite.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "+",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.operator.arithmetic.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp constant.numeric.decimal.cs"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.terminator.statement.cs"
+},
+{
+"c": "        ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "int",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.type.int.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "ptrAccess",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp entity.name.variable.local.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp keyword.operator.assignment.cs"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "ptr",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp variable.other.object.cs"
+},
+{
+"c": "->",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.accessor.pointer.cs"
+},
+{
+"c": "field",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp variable.other.object.property.cs"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.terminator.statement.cs"
+},
+{
+"c": "\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.curlybrace.close.cs"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.csharp punctuation.curlybrace.close.cs"
+},
+{
+"c": "```",
+"t": "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+},
+{
+"c": "```",
+"t": "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+},
+{
+"c": "ts",
+"t": "text.html.markdown markup.fenced_code.block.markdown fenced_code.block.language.markdown"
+},
+{
+"c": "function",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts storage.type.function.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts"
+},
+{
+"c": "f",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.definition.function.ts entity.name.function.ts"
+},
+{
+"c": "(",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.parameters.ts punctuation.definition.parameters.begin.ts"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.parameters.ts variable.parameter.ts"
+},
+{
+"c": ":",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.parameters.ts meta.type.annotation.ts keyword.operator.type.annotation.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.parameters.ts meta.type.annotation.ts"
+},
+{
+"c": "number",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.parameters.ts meta.type.annotation.ts support.type.primitive.ts"
+},
+{
+"c": ")",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.parameters.ts punctuation.definition.parameters.end.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts"
+},
+{
+"c": "var",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": ">",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.relational.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts"
+},
+{
+"c": "var",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "b",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": ">>",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.bitwise.shift.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts"
+},
+{
+"c": "var",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "c",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": ">>=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.assignment.compound.bitwise.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts"
+},
+{
+"c": "var",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "d",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": ">>>=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.assignment.compound.bitwise.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts"
+},
+{
+"c": "const",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "G",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts entity.name.function.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.arrow.ts"
+},
+{
+"c": "(",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.arrow.ts meta.parameters.ts punctuation.definition.parameters.begin.ts"
+},
+{
+"c": ")",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.arrow.ts meta.parameters.ts punctuation.definition.parameters.end.ts"
+},
+{
+"c": ":",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.arrow.ts meta.return.type.arrow.ts keyword.operator.type.annotation.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.arrow.ts meta.return.type.arrow.ts"
+},
+{
+"c": "number",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.arrow.ts meta.return.type.arrow.ts support.type.primitive.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.arrow.ts meta.return.type.arrow.ts"
+},
+{
+"c": "=>",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.arrow.ts storage.type.function.arrow.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts meta.arrow.ts"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "+",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.arithmetic.ts"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescript meta.function.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "```",
+"t": "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+},
+{
+"c": "```",
+"t": "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+},
+{
+"c": "tsx",
+"t": "text.html.markdown markup.fenced_code.block.markdown fenced_code.block.language.markdown"
+},
+{
+"c": "function",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx storage.type.function.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx"
+},
+{
+"c": "Component",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.definition.function.tsx entity.name.function.tsx"
+},
+{
+"c": "(",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.parameters.tsx punctuation.definition.parameters.begin.tsx"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.parameters.tsx variable.parameter.tsx"
+},
+{
+"c": ":",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.parameters.tsx meta.type.annotation.tsx keyword.operator.type.annotation.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.parameters.tsx meta.type.annotation.tsx"
+},
+{
+"c": "number",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.parameters.tsx meta.type.annotation.tsx support.type.primitive.tsx"
+},
+{
+"c": ")",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.parameters.tsx punctuation.definition.parameters.end.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx punctuation.definition.block.tsx"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx"
+},
+{
+"c": "var",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx storage.type.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx meta.definition.variable.tsx variable.other.readwrite.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx keyword.operator.assignment.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx variable.other.readwrite.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": ">",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx keyword.operator.relational.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx constant.numeric.decimal.tsx"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx punctuation.terminator.statement.tsx"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx"
+},
+{
+"c": "var",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx storage.type.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "b",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx meta.definition.variable.tsx variable.other.readwrite.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx keyword.operator.assignment.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx variable.other.readwrite.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": ">>",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx keyword.operator.bitwise.shift.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx constant.numeric.decimal.tsx"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx punctuation.terminator.statement.tsx"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx"
+},
+{
+"c": "var",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx storage.type.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "c",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx meta.definition.variable.tsx variable.other.readwrite.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx keyword.operator.assignment.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx variable.other.readwrite.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": ">>=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx keyword.operator.assignment.compound.bitwise.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx constant.numeric.decimal.tsx"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx punctuation.terminator.statement.tsx"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx"
+},
+{
+"c": "var",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx storage.type.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "d",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx meta.definition.variable.tsx variable.other.readwrite.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx keyword.operator.assignment.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx variable.other.readwrite.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": ">>>=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx keyword.operator.assignment.compound.bitwise.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx constant.numeric.decimal.tsx"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx punctuation.terminator.statement.tsx"
+},
+{
+"c": "\t\t",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx"
+},
+{
+"c": "const",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx storage.type.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx"
+},
+{
+"c": "G",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx meta.definition.variable.tsx variable.other.constant.tsx entity.name.function.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx"
+},
+{
+"c": "=",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx keyword.operator.assignment.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx"
+},
+{
+"c": "(",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.parameters.tsx punctuation.definition.parameters.begin.tsx"
+},
+{
+"c": ")",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.parameters.tsx punctuation.definition.parameters.end.tsx"
+},
+{
+"c": ":",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.return.type.arrow.tsx keyword.operator.type.annotation.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.return.type.arrow.tsx"
+},
+{
+"c": "number",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.return.type.arrow.tsx support.type.primitive.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.return.type.arrow.tsx"
+},
+{
+"c": "=>",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx storage.type.function.arrow.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx"
+},
+{
+"c": "<",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx punctuation.definition.tag.begin.tsx"
+},
+{
+"c": "span",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx entity.name.tag.tsx"
+},
+{
+"c": ">",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx punctuation.definition.tag.end.tsx"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx meta.jsx.children.tsx punctuation.section.embedded.begin.tsx"
+},
+{
+"c": "i",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx meta.jsx.children.tsx meta.embedded.expression.tsx variable.other.readwrite.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx meta.jsx.children.tsx meta.embedded.expression.tsx"
+},
+{
+"c": "+",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx meta.jsx.children.tsx meta.embedded.expression.tsx keyword.operator.arithmetic.tsx"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx meta.jsx.children.tsx meta.embedded.expression.tsx"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx meta.jsx.children.tsx meta.embedded.expression.tsx constant.numeric.decimal.tsx"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx meta.jsx.children.tsx punctuation.section.embedded.end.tsx"
+},
+{
+"c": "</",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx punctuation.definition.tag.begin.tsx"
+},
+{
+"c": "span",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx entity.name.tag.tsx"
+},
+{
+"c": ">",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx meta.var.expr.tsx meta.arrow.tsx meta.tag.without-attributes.tsx punctuation.definition.tag.end.tsx"
+},
+{
+"c": ";",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx punctuation.terminator.statement.tsx"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.typescriptreact meta.function.tsx meta.block.tsx punctuation.definition.block.tsx"
+},
+{
+"c": "```",
+"t": "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+}
+]

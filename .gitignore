@@ -1,0 +1,3 @@
+/target
+/.cargo/config.toml
+/scripts/oracle/node_modules

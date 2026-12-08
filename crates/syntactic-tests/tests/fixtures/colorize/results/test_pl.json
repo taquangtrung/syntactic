@@ -1,0 +1,842 @@
+[
+{
+"c": "use",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " strict;",
+"t": "source.perl"
+},
+{
+"c": "my",
+"t": "source.perl storage.modifier.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "badfound",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " = 0;",
+"t": "source.perl"
+},
+{
+"c": "sub",
+"t": "source.perl meta.function.perl storage.type.sub.perl"
+},
+{
+"c": " ",
+"t": "source.perl meta.function.perl"
+},
+{
+"c": "check_line",
+"t": "source.perl meta.function.perl entity.name.function.perl"
+},
+{
+"c": " ",
+"t": "source.perl meta.function.perl"
+},
+{
+"c": "{",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "my",
+"t": "source.perl storage.modifier.perl"
+},
+{
+"c": "(",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "fn",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ", ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "line",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ") = ",
+"t": "source.perl"
+},
+{
+"c": "@",
+"t": "source.perl variable.other.readwrite.global.special.perl punctuation.definition.variable.perl"
+},
+{
+"c": "_",
+"t": "source.perl variable.other.readwrite.global.special.perl"
+},
+{
+"c": ";",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl punctuation.whitespace.comment.leading.perl"
+},
+{
+"c": "#",
+"t": "source.perl comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": " Check for that =.",
+"t": "source.perl comment.line.number-sign.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "if",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": "(",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "line",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " =~ ",
+"t": "source.perl"
+},
+{
+"c": "/",
+"t": "source.perl string.regexp.find.perl punctuation.definition.string.perl"
+},
+{
+"c": "^",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "\\s",
+"t": "source.perl string.regexp.find.perl constant.character.escape.perl"
+},
+{
+"c": "*if",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "\\s",
+"t": "source.perl string.regexp.find.perl constant.character.escape.perl"
+},
+{
+"c": "*",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "\\(",
+"t": "source.perl string.regexp.find.perl constant.character.escape.perl"
+},
+{
+"c": ".*[^!<>=]=([^=].*",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "\\)",
+"t": "source.perl string.regexp.find.perl constant.character.escape.perl"
+},
+{
+"c": "|",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "\\)",
+"t": "source.perl string.regexp.find.perl constant.character.escape.perl"
+},
+{
+"c": ")",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "/",
+"t": "source.perl string.regexp.find.perl punctuation.definition.string.perl"
+},
+{
+"c": ") {",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "if",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": "(!",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "badfound",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ") {",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "print",
+"t": "source.perl support.function.perl"
+},
+{
+"c": "(",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "The following suspicious lines were found:",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "\\n",
+"t": "source.perl string.quoted.double.perl constant.character.escape.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": ");",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "badfound",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " = 1;",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "}",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "print",
+"t": "source.perl support.function.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "fn",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ":",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.predefined.perl punctuation.definition.variable.perl"
+},
+{
+"c": ".",
+"t": "source.perl string.quoted.double.perl variable.other.predefined.perl"
+},
+{
+"c": ": ",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "line",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "\\n",
+"t": "source.perl string.quoted.double.perl constant.character.escape.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": ";",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "}",
+"t": "source.perl"
+},
+{
+"c": "}",
+"t": "source.perl"
+},
+{
+"c": "#",
+"t": "source.perl comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": "#",
+"t": "source.perl comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": " This function opens and reads one file, and calls",
+"t": "source.perl comment.line.number-sign.perl"
+},
+{
+"c": "#",
+"t": "source.perl comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": " check_line to analyze each line.  Call it with the",
+"t": "source.perl comment.line.number-sign.perl"
+},
+{
+"c": "#",
+"t": "source.perl comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": " file name.",
+"t": "source.perl comment.line.number-sign.perl"
+},
+{
+"c": "#",
+"t": "source.perl comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": "sub",
+"t": "source.perl meta.function.perl storage.type.sub.perl"
+},
+{
+"c": " ",
+"t": "source.perl meta.function.perl"
+},
+{
+"c": "check_file",
+"t": "source.perl meta.function.perl entity.name.function.perl"
+},
+{
+"c": " ",
+"t": "source.perl meta.function.perl"
+},
+{
+"c": "{",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "my",
+"t": "source.perl storage.modifier.perl"
+},
+{
+"c": "(",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "fn",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ") = ",
+"t": "source.perl"
+},
+{
+"c": "@",
+"t": "source.perl variable.other.readwrite.global.special.perl punctuation.definition.variable.perl"
+},
+{
+"c": "_",
+"t": "source.perl variable.other.readwrite.global.special.perl"
+},
+{
+"c": ";",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "if",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": "(!",
+"t": "source.perl"
+},
+{
+"c": "open",
+"t": "source.perl support.function.perl"
+},
+{
+"c": "(IN, ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "fn",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ")) {",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "print",
+"t": "source.perl support.function.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "Cannot read ",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "fn",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ".",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "\\n",
+"t": "source.perl string.quoted.double.perl constant.character.escape.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": ";",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "return",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": ";",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "}",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "my",
+"t": "source.perl storage.modifier.perl"
+},
+{
+"c": "(",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "line",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ");",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "while",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": "(",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "line",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " = <IN>)",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "{",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "chomp",
+"t": "source.perl support.function.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "line",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ";",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "check_line(",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "fn",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ",",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "line",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ");",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "}",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "close",
+"t": "source.perl support.function.perl"
+},
+{
+"c": " IN;",
+"t": "source.perl"
+},
+{
+"c": "}",
+"t": "source.perl"
+},
+{
+"c": "#",
+"t": "source.perl comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": "#",
+"t": "source.perl comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": " Go through the argument list and check each file",
+"t": "source.perl comment.line.number-sign.perl"
+},
+{
+"c": "#",
+"t": "source.perl comment.line.number-sign.perl punctuation.definition.comment.perl"
+},
+{
+"c": "while",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": "(",
+"t": "source.perl"
+},
+{
+"c": "my",
+"t": "source.perl storage.modifier.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "fn",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " = ",
+"t": "source.perl"
+},
+{
+"c": "shift",
+"t": "source.perl support.function.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "@",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "ARGV",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ") {",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "check_file(",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "fn",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ");",
+"t": "source.perl"
+},
+{
+"c": "}",
+"t": "source.perl"
+},
+{
+"c": "if",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": "(!",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "badfound",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ") { ",
+"t": "source.perl"
+},
+{
+"c": "print",
+"t": "source.perl support.function.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "No suspicious lines were found.",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "\\n",
+"t": "source.perl string.quoted.double.perl constant.character.escape.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": "; }",
+"t": "source.perl"
+}
+]

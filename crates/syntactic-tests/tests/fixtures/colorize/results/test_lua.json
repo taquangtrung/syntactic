@@ -1,0 +1,286 @@
+[
+{
+"c": "   ",
+"t": "source.lua punctuation.whitespace.comment.leading.lua"
+},
+{
+"c": "--",
+"t": "source.lua comment.line.double-dash.lua punctuation.definition.comment.lua"
+},
+{
+"c": " defines a factorial function",
+"t": "source.lua comment.line.double-dash.lua"
+},
+{
+"c": "    ",
+"t": "source.lua"
+},
+{
+"c": "function",
+"t": "source.lua meta.function.lua keyword.control.lua"
+},
+{
+"c": " ",
+"t": "source.lua meta.function.lua"
+},
+{
+"c": "fact",
+"t": "source.lua meta.function.lua entity.name.function.lua"
+},
+{
+"c": " ",
+"t": "source.lua meta.function.lua"
+},
+{
+"c": "(",
+"t": "source.lua meta.function.lua meta.parameter.lua punctuation.definition.parameters.begin.lua"
+},
+{
+"c": "n",
+"t": "source.lua meta.function.lua meta.parameter.lua variable.parameter.function.lua"
+},
+{
+"c": ")",
+"t": "source.lua meta.function.lua meta.parameter.lua punctuation.definition.parameters.finish.lua"
+},
+{
+"c": "      ",
+"t": "source.lua"
+},
+{
+"c": "if",
+"t": "source.lua keyword.control.lua"
+},
+{
+"c": " ",
+"t": "source.lua"
+},
+{
+"c": "n",
+"t": "source.lua variable.other.lua"
+},
+{
+"c": " ",
+"t": "source.lua"
+},
+{
+"c": "==",
+"t": "source.lua keyword.operator.lua"
+},
+{
+"c": " ",
+"t": "source.lua"
+},
+{
+"c": "0",
+"t": "source.lua constant.numeric.float.lua"
+},
+{
+"c": " ",
+"t": "source.lua"
+},
+{
+"c": "then",
+"t": "source.lua keyword.control.lua"
+},
+{
+"c": "        ",
+"t": "source.lua"
+},
+{
+"c": "return",
+"t": "source.lua keyword.control.lua"
+},
+{
+"c": " ",
+"t": "source.lua"
+},
+{
+"c": "1",
+"t": "source.lua constant.numeric.float.lua"
+},
+{
+"c": "      ",
+"t": "source.lua"
+},
+{
+"c": "else",
+"t": "source.lua keyword.control.lua"
+},
+{
+"c": "        ",
+"t": "source.lua"
+},
+{
+"c": "return",
+"t": "source.lua keyword.control.lua"
+},
+{
+"c": " ",
+"t": "source.lua"
+},
+{
+"c": "n",
+"t": "source.lua variable.other.lua"
+},
+{
+"c": " ",
+"t": "source.lua"
+},
+{
+"c": "*",
+"t": "source.lua keyword.operator.lua"
+},
+{
+"c": " ",
+"t": "source.lua"
+},
+{
+"c": "fact",
+"t": "source.lua support.function.any-method.lua"
+},
+{
+"c": "(",
+"t": "source.lua"
+},
+{
+"c": "n",
+"t": "source.lua variable.other.lua"
+},
+{
+"c": "-",
+"t": "source.lua keyword.operator.lua"
+},
+{
+"c": "1",
+"t": "source.lua constant.numeric.float.lua"
+},
+{
+"c": ")",
+"t": "source.lua"
+},
+{
+"c": "      ",
+"t": "source.lua"
+},
+{
+"c": "end",
+"t": "source.lua keyword.control.lua"
+},
+{
+"c": "    ",
+"t": "source.lua"
+},
+{
+"c": "end",
+"t": "source.lua keyword.control.lua"
+},
+{
+"c": "    ",
+"t": "source.lua"
+},
+{
+"c": "print",
+"t": "source.lua support.function.lua"
+},
+{
+"c": "(",
+"t": "source.lua"
+},
+{
+"c": "\"",
+"t": "source.lua string.quoted.double.lua punctuation.definition.string.begin.lua"
+},
+{
+"c": "enter a number:",
+"t": "source.lua string.quoted.double.lua"
+},
+{
+"c": "\"",
+"t": "source.lua string.quoted.double.lua punctuation.definition.string.end.lua"
+},
+{
+"c": ")",
+"t": "source.lua"
+},
+{
+"c": "    ",
+"t": "source.lua"
+},
+{
+"c": "a",
+"t": "source.lua variable.other.lua"
+},
+{
+"c": " ",
+"t": "source.lua"
+},
+{
+"c": "=",
+"t": "source.lua keyword.operator.lua"
+},
+{
+"c": " ",
+"t": "source.lua"
+},
+{
+"c": "io.read",
+"t": "source.lua support.function.library.lua"
+},
+{
+"c": "(",
+"t": "source.lua"
+},
+{
+"c": "\"",
+"t": "source.lua string.quoted.double.lua punctuation.definition.string.begin.lua"
+},
+{
+"c": "*number",
+"t": "source.lua string.quoted.double.lua"
+},
+{
+"c": "\"",
+"t": "source.lua string.quoted.double.lua punctuation.definition.string.end.lua"
+},
+{
+"c": ")        ",
+"t": "source.lua"
+},
+{
+"c": "--",
+"t": "source.lua comment.line.double-dash.lua punctuation.definition.comment.lua"
+},
+{
+"c": " read a number",
+"t": "source.lua comment.line.double-dash.lua"
+},
+{
+"c": "    ",
+"t": "source.lua"
+},
+{
+"c": "print",
+"t": "source.lua support.function.lua"
+},
+{
+"c": "(",
+"t": "source.lua"
+},
+{
+"c": "fact",
+"t": "source.lua support.function.any-method.lua"
+},
+{
+"c": "(",
+"t": "source.lua"
+},
+{
+"c": "a",
+"t": "source.lua variable.other.lua"
+},
+{
+"c": "))",
+"t": "source.lua"
+}
+]

@@ -1,0 +1,86 @@
+[
+{
+"c": "export",
+"t": "source.ts meta.var.expr.ts keyword.control.export.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "var",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "foo",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts entity.name.function.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.arrow.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts meta.arrow.ts meta.parameters.ts punctuation.definition.parameters.begin.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts meta.arrow.ts meta.parameters.ts punctuation.definition.parameters.end.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.arrow.ts"
+},
+{
+"c": "=>",
+"t": "source.ts meta.var.expr.ts meta.arrow.ts storage.type.function.arrow.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.arrow.ts"
+},
+{
+"c": "new",
+"t": "source.ts meta.var.expr.ts new.expr.ts keyword.operator.new.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts new.expr.ts"
+},
+{
+"c": "RegExp",
+"t": "source.ts meta.var.expr.ts new.expr.ts meta.function-call.ts entity.name.function.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts new.expr.ts meta.brace.round.ts"
+},
+{
+"c": "'",
+"t": "source.ts meta.var.expr.ts new.expr.ts string.quoted.single.ts punctuation.definition.string.begin.ts"
+},
+{
+"c": "'",
+"t": "source.ts meta.var.expr.ts new.expr.ts string.quoted.single.ts punctuation.definition.string.end.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts new.expr.ts meta.brace.round.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+}
+]

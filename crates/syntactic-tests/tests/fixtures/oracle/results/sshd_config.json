@@ -1,0 +1,177 @@
+{
+ "scope": "source.sshd-config",
+ "lines": [
+  [
+   [
+    0,
+    "source.sshd-config comment.line.number-sign.sshd-config comment.line.number-sign.sshd-config punctuation.definition.comment.sshd-config"
+   ],
+   [
+    1,
+    "source.sshd-config comment.line.number-sign.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config keyword.control.sshd-config"
+   ],
+   [
+    4,
+    "source.sshd-config"
+   ],
+   [
+    5,
+    "source.sshd-config constant.numeric.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config keyword.control.sshd-config"
+   ],
+   [
+    13,
+    "source.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config keyword.control.sshd-config"
+   ],
+   [
+    13,
+    "source.sshd-config"
+   ],
+   [
+    14,
+    "source.sshd-config constant.numeric.sshd-config"
+   ],
+   [
+    15,
+    "source.sshd-config"
+   ],
+   [
+    16,
+    "source.sshd-config constant.numeric.sshd-config"
+   ],
+   [
+    17,
+    "source.sshd-config"
+   ],
+   [
+    18,
+    "source.sshd-config constant.numeric.sshd-config"
+   ],
+   [
+    19,
+    "source.sshd-config"
+   ],
+   [
+    20,
+    "source.sshd-config constant.numeric.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config keyword.control.sshd-config"
+   ],
+   [
+    15,
+    "source.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config keyword.control.sshd-config"
+   ],
+   [
+    22,
+    "source.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config keyword.control.sshd-config"
+   ],
+   [
+    20,
+    "source.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config keyword.control.sshd-config"
+   ],
+   [
+    18,
+    "source.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config keyword.control.sshd-config"
+   ],
+   [
+    13,
+    "source.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config keyword.control.sshd-config"
+   ],
+   [
+    9,
+    "source.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config keyword.other.definition.match.sshd-config"
+   ],
+   [
+    5,
+    "source.sshd-config"
+   ],
+   [
+    6,
+    "source.sshd-config entity.name.function.target.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config keyword.control.sshd-config"
+   ],
+   [
+    16,
+    "source.sshd-config"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.sshd-config keyword.control.sshd-config"
+   ],
+   [
+    19,
+    "source.sshd-config"
+   ]
+  ]
+ ]
+}

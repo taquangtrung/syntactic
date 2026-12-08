@@ -1,0 +1,378 @@
+[
+{
+"c": "#",
+"t": "source.r comment.line.number-sign.r punctuation.definition.comment.r"
+},
+{
+"c": " © Microsoft. All rights reserved.",
+"t": "source.r comment.line.number-sign.r"
+},
+{
+"c": "#'",
+"t": "source.r comment.line.roxygen.r punctuation.definition.comment.r"
+},
+{
+"c": " Add together two numbers.",
+"t": "source.r comment.line.roxygen.r"
+},
+{
+"c": "#'",
+"t": "source.r comment.line.roxygen.r punctuation.definition.comment.r"
+},
+{
+"c": "#'",
+"t": "source.r comment.line.roxygen.r punctuation.definition.comment.r"
+},
+{
+"c": " ",
+"t": "source.r comment.line.roxygen.r"
+},
+{
+"c": "@param",
+"t": "source.r comment.line.roxygen.r keyword.other.r"
+},
+{
+"c": " ",
+"t": "source.r comment.line.roxygen.r"
+},
+{
+"c": "x",
+"t": "source.r comment.line.roxygen.r variable.parameter.r"
+},
+{
+"c": " A number.",
+"t": "source.r comment.line.roxygen.r"
+},
+{
+"c": "#'",
+"t": "source.r comment.line.roxygen.r punctuation.definition.comment.r"
+},
+{
+"c": " ",
+"t": "source.r comment.line.roxygen.r"
+},
+{
+"c": "@param",
+"t": "source.r comment.line.roxygen.r keyword.other.r"
+},
+{
+"c": " ",
+"t": "source.r comment.line.roxygen.r"
+},
+{
+"c": "y",
+"t": "source.r comment.line.roxygen.r variable.parameter.r"
+},
+{
+"c": " A number.",
+"t": "source.r comment.line.roxygen.r"
+},
+{
+"c": "#'",
+"t": "source.r comment.line.roxygen.r punctuation.definition.comment.r"
+},
+{
+"c": " ",
+"t": "source.r comment.line.roxygen.r"
+},
+{
+"c": "@return",
+"t": "source.r comment.line.roxygen.r keyword.other.r"
+},
+{
+"c": " The sum of \\code{x} and \\code{y}.",
+"t": "source.r comment.line.roxygen.r"
+},
+{
+"c": "#'",
+"t": "source.r comment.line.roxygen.r punctuation.definition.comment.r"
+},
+{
+"c": " ",
+"t": "source.r comment.line.roxygen.r"
+},
+{
+"c": "@examples",
+"t": "source.r comment.line.roxygen.r keyword.other.r"
+},
+{
+"c": "#'",
+"t": "source.r comment.line.roxygen.r punctuation.definition.comment.r"
+},
+{
+"c": " add(1, 1)",
+"t": "source.r comment.line.roxygen.r"
+},
+{
+"c": "#'",
+"t": "source.r comment.line.roxygen.r punctuation.definition.comment.r"
+},
+{
+"c": " add(10, 1)",
+"t": "source.r comment.line.roxygen.r"
+},
+{
+"c": "add",
+"t": "source.r meta.function.r entity.name.function.r"
+},
+{
+"c": " ",
+"t": "source.r meta.function.r"
+},
+{
+"c": "<-",
+"t": "source.r meta.function.r keyword.operator.assignment.r"
+},
+{
+"c": " ",
+"t": "source.r meta.function.r"
+},
+{
+"c": "function",
+"t": "source.r meta.function.r keyword.control.r"
+},
+{
+"c": "(",
+"t": "source.r meta.function.r punctuation.definition.parameters.begin.r"
+},
+{
+"c": "x",
+"t": "source.r meta.function.r meta.function.parameters.r variable.parameter.function.language.r"
+},
+{
+"c": ",",
+"t": "source.r meta.function.r meta.function.parameters.r punctuation.separator.parameters.r"
+},
+{
+"c": " ",
+"t": "source.r meta.function.r meta.function.parameters.r"
+},
+{
+"c": "y",
+"t": "source.r meta.function.r meta.function.parameters.r variable.parameter.function.language.r"
+},
+{
+"c": ")",
+"t": "source.r meta.function.r punctuation.definition.parameters.end.r"
+},
+{
+"c": " ",
+"t": "source.r"
+},
+{
+"c": "{",
+"t": "source.r punctuation.section.block.begin.bracket.curly.r"
+},
+{
+"c": "  x ",
+"t": "source.r"
+},
+{
+"c": "+",
+"t": "source.r keyword.operator.arithmetic.r"
+},
+{
+"c": " y",
+"t": "source.r"
+},
+{
+"c": "}",
+"t": "source.r punctuation.section.block.end.bracket.curly.r"
+},
+{
+"c": "add",
+"t": "source.r meta.function-call.r"
+},
+{
+"c": "(",
+"t": "source.r meta.function-call.r punctuation.definition.arguments.begin.r"
+},
+{
+"c": "1",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r constant.numeric.float.decimal.r"
+},
+{
+"c": ",",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r punctuation.separator.parameters.r"
+},
+{
+"c": " ",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r"
+},
+{
+"c": "-",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r keyword.operator.arithmetic.r"
+},
+{
+"c": "2",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r constant.numeric.float.decimal.r"
+},
+{
+"c": ",",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r punctuation.separator.parameters.r"
+},
+{
+"c": " ",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r"
+},
+{
+"c": "2.0",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r constant.numeric.float.decimal.r"
+},
+{
+"c": ")",
+"t": "source.r meta.function-call.r punctuation.definition.arguments.end.r"
+},
+{
+"c": "add",
+"t": "source.r meta.function-call.r"
+},
+{
+"c": "(",
+"t": "source.r meta.function-call.r punctuation.definition.arguments.begin.r"
+},
+{
+"c": "1.0e10",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r constant.numeric.float.decimal.r"
+},
+{
+"c": ",",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r punctuation.separator.parameters.r"
+},
+{
+"c": " ",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r"
+},
+{
+"c": "2.0e10",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r constant.numeric.float.decimal.r"
+},
+{
+"c": ")",
+"t": "source.r meta.function-call.r punctuation.definition.arguments.end.r"
+},
+{
+"c": "paste",
+"t": "source.r meta.function-call.r support.function.r"
+},
+{
+"c": "(",
+"t": "source.r meta.function-call.r punctuation.definition.arguments.begin.r"
+},
+{
+"c": "\"",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.double.r punctuation.definition.string.begin.r"
+},
+{
+"c": "one",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.double.r"
+},
+{
+"c": "\"",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.double.r punctuation.definition.string.end.r"
+},
+{
+"c": ",",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r punctuation.separator.parameters.r"
+},
+{
+"c": " ",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r"
+},
+{
+"c": "NULL",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r constant.language.r"
+},
+{
+"c": ")",
+"t": "source.r meta.function-call.r punctuation.definition.arguments.end.r"
+},
+{
+"c": "paste",
+"t": "source.r meta.function-call.r support.function.r"
+},
+{
+"c": "(",
+"t": "source.r meta.function-call.r punctuation.definition.arguments.begin.r"
+},
+{
+"c": "NA",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r constant.language.r"
+},
+{
+"c": ",",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r punctuation.separator.parameters.r"
+},
+{
+"c": " ",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r"
+},
+{
+"c": "'",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.single.r punctuation.definition.string.begin.r"
+},
+{
+"c": "two",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.single.r"
+},
+{
+"c": "'",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.single.r punctuation.definition.string.end.r"
+},
+{
+"c": ")",
+"t": "source.r meta.function-call.r punctuation.definition.arguments.end.r"
+},
+{
+"c": "paste",
+"t": "source.r meta.function-call.r support.function.r"
+},
+{
+"c": "(",
+"t": "source.r meta.function-call.r punctuation.definition.arguments.begin.r"
+},
+{
+"c": "\"",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.double.r punctuation.definition.string.begin.r"
+},
+{
+"c": "multi-",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.double.r"
+},
+{
+"c": "      line",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.double.r"
+},
+{
+"c": "\"",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.double.r punctuation.definition.string.end.r"
+},
+{
+"c": ",",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r punctuation.separator.parameters.r"
+},
+{
+"c": "      ",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r"
+},
+{
+"c": "'",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.single.r punctuation.definition.string.begin.r"
+},
+{
+"c": "multi-",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.single.r"
+},
+{
+"c": "      line",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.single.r"
+},
+{
+"c": "'",
+"t": "source.r meta.function-call.r meta.function-call.arguments.r string.quoted.single.r punctuation.definition.string.end.r"
+},
+{
+"c": ")",
+"t": "source.r meta.function-call.r punctuation.definition.arguments.end.r"
+}
+]

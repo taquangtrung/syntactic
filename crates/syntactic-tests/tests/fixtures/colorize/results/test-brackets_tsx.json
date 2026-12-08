@@ -1,0 +1,162 @@
+[
+{
+"c": "let",
+"t": "source.tsx meta.var.expr.tsx storage.type.tsx"
+},
+{
+"c": " ",
+"t": "source.tsx meta.var.expr.tsx"
+},
+{
+"c": "a",
+"t": "source.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx meta.definition.variable.tsx variable.other.readwrite.tsx"
+},
+{
+"c": " ",
+"t": "source.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx"
+},
+{
+"c": "=",
+"t": "source.tsx meta.var.expr.tsx keyword.operator.assignment.tsx"
+},
+{
+"c": " ",
+"t": "source.tsx meta.var.expr.tsx"
+},
+{
+"c": "Array",
+"t": "source.tsx meta.var.expr.tsx meta.function-call.tsx entity.name.function.tsx"
+},
+{
+"c": "<",
+"t": "source.tsx meta.var.expr.tsx meta.type.parameters.tsx punctuation.definition.typeparameters.begin.tsx"
+},
+{
+"c": "number",
+"t": "source.tsx meta.var.expr.tsx meta.type.parameters.tsx support.type.primitive.tsx"
+},
+{
+"c": ">",
+"t": "source.tsx meta.var.expr.tsx meta.type.parameters.tsx punctuation.definition.typeparameters.end.tsx"
+},
+{
+"c": "()",
+"t": "source.tsx meta.var.expr.tsx meta.brace.round.tsx"
+},
+{
+"c": ";",
+"t": "source.tsx punctuation.terminator.statement.tsx"
+},
+{
+"c": "   ",
+"t": "source.tsx"
+},
+{
+"c": "//",
+"t": "source.tsx comment.line.double-slash.tsx punctuation.definition.comment.tsx"
+},
+{
+"c": " Highlight ok here",
+"t": "source.tsx comment.line.double-slash.tsx"
+},
+{
+"c": "interface",
+"t": "source.tsx meta.interface.tsx storage.type.interface.tsx"
+},
+{
+"c": " ",
+"t": "source.tsx meta.interface.tsx"
+},
+{
+"c": "egGenericsInArray",
+"t": "source.tsx meta.interface.tsx entity.name.type.interface.tsx"
+},
+{
+"c": " ",
+"t": "source.tsx meta.interface.tsx"
+},
+{
+"c": "{",
+"t": "source.tsx meta.interface.tsx punctuation.definition.block.tsx"
+},
+{
+"c": "   ",
+"t": "source.tsx meta.interface.tsx meta.field.declaration.tsx"
+},
+{
+"c": "a",
+"t": "source.tsx meta.interface.tsx meta.field.declaration.tsx meta.definition.property.tsx variable.object.property.tsx"
+},
+{
+"c": ":",
+"t": "source.tsx meta.interface.tsx meta.field.declaration.tsx meta.type.annotation.tsx keyword.operator.type.annotation.tsx"
+},
+{
+"c": " ",
+"t": "source.tsx meta.interface.tsx meta.field.declaration.tsx meta.type.annotation.tsx"
+},
+{
+"c": "Array",
+"t": "source.tsx meta.interface.tsx meta.field.declaration.tsx meta.type.annotation.tsx entity.name.type.tsx"
+},
+{
+"c": "<",
+"t": "source.tsx meta.interface.tsx meta.field.declaration.tsx meta.type.annotation.tsx meta.type.parameters.tsx punctuation.definition.typeparameters.begin.tsx"
+},
+{
+"c": "number",
+"t": "source.tsx meta.interface.tsx meta.field.declaration.tsx meta.type.annotation.tsx meta.type.parameters.tsx support.type.primitive.tsx"
+},
+{
+"c": ">",
+"t": "source.tsx meta.interface.tsx meta.field.declaration.tsx meta.type.annotation.tsx meta.type.parameters.tsx punctuation.definition.typeparameters.end.tsx"
+},
+{
+"c": ";",
+"t": "source.tsx meta.interface.tsx punctuation.terminator.statement.tsx"
+},
+{
+"c": "}",
+"t": "source.tsx meta.interface.tsx punctuation.definition.block.tsx"
+},
+{
+"c": "let",
+"t": "source.tsx meta.var.expr.tsx storage.type.tsx"
+},
+{
+"c": " ",
+"t": "source.tsx meta.var.expr.tsx"
+},
+{
+"c": "s",
+"t": "source.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx meta.definition.variable.tsx variable.other.readwrite.tsx"
+},
+{
+"c": " ",
+"t": "source.tsx meta.var.expr.tsx meta.var-single-variable.expr.tsx"
+},
+{
+"c": "=",
+"t": "source.tsx meta.var.expr.tsx keyword.operator.assignment.tsx"
+},
+{
+"c": " ",
+"t": "source.tsx meta.var.expr.tsx"
+},
+{
+"c": "\"",
+"t": "source.tsx meta.var.expr.tsx string.quoted.double.tsx punctuation.definition.string.begin.tsx"
+},
+{
+"c": "nothing should fail here...",
+"t": "source.tsx meta.var.expr.tsx string.quoted.double.tsx"
+},
+{
+"c": "\"",
+"t": "source.tsx meta.var.expr.tsx string.quoted.double.tsx punctuation.definition.string.end.tsx"
+},
+{
+"c": ";",
+"t": "source.tsx punctuation.terminator.statement.tsx"
+}
+]

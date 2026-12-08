@@ -1,0 +1,190 @@
+[
+{
+"c": "function",
+"t": "source.ts meta.function.ts storage.type.function.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts"
+},
+{
+"c": "foo",
+"t": "source.ts meta.function.ts meta.definition.function.ts entity.name.function.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.function.ts meta.parameters.ts punctuation.definition.parameters.begin.ts"
+},
+{
+"c": "isAll",
+"t": "source.ts meta.function.ts meta.parameters.ts variable.parameter.ts"
+},
+{
+"c": ",",
+"t": "source.ts meta.function.ts meta.parameters.ts punctuation.separator.parameter.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.parameters.ts"
+},
+{
+"c": "startTime",
+"t": "source.ts meta.function.ts meta.parameters.ts variable.parameter.ts"
+},
+{
+"c": ",",
+"t": "source.ts meta.function.ts meta.parameters.ts punctuation.separator.parameter.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.parameters.ts"
+},
+{
+"c": "endTime",
+"t": "source.ts meta.function.ts meta.parameters.ts variable.parameter.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.function.ts meta.parameters.ts punctuation.definition.parameters.end.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts"
+},
+{
+"c": "{",
+"t": "source.ts meta.function.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "\t",
+"t": "source.ts meta.function.ts meta.block.ts"
+},
+{
+"c": "const",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "timeRange",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "isAll",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "?",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.ternary.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "'",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts string.quoted.single.ts punctuation.definition.string.begin.ts"
+},
+{
+"c": "所有时间",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts string.quoted.single.ts"
+},
+{
+"c": "'",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts string.quoted.single.ts punctuation.definition.string.end.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts keyword.operator.ternary.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts"
+},
+{
+"c": "`",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts string.template.ts punctuation.definition.string.template.begin.ts"
+},
+{
+"c": "${",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts string.template.ts meta.template.expression.ts punctuation.definition.template-expression.begin.ts"
+},
+{
+"c": "startTime",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts variable.other.readwrite.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts string.template.ts meta.template.expression.ts punctuation.definition.template-expression.end.ts"
+},
+{
+"c": " - ",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts string.template.ts"
+},
+{
+"c": "${",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts string.template.ts meta.template.expression.ts punctuation.definition.template-expression.begin.ts"
+},
+{
+"c": "endTime",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts string.template.ts meta.template.expression.ts meta.embedded.line.ts variable.other.readwrite.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts string.template.ts meta.template.expression.ts punctuation.definition.template-expression.end.ts"
+},
+{
+"c": "`",
+"t": "source.ts meta.function.ts meta.block.ts meta.var.expr.ts string.template.ts punctuation.definition.string.template.end.ts"
+},
+{
+"c": ";",
+"t": "source.ts meta.function.ts meta.block.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "\t",
+"t": "source.ts meta.function.ts meta.block.ts"
+},
+{
+"c": "return",
+"t": "source.ts meta.function.ts meta.block.ts keyword.control.flow.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.block.ts"
+},
+{
+"c": "true",
+"t": "source.ts meta.function.ts meta.block.ts constant.language.boolean.true.ts"
+},
+{
+"c": ";",
+"t": "source.ts meta.function.ts meta.block.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.function.ts meta.block.ts punctuation.definition.block.ts"
+}
+]

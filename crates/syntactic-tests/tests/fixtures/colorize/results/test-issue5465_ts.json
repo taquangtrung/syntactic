@@ -1,0 +1,106 @@
+[
+{
+"c": "function",
+"t": "source.ts meta.function.ts storage.type.function.ts"
+},
+{
+"c": "*",
+"t": "source.ts meta.function.ts keyword.generator.asterisk.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts"
+},
+{
+"c": "foo2",
+"t": "source.ts meta.function.ts meta.definition.function.ts entity.name.function.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.function.ts meta.parameters.ts punctuation.definition.parameters.begin.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.function.ts meta.parameters.ts punctuation.definition.parameters.end.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts"
+},
+{
+"c": "{",
+"t": "source.ts meta.function.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "\t",
+"t": "source.ts meta.function.ts meta.block.ts"
+},
+{
+"c": "yield",
+"t": "source.ts meta.function.ts meta.block.ts keyword.control.flow.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.block.ts"
+},
+{
+"c": "'",
+"t": "source.ts meta.function.ts meta.block.ts string.quoted.single.ts punctuation.definition.string.begin.ts"
+},
+{
+"c": "bar",
+"t": "source.ts meta.function.ts meta.block.ts string.quoted.single.ts"
+},
+{
+"c": "'",
+"t": "source.ts meta.function.ts meta.block.ts string.quoted.single.ts punctuation.definition.string.end.ts"
+},
+{
+"c": ";",
+"t": "source.ts meta.function.ts meta.block.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "\t",
+"t": "source.ts meta.function.ts meta.block.ts"
+},
+{
+"c": "yield",
+"t": "source.ts meta.function.ts meta.block.ts keyword.control.flow.ts"
+},
+{
+"c": "*",
+"t": "source.ts meta.function.ts meta.block.ts keyword.generator.asterisk.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.block.ts meta.array.literal.ts"
+},
+{
+"c": "[",
+"t": "source.ts meta.function.ts meta.block.ts meta.array.literal.ts meta.brace.square.ts"
+},
+{
+"c": "'",
+"t": "source.ts meta.function.ts meta.block.ts meta.array.literal.ts string.quoted.single.ts punctuation.definition.string.begin.ts"
+},
+{
+"c": "bar",
+"t": "source.ts meta.function.ts meta.block.ts meta.array.literal.ts string.quoted.single.ts"
+},
+{
+"c": "'",
+"t": "source.ts meta.function.ts meta.block.ts meta.array.literal.ts string.quoted.single.ts punctuation.definition.string.end.ts"
+},
+{
+"c": "]",
+"t": "source.ts meta.function.ts meta.block.ts meta.array.literal.ts meta.brace.square.ts"
+},
+{
+"c": ";",
+"t": "source.ts meta.function.ts meta.block.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.function.ts meta.block.ts punctuation.definition.block.ts"
+}
+]

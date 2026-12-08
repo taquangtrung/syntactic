@@ -1,0 +1,14 @@
+# Client settings
+Host *
+    ServerAliveInterval 60
+    AddKeysToAgent yes
+
+Host build
+    HostName build.example.com
+    User ada
+    Port 2222
+    IdentityFile ~/.ssh/id_ed25519
+    ForwardAgent no
+
+Match host *.internal exec "test -f ~/.vpn"
+    ProxyJump bastion

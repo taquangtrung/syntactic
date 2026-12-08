@@ -1,0 +1,10 @@
+{
+  "name": "syntactic-oracle",
+  "private": true,
+  "description": "Tokenizes syntactic's oracle samples with vscode-textmate, the engine VS Code runs, at the versions VS Code 1.145 ships.",
+  "type": "module",
+  "dependencies": {
+    "vscode-oniguruma": "1.7.0",
+    "vscode-textmate": "9.3.2"
+  }
+}

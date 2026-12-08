@@ -1,0 +1,923 @@
+{
+ "scope": "text.html.markdown",
+ "lines": [
+  [
+   [
+    0,
+    "text.html.markdown markup.heading.markdown heading.1.markdown punctuation.definition.heading.markdown"
+   ],
+   [
+    1,
+    "text.html.markdown markup.heading.markdown heading.1.markdown"
+   ],
+   [
+    2,
+    "text.html.markdown markup.heading.markdown heading.1.markdown entity.name.section.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown meta.paragraph.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown fenced_code.block.language.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    4,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml meta.entry.toml"
+   ],
+   [
+    5,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    6,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml"
+   ],
+   [
+    7,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    8,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    13,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml string.quoted.single.basic.line.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml meta.table.toml punctuation.definition.table.toml"
+   ],
+   [
+    1,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml meta.table.toml support.type.property-name.table.toml"
+   ],
+   [
+    5,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml meta.table.toml punctuation.definition.table.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml meta.entry.toml support.type.property-name.toml"
+   ],
+   [
+    5,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml meta.entry.toml"
+   ],
+   [
+    6,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml meta.entry.toml punctuation.eq.toml"
+   ],
+   [
+    7,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml"
+   ],
+   [
+    8,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    9,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml string.quoted.single.basic.line.toml"
+   ],
+   [
+    10,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.toml string.quoted.single.basic.line.toml"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown meta.paragraph.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown fenced_code.block.language.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.kotlin keyword.hard.fun.kotlin"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.kotlin"
+   ],
+   [
+    4,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.kotlin entity.name.function.declaration.kotlin"
+   ],
+   [
+    8,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.kotlin"
+   ],
+   [
+    11,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.kotlin keyword.operator.assignment.kotlin"
+   ],
+   [
+    12,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.kotlin"
+   ],
+   [
+    13,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.kotlin entity.name.function.call.kotlin"
+   ],
+   [
+    20,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.kotlin"
+   ],
+   [
+    21,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.kotlin string.quoted.double.kotlin"
+   ],
+   [
+    22,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.kotlin string.quoted.double.kotlin"
+   ],
+   [
+    24,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.kotlin string.quoted.double.kotlin"
+   ],
+   [
+    25,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.kotlin"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown meta.paragraph.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown fenced_code.block.language"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.haskell"
+   ],
+   [
+    5,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.haskell keyword.operator.eq.haskell"
+   ],
+   [
+    6,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.haskell"
+   ],
+   [
+    16,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.haskell string.quoted.double.haskell punctuation.definition.string.begin.haskell"
+   ],
+   [
+    17,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.haskell string.quoted.double.haskell"
+   ],
+   [
+    19,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.haskell string.quoted.double.haskell punctuation.definition.string.end.haskell"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown fenced_code.block.language.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.ocaml keyword.other.ocaml"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.ocaml"
+   ],
+   [
+    4,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.ocaml constant.language.unit.ocaml"
+   ],
+   [
+    6,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.ocaml"
+   ],
+   [
+    7,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.ocaml keyword.operator.ocaml"
+   ],
+   [
+    8,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.ocaml"
+   ],
+   [
+    9,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.ocaml source.ocaml"
+   ],
+   [
+    22,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.ocaml"
+   ],
+   [
+    23,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.ocaml string.quoted.double.ocaml"
+   ],
+   [
+    24,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.ocaml string.quoted.double.ocaml"
+   ],
+   [
+    26,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.ocaml string.quoted.double.ocaml"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.nix punctuation.definition.entity.function.2.nix"
+   ],
+   [
+    1,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.nix"
+   ],
+   [
+    2,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.nix variable.parameter.function.1.nix"
+   ],
+   [
+    6,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.nix"
+   ],
+   [
+    7,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.nix punctuation.definition.entity.function.nix"
+   ],
+   [
+    8,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.nix punctuation.definition.function.nix"
+   ],
+   [
+    9,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.nix"
+   ],
+   [
+    10,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.nix variable.parameter.name.nix"
+   ],
+   [
+    14,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.nix keyword.operator.nix"
+   ],
+   [
+    15,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.nix variable.parameter.name.nix"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.fish support.function.command.fish"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.fish"
+   ],
+   [
+    4,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.fish source.option.fish"
+   ],
+   [
+    6,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.fish"
+   ],
+   [
+    12,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.fish variable.other.normal.fish punctuation.definition.variable.fish"
+   ],
+   [
+    13,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.fish variable.other.normal.fish"
+   ],
+   [
+    17,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.fish"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown fenced_code.block.language.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto keyword.other.proto"
+   ],
+   [
+    7,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto"
+   ],
+   [
+    8,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto entity.name.class.message.proto"
+   ],
+   [
+    13,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto"
+   ],
+   [
+    15,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto"
+   ],
+   [
+    16,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto storage.type.proto"
+   ],
+   [
+    21,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto"
+   ],
+   [
+    22,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto variable.other.proto"
+   ],
+   [
+    23,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto"
+   ],
+   [
+    24,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto keyword.operator.assignment.proto"
+   ],
+   [
+    25,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto"
+   ],
+   [
+    26,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto constant.numeric.proto"
+   ],
+   [
+    27,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto punctuation.terminator.proto"
+   ],
+   [
+    28,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto"
+   ],
+   [
+    29,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.proto"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    1,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme keyword.control.scheme"
+   ],
+   [
+    7,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme"
+   ],
+   [
+    8,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme punctuation.definition.function.scheme"
+   ],
+   [
+    9,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme entity.name.function.scheme"
+   ],
+   [
+    14,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme variable.parameter.function.scheme"
+   ],
+   [
+    16,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme punctuation.definition.function.scheme"
+   ],
+   [
+    17,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme"
+   ],
+   [
+    18,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme punctuation.section.expression.begin.scheme"
+   ],
+   [
+    19,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme keyword.operator.arithmetic.scheme"
+   ],
+   [
+    20,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme"
+   ],
+   [
+    21,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme constant.numeric.scheme"
+   ],
+   [
+    22,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme"
+   ],
+   [
+    24,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme meta.declaration.procedure.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ],
+   [
+    25,
+    "text.html.markdown meta.embedded.block.scheme meta.expression.scheme punctuation.section.expression.end.scheme"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown fenced_code.block.language.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp"
+   ],
+   [
+    1,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp storage.type.function.defname.commonlisp"
+   ],
+   [
+    6,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp"
+   ],
+   [
+    7,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    8,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    9,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    10,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    11,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp entity.name.function.commonlisp"
+   ],
+   [
+    12,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp"
+   ],
+   [
+    18,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp support.function.f.sideeffects.commonlisp"
+   ],
+   [
+    19,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp"
+   ],
+   [
+    20,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp constant.numeric.commonlisp"
+   ],
+   [
+    21,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.commonlisp"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown fenced_code.block.language.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql keyword.operation.graphql"
+   ],
+   [
+    5,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql meta.selectionset.graphql"
+   ],
+   [
+    6,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql meta.selectionset.graphql punctuation.operation.graphql"
+   ],
+   [
+    7,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql meta.selectionset.graphql"
+   ],
+   [
+    8,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql meta.selectionset.graphql variable.graphql"
+   ],
+   [
+    14,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql meta.selectionset.graphql meta.selectionset.graphql"
+   ],
+   [
+    15,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql meta.selectionset.graphql meta.selectionset.graphql punctuation.operation.graphql"
+   ],
+   [
+    16,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql meta.selectionset.graphql meta.selectionset.graphql"
+   ],
+   [
+    17,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql meta.selectionset.graphql meta.selectionset.graphql variable.graphql"
+   ],
+   [
+    18,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql meta.selectionset.graphql meta.selectionset.graphql"
+   ],
+   [
+    19,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql meta.selectionset.graphql meta.selectionset.graphql punctuation.operation.graphql"
+   ],
+   [
+    20,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql meta.selectionset.graphql"
+   ],
+   [
+    21,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.graphql meta.selectionset.graphql punctuation.operation.graphql"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown fenced_code.block.language.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.tag.begin.html.vue"
+   ],
+   [
+    1,
+    "text.html.markdown markup.fenced_code.block.markdown entity.name.tag.template.html.vue"
+   ],
+   [
+    9,
+    "text.html.markdown markup.fenced_code.block.markdown meta.tag-stuff punctuation.definition.tag.end.html.vue"
+   ],
+   [
+    10,
+    "text.html.markdown markup.fenced_code.block.markdown text.html.derivative meta.tag.structure.p.start.html punctuation.definition.tag.begin.html"
+   ],
+   [
+    11,
+    "text.html.markdown markup.fenced_code.block.markdown text.html.derivative meta.tag.structure.p.start.html entity.name.tag.html"
+   ],
+   [
+    12,
+    "text.html.markdown markup.fenced_code.block.markdown text.html.derivative meta.tag.structure.p.start.html punctuation.definition.tag.end.html"
+   ],
+   [
+    13,
+    "text.html.markdown markup.fenced_code.block.markdown text.html.derivative expression.embedded.vue punctuation.definition.interpolation.begin.html.vue"
+   ],
+   [
+    15,
+    "text.html.markdown markup.fenced_code.block.markdown text.html.derivative expression.embedded.vue source.ts.embedded.html.vue"
+   ],
+   [
+    16,
+    "text.html.markdown markup.fenced_code.block.markdown text.html.derivative expression.embedded.vue source.ts.embedded.html.vue variable.other.readwrite.ts"
+   ],
+   [
+    19,
+    "text.html.markdown markup.fenced_code.block.markdown text.html.derivative expression.embedded.vue source.ts.embedded.html.vue"
+   ],
+   [
+    20,
+    "text.html.markdown markup.fenced_code.block.markdown text.html.derivative expression.embedded.vue punctuation.definition.interpolation.end.html.vue"
+   ],
+   [
+    22,
+    "text.html.markdown markup.fenced_code.block.markdown text.html.derivative meta.tag.structure.p.end.html punctuation.definition.tag.begin.html"
+   ],
+   [
+    24,
+    "text.html.markdown markup.fenced_code.block.markdown text.html.derivative meta.tag.structure.p.end.html entity.name.tag.html"
+   ],
+   [
+    25,
+    "text.html.markdown markup.fenced_code.block.markdown text.html.derivative meta.tag.structure.p.end.html punctuation.definition.tag.end.html"
+   ],
+   [
+    26,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.tag.begin.html.vue"
+   ],
+   [
+    28,
+    "text.html.markdown markup.fenced_code.block.markdown entity.name.tag.template.html.vue"
+   ],
+   [
+    36,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.tag.end.html.vue"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.svelte meta.scope.tag.p.svelte meta.tag.start.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    1,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.svelte meta.scope.tag.p.svelte meta.tag.start.svelte entity.name.tag.svelte"
+   ],
+   [
+    2,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.svelte meta.scope.tag.p.svelte meta.tag.start.svelte punctuation.definition.tag.end.svelte"
+   ],
+   [
+    3,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.svelte punctuation.section.embedded.begin.svelte"
+   ],
+   [
+    4,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.svelte meta.embedded.expression.svelte source.ts variable.other.readwrite.ts"
+   ],
+   [
+    9,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.svelte punctuation.section.embedded.end.svelte"
+   ],
+   [
+    10,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.svelte meta.scope.tag.p.svelte meta.tag.end.svelte punctuation.definition.tag.begin.svelte"
+   ],
+   [
+    12,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.svelte meta.scope.tag.p.svelte meta.tag.end.svelte entity.name.tag.svelte"
+   ],
+   [
+    13,
+    "text.html.markdown markup.fenced_code.block.markdown meta.embedded.block.svelte meta.scope.tag.p.svelte meta.tag.end.svelte punctuation.definition.tag.end.svelte"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+   ]
+  ]
+ ]
+}

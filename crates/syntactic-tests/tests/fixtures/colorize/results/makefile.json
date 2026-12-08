@@ -1,0 +1,1434 @@
+[
+{
+"c": ".PHONY",
+"t": "source.makefile meta.scope.target.makefile support.function.target.PHONY.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " all",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "all",
+"t": "source.makefile meta.scope.target.makefile entity.name.function.target.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " echo hello",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": ".PHONY",
+"t": "source.makefile meta.scope.target.makefile support.function.target.PHONY.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " hello",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "hello",
+"t": "source.makefile meta.scope.target.makefile entity.name.function.target.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " main.o factorial.o ",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "\\",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile constant.character.escape.continuation.makefile"
+},
+{
+"c": "       hello.o ",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "first",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "filter",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.filter.makefile"
+},
+{
+"c": " second",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ",",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile string.interpolated.makefile meta.scope.function-call.makefile punctuation.separator.delimeter.comma.makefile"
+},
+{
+"c": "second",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "\\",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile constant.character.escape.continuation.makefile"
+},
+{
+"c": "       ",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile punctuation.whitespace.comment.leading.makefile"
+},
+{
+"c": "#",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile comment.line.number-sign.makefile punctuation.definition.comment.makefile"
+},
+{
+"c": " This is a long ",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile comment.line.number-sign.makefile"
+},
+{
+"c": "\\",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile comment.line.number-sign.makefile constant.character.escape.continuation.makefile"
+},
+{
+"c": "         comment inside prerequisites.",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile comment.line.number-sign.makefile"
+},
+{
+"c": "\tg++ main.o factorial.o hello.o -o hello",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "#",
+"t": "source.makefile comment.line.number-sign.makefile punctuation.definition.comment.makefile"
+},
+{
+"c": " There are a building steps ",
+"t": "source.makefile comment.line.number-sign.makefile"
+},
+{
+"c": "\\",
+"t": "source.makefile comment.line.number-sign.makefile constant.character.escape.continuation.makefile"
+},
+{
+"c": "\tbelow. And the tab is at the beginning of this line.",
+"t": "source.makefile comment.line.number-sign.makefile"
+},
+{
+"c": "main.o",
+"t": "source.makefile meta.scope.target.makefile entity.name.function.target.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " main.cpp",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "\tg++ -c main.cpp",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "factorial.o",
+"t": "source.makefile meta.scope.target.makefile entity.name.function.target.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " factorial.cpp",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "\tg++ -c factorial.cpp ",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.recipe.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "fake_variable",
+"t": "source.makefile meta.scope.recipe.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.recipe.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "hello.o",
+"t": "source.makefile meta.scope.target.makefile entity.name.function.target.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " hello.cpp ",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "\\",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile constant.character.escape.continuation.makefile"
+},
+{
+"c": "\t\t\t\t\t",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "Colorizing with tabs at the beginning of the second line of prerequisites",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "\tg++ -c hello.cpp -o ",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "$@",
+"t": "source.makefile meta.scope.recipe.makefile variable.language.makefile"
+},
+{
+"c": ".PHONY",
+"t": "source.makefile meta.scope.target.makefile support.function.target.PHONY.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " clean",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "clean",
+"t": "source.makefile meta.scope.target.makefile entity.name.function.target.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "\trm *o hello",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": ".PHONY",
+"t": "source.makefile meta.scope.target.makefile support.function.target.PHONY.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " var",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "var",
+"t": "source.makefile meta.scope.target.makefile entity.name.function.target.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "\t# \"",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "$$",
+"t": "source.makefile meta.scope.recipe.makefile variable.language.makefile"
+},
+{
+"c": "\" in a shell means to escape makefile's variable substitution.",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "\tsome_shell_var=",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "$$",
+"t": "source.makefile meta.scope.recipe.makefile variable.language.makefile"
+},
+{
+"c": "(sed -nre 's/some regex with (group)/\\1/p')",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": ".PHONY",
+"t": "source.makefile meta.scope.target.makefile support.function.target.PHONY.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " echo",
+"t": "source.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "echo",
+"t": "source.makefile meta.scope.target.makefile entity.name.function.target.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "\techo \"#\" and '#' in quotes are not comments ",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "\\",
+"t": "source.makefile meta.scope.recipe.makefile constant.character.escape.continuation.makefile"
+},
+{
+"c": "\t\tand '\\' will be continued",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "\t",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "@",
+"t": "source.makefile meta.scope.recipe.makefile keyword.control.@.makefile"
+},
+{
+"c": "echo Shell is not printed out, just a message.",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "\t",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "@-+-+",
+"t": "source.makefile meta.scope.recipe.makefile keyword.control.@-+-+.makefile"
+},
+{
+"c": "echo Error will be ignored here; invalidcommand",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "\t# And we can see variables are highlited as supposed to be:",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "\t",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "@",
+"t": "source.makefile meta.scope.recipe.makefile keyword.control.@.makefile"
+},
+{
+"c": "echo '",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.recipe.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "CC",
+"t": "source.makefile meta.scope.recipe.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.recipe.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.recipe.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "shell",
+"t": "source.makefile meta.scope.recipe.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.shell.makefile"
+},
+{
+"c": " echo \"123\"",
+"t": "source.makefile meta.scope.recipe.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.recipe.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": " -o ",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "$@",
+"t": "source.makefile meta.scope.recipe.makefile variable.language.makefile"
+},
+{
+"c": "'",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "\t",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "@-",
+"t": "source.makefile meta.scope.recipe.makefile keyword.control.@-.makefile"
+},
+{
+"c": "./point-and-slash-should-not-be-highlighted",
+"t": "source.makefile meta.scope.recipe.makefile"
+},
+{
+"c": "define",
+"t": "source.makefile meta.scope.conditional.makefile keyword.control.define.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile meta.scope.conditional.makefile"
+},
+{
+"c": "defined",
+"t": "source.makefile meta.scope.conditional.makefile variable.other.makefile"
+},
+{
+"c": "  ",
+"t": "source.makefile meta.scope.conditional.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "info",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.info.makefile"
+},
+{
+"c": " Checking existence of ",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "1",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "flavor",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.flavor.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile variable.other.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "1",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile variable.other.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile variable.other.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "  ",
+"t": "source.makefile meta.scope.conditional.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "if",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.if.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "filter",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.filter.makefile"
+},
+{
+"c": " undefined",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ",",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile punctuation.separator.delimeter.comma.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "flavor",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.flavor.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile variable.other.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "1",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile variable.other.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile variable.other.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ",",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile punctuation.separator.delimeter.comma.makefile"
+},
+{
+"c": "0",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ",",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile punctuation.separator.delimeter.comma.makefile"
+},
+{
+"c": "1",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "endef",
+"t": "source.makefile meta.scope.conditional.makefile keyword.control.override.makefile"
+},
+{
+"c": "ifeq",
+"t": "source.makefile meta.scope.conditional.makefile keyword.control.ifeq.makefile"
+},
+{
+"c": " (",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "strip",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.strip.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "call",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.call.makefile"
+},
+{
+"c": " defined",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ",",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile punctuation.separator.delimeter.comma.makefile"
+},
+{
+"c": "TOP_DIR",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ",",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile punctuation.separator.delimeter.comma.makefile"
+},
+{
+"c": "0)",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile"
+},
+{
+"c": "  ",
+"t": "source.makefile meta.scope.conditional.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "info",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.info.makefile"
+},
+{
+"c": " TOP_DIR must be set before including paths.mk",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "endif",
+"t": "source.makefile meta.scope.conditional.makefile keyword.control.endif.makefile"
+},
+{
+"c": "-include",
+"t": "source.makefile keyword.control.include.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "TOP_DIR",
+"t": "source.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "3rdparty.mk",
+"t": "source.makefile"
+},
+{
+"c": "ifeq",
+"t": "source.makefile meta.scope.conditional.makefile keyword.control.ifeq.makefile"
+},
+{
+"c": " (",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "strip",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.strip.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "call",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.call.makefile"
+},
+{
+"c": " defined",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ",",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile punctuation.separator.delimeter.comma.makefile"
+},
+{
+"c": "CODIT_DIR",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ",",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile punctuation.separator.delimeter.comma.makefile"
+},
+{
+"c": "0)",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile"
+},
+{
+"c": "  ",
+"t": "source.makefile meta.scope.conditional.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "info",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.info.makefile"
+},
+{
+"c": " CODIT_DIR must be set in ",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "TOP_DIR",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "3rdparty.mk",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "endif",
+"t": "source.makefile meta.scope.conditional.makefile keyword.control.endif.makefile"
+},
+{
+"c": "CXXVER_GE480",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile"
+},
+{
+"c": ":=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "shell",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.shell.makefile"
+},
+{
+"c": " expr `",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "CXX",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": " -dumpversion | sed -e 's/\\.\\([0-9][0-9]\\)/\\1/g' -e 's/\\.\\([0-9]\\)/0\\1/g' -e 's/^[0-9]\\{3,4\\}",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$$",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile variable.language.makefile"
+},
+{
+"c": "/&00/'` \\>= 40800",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "ok",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile"
+},
+{
+"c": ":=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " ok",
+"t": "source.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "info",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.info.makefile"
+},
+{
+"c": " Braces {} in parentheses ({}): ",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "${",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "ok",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": "}",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "${",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "info",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.info.makefile"
+},
+{
+"c": " Parentheses () in braces {()}: ",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "ok",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "}",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "ifeq",
+"t": "source.makefile meta.scope.conditional.makefile keyword.control.ifeq.makefile"
+},
+{
+"c": " (\"",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile"
+},
+{
+"c": "${",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "ok",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": "}",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "\"",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile"
+},
+{
+"c": ",",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile punctuation.separator.delimeter.comma.makefile"
+},
+{
+"c": " \"skip\")",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.condition.makefile"
+},
+{
+"c": "  ",
+"t": "source.makefile meta.scope.conditional.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "ok",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ")}",
+"t": "source.makefile meta.scope.conditional.makefile"
+},
+{
+"c": "else ifeq",
+"t": "source.makefile meta.scope.conditional.makefile keyword.control.else.makefile"
+},
+{
+"c": " (\"",
+"t": "source.makefile meta.scope.conditional.makefile"
+},
+{
+"c": "${",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "ok",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": "}",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "\"",
+"t": "source.makefile meta.scope.conditional.makefile"
+},
+{
+"c": ",",
+"t": "source.makefile meta.scope.conditional.makefile punctuation.separator.delimeter.comma.makefile"
+},
+{
+"c": " \"skip\")",
+"t": "source.makefile meta.scope.conditional.makefile"
+},
+{
+"c": "  ",
+"t": "source.makefile meta.scope.conditional.makefile"
+},
+{
+"c": "${",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "ok",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": "}",
+"t": "source.makefile meta.scope.conditional.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "})",
+"t": "source.makefile meta.scope.conditional.makefile"
+},
+{
+"c": "else",
+"t": "source.makefile meta.scope.conditional.makefile keyword.control.else.makefile"
+},
+{
+"c": "  ",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.target.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.target.makefile entity.name.function.target.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "info",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.target.makefile entity.name.function.target.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.info.makefile"
+},
+{
+"c": " Else",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.target.makefile entity.name.function.target.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ":",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.target.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "${",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "ok",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": "}",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile meta.scope.conditional.makefile meta.scope.target.makefile meta.scope.prerequisites.makefile"
+},
+{
+"c": "endif",
+"t": "source.makefile meta.scope.conditional.makefile keyword.control.endif.makefile"
+},
+{
+"c": "result",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile"
+},
+{
+"c": "!=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " echo \"'",
+"t": "source.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "ok",
+"t": "source.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "' ",
+"t": "source.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "shell",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.shell.makefile"
+},
+{
+"c": " echo \"from inlined shell\"",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "\"",
+"t": "source.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "info",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.info.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "result",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "#",
+"t": "source.makefile comment.line.number-sign.makefile punctuation.definition.comment.makefile"
+},
+{
+"c": " Below is a test of variable assignment without any spacing.",
+"t": "source.makefile comment.line.number-sign.makefile"
+},
+{
+"c": "var",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": "=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "val",
+"t": "source.makefile"
+},
+{
+"c": "var",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": "?=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "val",
+"t": "source.makefile"
+},
+{
+"c": "var",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": ":=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "123",
+"t": "source.makefile"
+},
+{
+"c": "var",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": "!=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "echo val",
+"t": "source.makefile"
+},
+{
+"c": "var",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": ":=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "val ",
+"t": "source.makefile"
+},
+{
+"c": "\\",
+"t": "source.makefile constant.character.escape.continuation.makefile"
+},
+{
+"c": "notvar=butval",
+"t": "source.makefile"
+},
+{
+"c": "var",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": ":=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "val:.c=.o",
+"t": "source.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "var",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": ":=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "blah",
+"t": "source.makefile"
+},
+{
+"c": "#",
+"t": "source.makefile comment.line.number-sign.makefile punctuation.definition.comment.makefile"
+},
+{
+"c": "comment",
+"t": "source.makefile comment.line.number-sign.makefile"
+},
+{
+"c": "var",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": "?=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "blah\\#not_a_comment",
+"t": "source.makefile"
+},
+{
+"c": "var",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": ":=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "blah\\\\",
+"t": "source.makefile"
+},
+{
+"c": "#",
+"t": "source.makefile comment.line.number-sign.makefile punctuation.definition.comment.makefile"
+},
+{
+"c": "comment",
+"t": "source.makefile comment.line.number-sign.makefile"
+},
+{
+"c": "var",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": "!=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "blah\\\\\\#not_a_comment",
+"t": "source.makefile"
+},
+{
+"c": "var-",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile variable.other.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "nested-var",
+"t": "source.makefile variable.other.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile variable.other.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": "val",
+"t": "source.makefile"
+},
+{
+"c": "#",
+"t": "source.makefile comment.line.number-sign.makefile punctuation.definition.comment.makefile"
+},
+{
+"c": " Spaces in a nested shell will hurt a colorizing of variable,",
+"t": "source.makefile comment.line.number-sign.makefile"
+},
+{
+"c": "#",
+"t": "source.makefile comment.line.number-sign.makefile punctuation.definition.comment.makefile"
+},
+{
+"c": " but not so much.",
+"t": "source.makefile comment.line.number-sign.makefile"
+},
+{
+"c": "var-",
+"t": "source.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "shell",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.shell.makefile"
+},
+{
+"c": " printf 2",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": " := val2",
+"t": "source.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "info",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile support.function.info.makefile"
+},
+{
+"c": " Should be 'val2' here: ",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile"
+},
+{
+"c": "$(",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "var-2",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile variable.other.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile meta.scope.function-call.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": ")",
+"t": "source.makefile string.interpolated.makefile punctuation.definition.variable.makefile"
+},
+{
+"c": "export",
+"t": "source.makefile keyword.control.export.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile"
+},
+{
+"c": "a",
+"t": "source.makefile variable.other.makefile"
+},
+{
+"c": " ",
+"t": "source.makefile"
+},
+{
+"c": "?=",
+"t": "source.makefile punctuation.separator.key-value.makefile"
+},
+{
+"c": " b:c",
+"t": "source.makefile"
+}
+]

@@ -1,0 +1,15 @@
+[package]
+name = "syntactic-grammars"
+description = "VS Code's TextMate grammars, and those of languages it has none for, under permissive licenses, bundled for Syntactic."
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license-file = "THIRD-PARTY-NOTICES.txt"
+rust-version.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["syntax-highlighting", "textmate", "grammars", "vscode"]
+categories = ["text-processing"]
+
+[lints]
+workspace = true

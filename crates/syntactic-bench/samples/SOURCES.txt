@@ -1,0 +1,21 @@
+The files the benchmark tokenizes, copied unchanged so its results do not
+depend on what a machine has installed. Each keeps its own license.
+
+jquery.js     jQuery 3.6.1, https://jquery.com/
+              MIT License, Copyright OpenJS Foundation and other contributors;
+              the license is in the file's header.
+
+argparse.py   Python 3.12's standard library, https://www.python.org/
+              Python Software Foundation License Version 2 (PSF-2.0),
+              Copyright Python Software Foundation.
+
+editor.rs     cherry's crates/cherry-engine/src/editor/mod.rs, commit bf08cdd,
+              https://github.com/taquangtrung/cherry
+              MIT OR Apache-2.0, Copyright Trung Ta.
+
+embedding.md  cherry's docs/embedding.md, commit bf08cdd
+              MIT OR Apache-2.0, Copyright Trung Ta.
+
+zlib.h        zlib 1.3, https://zlib.net/
+              zlib License, Copyright (C) 1995-2023 Jean-loup Gailly and
+              Mark Adler; the license is in the file's header.

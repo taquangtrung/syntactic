@@ -1,0 +1,1406 @@
+[
+{
+"c": "/*",
+"t": "source.js comment.block.js punctuation.definition.comment.js"
+},
+{
+"c": "---------------------------------------------------------------------------------------------",
+"t": "source.js comment.block.js"
+},
+{
+"c": " *  Copyright (c) Microsoft Corporation. All rights reserved.",
+"t": "source.js comment.block.js"
+},
+{
+"c": " *  Licensed under the MIT License. See License.txt in the project root for license information.",
+"t": "source.js comment.block.js"
+},
+{
+"c": " *--------------------------------------------------------------------------------------------",
+"t": "source.js comment.block.js"
+},
+{
+"c": "*/",
+"t": "source.js comment.block.js punctuation.definition.comment.js"
+},
+{
+"c": "var",
+"t": "source.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "gulp",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js"
+},
+{
+"c": "=",
+"t": "source.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "require",
+"t": "source.js meta.var.expr.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "gulp",
+"t": "source.js meta.var.expr.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ")",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js punctuation.terminator.statement.js"
+},
+{
+"c": "var",
+"t": "source.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "tsb",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js"
+},
+{
+"c": "=",
+"t": "source.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "require",
+"t": "source.js meta.var.expr.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "../../../../build/lib/tsb",
+"t": "source.js meta.var.expr.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ")",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js punctuation.terminator.statement.js"
+},
+{
+"c": "var",
+"t": "source.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "util",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js"
+},
+{
+"c": "=",
+"t": "source.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "require",
+"t": "source.js meta.var.expr.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "./lib/util",
+"t": "source.js meta.var.expr.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ")",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js punctuation.terminator.statement.js"
+},
+{
+"c": "var",
+"t": "source.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "watcher",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js"
+},
+{
+"c": "=",
+"t": "source.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "require",
+"t": "source.js meta.var.expr.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "./lib/watch",
+"t": "source.js meta.var.expr.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ")",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js punctuation.terminator.statement.js"
+},
+{
+"c": "var",
+"t": "source.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "assign",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js"
+},
+{
+"c": "=",
+"t": "source.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "require",
+"t": "source.js meta.var.expr.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "object-assign",
+"t": "source.js meta.var.expr.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ")",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js punctuation.terminator.statement.js"
+},
+{
+"c": "var",
+"t": "source.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "compilation",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js meta.var-single-variable.expr.js"
+},
+{
+"c": "=",
+"t": "source.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "tsb",
+"t": "source.js meta.var.expr.js meta.function-call.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "source.js meta.var.expr.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "create",
+"t": "source.js meta.var.expr.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": "assign",
+"t": "source.js meta.var.expr.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": "{",
+"t": "source.js meta.var.expr.js meta.objectliteral.js punctuation.definition.block.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js meta.objectliteral.js"
+},
+{
+"c": "verbose",
+"t": "source.js meta.var.expr.js meta.objectliteral.js meta.object.member.js meta.object-literal.key.js"
+},
+{
+"c": ":",
+"t": "source.js meta.var.expr.js meta.objectliteral.js meta.object.member.js meta.object-literal.key.js punctuation.separator.key-value.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js meta.objectliteral.js meta.object.member.js"
+},
+{
+"c": "true",
+"t": "source.js meta.var.expr.js meta.objectliteral.js meta.object.member.js constant.language.boolean.true.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js meta.objectliteral.js meta.object.member.js"
+},
+{
+"c": "}",
+"t": "source.js meta.var.expr.js meta.objectliteral.js punctuation.definition.block.js"
+},
+{
+"c": ",",
+"t": "source.js meta.var.expr.js punctuation.separator.comma.js"
+},
+{
+"c": " ",
+"t": "source.js meta.var.expr.js"
+},
+{
+"c": "require",
+"t": "source.js meta.var.expr.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "./tsconfig.json",
+"t": "source.js meta.var.expr.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ")",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": ".",
+"t": "source.js meta.var.expr.js punctuation.accessor.js"
+},
+{
+"c": "compilerOptions",
+"t": "source.js meta.var.expr.js variable.other.property.js"
+},
+{
+"c": "))",
+"t": "source.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js punctuation.terminator.statement.js"
+},
+{
+"c": "gulp",
+"t": "source.js meta.function-call.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "task",
+"t": "source.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "compile",
+"t": "source.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ",",
+"t": "source.js punctuation.separator.comma.js"
+},
+{
+"c": " ",
+"t": "source.js"
+},
+{
+"c": "function",
+"t": "source.js meta.function.expression.js storage.type.function.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.expression.js meta.parameters.js punctuation.definition.parameters.begin.js"
+},
+{
+"c": ")",
+"t": "source.js meta.function.expression.js meta.parameters.js punctuation.definition.parameters.end.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js"
+},
+{
+"c": "{",
+"t": "source.js meta.function.expression.js meta.block.js punctuation.definition.block.js"
+},
+{
+"c": "\t",
+"t": "source.js meta.function.expression.js meta.block.js"
+},
+{
+"c": "return",
+"t": "source.js meta.function.expression.js meta.block.js keyword.control.flow.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js"
+},
+{
+"c": "gulp",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "src",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "**/*.ts",
+"t": "source.js meta.function.expression.js meta.block.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ",",
+"t": "source.js meta.function.expression.js meta.block.js punctuation.separator.comma.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js"
+},
+{
+"c": "{",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js punctuation.definition.block.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js"
+},
+{
+"c": "base",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js meta.object-literal.key.js"
+},
+{
+"c": ":",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js meta.object-literal.key.js punctuation.separator.key-value.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js"
+},
+{
+"c": "}",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js punctuation.definition.block.js"
+},
+{
+"c": ")",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "\t\t",
+"t": "source.js meta.function.expression.js meta.block.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "pipe",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "compilation",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "())",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "\t\t",
+"t": "source.js meta.function.expression.js meta.block.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "pipe",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "gulp",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "dest",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": "))",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js meta.function.expression.js meta.block.js punctuation.terminator.statement.js"
+},
+{
+"c": "}",
+"t": "source.js meta.function.expression.js meta.block.js punctuation.definition.block.js"
+},
+{
+"c": ")",
+"t": "source.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js punctuation.terminator.statement.js"
+},
+{
+"c": "gulp",
+"t": "source.js meta.function-call.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "task",
+"t": "source.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "watch",
+"t": "source.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ",",
+"t": "source.js punctuation.separator.comma.js"
+},
+{
+"c": " ",
+"t": "source.js"
+},
+{
+"c": "function",
+"t": "source.js meta.function.expression.js storage.type.function.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.expression.js meta.parameters.js punctuation.definition.parameters.begin.js"
+},
+{
+"c": ")",
+"t": "source.js meta.function.expression.js meta.parameters.js punctuation.definition.parameters.end.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js"
+},
+{
+"c": "{",
+"t": "source.js meta.function.expression.js meta.block.js punctuation.definition.block.js"
+},
+{
+"c": "\t",
+"t": "source.js meta.function.expression.js meta.block.js"
+},
+{
+"c": "var",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js"
+},
+{
+"c": "src",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.var-single-variable.expr.js"
+},
+{
+"c": "=",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js"
+},
+{
+"c": "gulp",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.function-call.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "src",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "**/*.ts",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ",",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js punctuation.separator.comma.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js"
+},
+{
+"c": "{",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.objectliteral.js punctuation.definition.block.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.objectliteral.js"
+},
+{
+"c": "base",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.objectliteral.js meta.object.member.js meta.object-literal.key.js"
+},
+{
+"c": ":",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.objectliteral.js meta.object.member.js meta.object-literal.key.js punctuation.separator.key-value.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.objectliteral.js meta.object.member.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.objectliteral.js meta.object.member.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.objectliteral.js meta.object.member.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.objectliteral.js meta.object.member.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.objectliteral.js meta.object.member.js"
+},
+{
+"c": "}",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.objectliteral.js punctuation.definition.block.js"
+},
+{
+"c": ")",
+"t": "source.js meta.function.expression.js meta.block.js meta.var.expr.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js meta.function.expression.js meta.block.js punctuation.terminator.statement.js"
+},
+{
+"c": "\t",
+"t": "source.js meta.function.expression.js meta.block.js"
+},
+{
+"c": "return",
+"t": "source.js meta.function.expression.js meta.block.js keyword.control.flow.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js"
+},
+{
+"c": "watcher",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "**/*.ts",
+"t": "source.js meta.function.expression.js meta.block.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ",",
+"t": "source.js meta.function.expression.js meta.block.js punctuation.separator.comma.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js"
+},
+{
+"c": "{",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js punctuation.definition.block.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js"
+},
+{
+"c": "base",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js meta.object-literal.key.js"
+},
+{
+"c": ":",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js meta.object-literal.key.js punctuation.separator.key-value.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js meta.object.member.js"
+},
+{
+"c": "}",
+"t": "source.js meta.function.expression.js meta.block.js meta.objectliteral.js punctuation.definition.block.js"
+},
+{
+"c": ")",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "\t\t",
+"t": "source.js meta.function.expression.js meta.block.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "pipe",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "util",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "incremental",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "compilation",
+"t": "source.js meta.function.expression.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": ",",
+"t": "source.js meta.function.expression.js meta.block.js punctuation.separator.comma.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.expression.js meta.block.js"
+},
+{
+"c": "src",
+"t": "source.js meta.function.expression.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": "))",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "\t\t",
+"t": "source.js meta.function.expression.js meta.block.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "pipe",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "gulp",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "dest",
+"t": "source.js meta.function.expression.js meta.block.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "'",
+"t": "source.js meta.function.expression.js meta.block.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": "))",
+"t": "source.js meta.function.expression.js meta.block.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js meta.function.expression.js meta.block.js punctuation.terminator.statement.js"
+},
+{
+"c": "}",
+"t": "source.js meta.function.expression.js meta.block.js punctuation.definition.block.js"
+},
+{
+"c": ")",
+"t": "source.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js punctuation.terminator.statement.js"
+},
+{
+"c": "gulp",
+"t": "source.js meta.function-call.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "task",
+"t": "source.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.brace.round.js"
+},
+{
+"c": "'",
+"t": "source.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "default",
+"t": "source.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": ",",
+"t": "source.js punctuation.separator.comma.js"
+},
+{
+"c": " ",
+"t": "source.js meta.array.literal.js"
+},
+{
+"c": "[",
+"t": "source.js meta.array.literal.js meta.brace.square.js"
+},
+{
+"c": "'",
+"t": "source.js meta.array.literal.js string.quoted.single.js punctuation.definition.string.begin.js"
+},
+{
+"c": "compile",
+"t": "source.js meta.array.literal.js string.quoted.single.js"
+},
+{
+"c": "'",
+"t": "source.js meta.array.literal.js string.quoted.single.js punctuation.definition.string.end.js"
+},
+{
+"c": "]",
+"t": "source.js meta.array.literal.js meta.brace.square.js"
+},
+{
+"c": ")",
+"t": "source.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js punctuation.terminator.statement.js"
+},
+{
+"c": "function",
+"t": "source.js meta.function.js storage.type.function.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js"
+},
+{
+"c": "cloneArray",
+"t": "source.js meta.function.js meta.definition.function.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.js meta.parameters.js punctuation.definition.parameters.begin.js"
+},
+{
+"c": "arr",
+"t": "source.js meta.function.js meta.parameters.js variable.parameter.js"
+},
+{
+"c": ")",
+"t": "source.js meta.function.js meta.parameters.js punctuation.definition.parameters.end.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js"
+},
+{
+"c": "{",
+"t": "source.js meta.function.js meta.block.js punctuation.definition.block.js"
+},
+{
+"c": "\t",
+"t": "source.js meta.function.js meta.block.js"
+},
+{
+"c": "_",
+"t": "source.js meta.function.js meta.block.js meta.function-call.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.js meta.block.js meta.function-call.js punctuation.accessor.js"
+},
+{
+"c": "foo",
+"t": "source.js meta.function.js meta.block.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "()",
+"t": "source.js meta.function.js meta.block.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js meta.function.js meta.block.js punctuation.terminator.statement.js"
+},
+{
+"c": "\t",
+"t": "source.js meta.function.js meta.block.js"
+},
+{
+"c": "var",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js"
+},
+{
+"c": "r",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js meta.var-single-variable.expr.js"
+},
+{
+"c": "=",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js meta.array.literal.js"
+},
+{
+"c": "[]",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js meta.array.literal.js meta.brace.square.js"
+},
+{
+"c": ";",
+"t": "source.js meta.function.js meta.block.js punctuation.terminator.statement.js"
+},
+{
+"c": "\t",
+"t": "source.js meta.function.js meta.block.js"
+},
+{
+"c": "for",
+"t": "source.js meta.function.js meta.block.js keyword.control.loop.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "var",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js storage.type.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js"
+},
+{
+"c": "i",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js meta.var-single-variable.expr.js"
+},
+{
+"c": "=",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js"
+},
+{
+"c": "0",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js constant.numeric.decimal.js"
+},
+{
+"c": ",",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js punctuation.separator.comma.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js"
+},
+{
+"c": "len",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js meta.var-single-variable.expr.js meta.definition.variable.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js meta.var-single-variable.expr.js"
+},
+{
+"c": "=",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js"
+},
+{
+"c": "arr",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js variable.other.object.js"
+},
+{
+"c": ".",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js punctuation.accessor.js"
+},
+{
+"c": "length",
+"t": "source.js meta.function.js meta.block.js meta.var.expr.js support.variable.property.js"
+},
+{
+"c": ";",
+"t": "source.js meta.function.js meta.block.js punctuation.terminator.statement.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js"
+},
+{
+"c": "i",
+"t": "source.js meta.function.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js"
+},
+{
+"c": "<",
+"t": "source.js meta.function.js meta.block.js keyword.operator.relational.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js"
+},
+{
+"c": "len",
+"t": "source.js meta.function.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": ";",
+"t": "source.js meta.function.js meta.block.js punctuation.terminator.statement.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js"
+},
+{
+"c": "i",
+"t": "source.js meta.function.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": "++",
+"t": "source.js meta.function.js meta.block.js keyword.operator.increment.js"
+},
+{
+"c": ")",
+"t": "source.js meta.function.js meta.block.js meta.brace.round.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js"
+},
+{
+"c": "{",
+"t": "source.js meta.function.js meta.block.js meta.block.js punctuation.definition.block.js"
+},
+{
+"c": "\t\t",
+"t": "source.js meta.function.js meta.block.js meta.block.js"
+},
+{
+"c": "r",
+"t": "source.js meta.function.js meta.block.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": "[",
+"t": "source.js meta.function.js meta.block.js meta.block.js meta.array.literal.js meta.brace.square.js"
+},
+{
+"c": "i",
+"t": "source.js meta.function.js meta.block.js meta.block.js meta.array.literal.js variable.other.readwrite.js"
+},
+{
+"c": "]",
+"t": "source.js meta.function.js meta.block.js meta.block.js meta.array.literal.js meta.brace.square.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js meta.block.js"
+},
+{
+"c": "=",
+"t": "source.js meta.function.js meta.block.js meta.block.js keyword.operator.assignment.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js meta.block.js"
+},
+{
+"c": "doClone",
+"t": "source.js meta.function.js meta.block.js meta.block.js meta.function-call.js entity.name.function.js"
+},
+{
+"c": "(",
+"t": "source.js meta.function.js meta.block.js meta.block.js meta.brace.round.js"
+},
+{
+"c": "arr",
+"t": "source.js meta.function.js meta.block.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": "[",
+"t": "source.js meta.function.js meta.block.js meta.block.js meta.array.literal.js meta.brace.square.js"
+},
+{
+"c": "i",
+"t": "source.js meta.function.js meta.block.js meta.block.js meta.array.literal.js variable.other.readwrite.js"
+},
+{
+"c": "]",
+"t": "source.js meta.function.js meta.block.js meta.block.js meta.array.literal.js meta.brace.square.js"
+},
+{
+"c": ")",
+"t": "source.js meta.function.js meta.block.js meta.block.js meta.brace.round.js"
+},
+{
+"c": ";",
+"t": "source.js meta.function.js meta.block.js meta.block.js punctuation.terminator.statement.js"
+},
+{
+"c": "\t",
+"t": "source.js meta.function.js meta.block.js meta.block.js"
+},
+{
+"c": "}",
+"t": "source.js meta.function.js meta.block.js meta.block.js punctuation.definition.block.js"
+},
+{
+"c": "\t",
+"t": "source.js meta.function.js meta.block.js"
+},
+{
+"c": "return",
+"t": "source.js meta.function.js meta.block.js keyword.control.flow.js"
+},
+{
+"c": " ",
+"t": "source.js meta.function.js meta.block.js"
+},
+{
+"c": "r",
+"t": "source.js meta.function.js meta.block.js variable.other.readwrite.js"
+},
+{
+"c": ";",
+"t": "source.js meta.function.js meta.block.js punctuation.terminator.statement.js"
+},
+{
+"c": "}",
+"t": "source.js meta.function.js meta.block.js punctuation.definition.block.js"
+}
+]

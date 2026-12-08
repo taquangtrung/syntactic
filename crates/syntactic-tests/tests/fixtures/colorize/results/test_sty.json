@@ -1,0 +1,594 @@
+[
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "message",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "{Document style option `aer.sty' (29 May 1993) for LaTeX 2.09.}",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "textwidth",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "=28pc",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "textheight",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "=46pc",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "def",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "bysame",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "{",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "leavevmode",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "hbox",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": " to",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "leftmargin",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "{",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "leaders",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "hrule",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": " height 3pt depth -2.5pt",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "hfill",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": ",",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": ",",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "}}",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "def",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "thebibliography",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "#1{",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "section",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "*{",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "refname",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "@mkboth",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "  {",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "uppercase",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "{",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "refname",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "}}{",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "uppercase",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "{",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "refname",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "}}}",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "list",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "  {",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "@biblabel",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "{",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "arabic",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "{enumiv}}}{",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "labelwidth",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "=12pt",
+"t": "text.tex"
+},
+{
+"c": "    ",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "labelsep",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "=0pt",
+"t": "text.tex"
+},
+{
+"c": "    ",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "leftmargin",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "labelwidth",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "    ",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "advance",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "leftmargin",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "labelsep",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "    ",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "itemsep",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "=0pt",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "parsep",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "=0pt",
+"t": "text.tex"
+},
+{
+"c": "    ",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "usecounter",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "{enumiv}",
+"t": "text.tex"
+},
+{
+"c": "%",
+"t": "text.tex comment.line.percentage.tex punctuation.definition.comment.tex"
+},
+{
+"c": "    ",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "let",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "p@enumiv",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "@empty",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "    ",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "def",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "theenumiv",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "{",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "arabic",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "{enumiv}}}",
+"t": "text.tex"
+},
+{
+"c": "%",
+"t": "text.tex comment.line.percentage.tex punctuation.definition.comment.tex"
+},
+{
+"c": "    ",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "def",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "newblock",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "{",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "hskip",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": " .11em plus.33em minus.07em}",
+"t": "text.tex"
+},
+{
+"c": "%",
+"t": "text.tex comment.line.percentage.tex punctuation.definition.comment.tex"
+},
+{
+"c": "    ",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "sloppy",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "clubpenalty",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "4000",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "widowpenalty",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "4000",
+"t": "text.tex"
+},
+{
+"c": "    ",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "raggedright",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "    ",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "sfcode",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "`",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex constant.character.escape.tex punctuation.definition.keyword.tex"
+},
+{
+"c": ".",
+"t": "text.tex constant.character.escape.tex"
+},
+{
+"c": "=1000",
+"t": "text.tex"
+},
+{
+"c": "\\",
+"t": "text.tex support.function.general.tex punctuation.definition.function.tex"
+},
+{
+"c": "relax",
+"t": "text.tex support.function.general.tex"
+},
+{
+"c": "}",
+"t": "text.tex"
+}
+]

@@ -1,0 +1,2182 @@
+[
+{
+"c": "from",
+"t": "source.python keyword.control.import.python"
+},
+{
+"c": " banana ",
+"t": "source.python"
+},
+{
+"c": "import",
+"t": "source.python keyword.control.import.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "*",
+"t": "source.python keyword.operator.arithmetic.python"
+},
+{
+"c": "class",
+"t": "source.python meta.class.python storage.type.class.python"
+},
+{
+"c": " ",
+"t": "source.python meta.class.python"
+},
+{
+"c": "Monkey",
+"t": "source.python meta.class.python entity.name.type.class.python"
+},
+{
+"c": ":",
+"t": "source.python meta.class.python punctuation.section.class.begin.python"
+},
+{
+"c": "\t",
+"t": "source.python"
+},
+{
+"c": "#",
+"t": "source.python comment.line.number-sign.python punctuation.definition.comment.python"
+},
+{
+"c": " Bananas the monkey can eat.",
+"t": "source.python comment.line.number-sign.python"
+},
+{
+"c": "\tcapacity ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "10",
+"t": "source.python constant.numeric.dec.python"
+},
+{
+"c": "\t",
+"t": "source.python meta.function.python"
+},
+{
+"c": "def",
+"t": "source.python meta.function.python storage.type.function.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python"
+},
+{
+"c": "eat",
+"t": "source.python meta.function.python entity.name.function.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.begin.python"
+},
+{
+"c": "self",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python variable.parameter.function.language.special.self.python"
+},
+{
+"c": ",",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.separator.parameters.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "N",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.end.python"
+},
+{
+"c": ":",
+"t": "source.python meta.function.python punctuation.section.function.begin.python"
+},
+{
+"c": "\t\t",
+"t": "source.python"
+},
+{
+"c": "'''",
+"t": "source.python string.quoted.docstring.multi.python punctuation.definition.string.begin.python"
+},
+{
+"c": "Make the monkey eat N bananas!",
+"t": "source.python string.quoted.docstring.multi.python"
+},
+{
+"c": "'''",
+"t": "source.python string.quoted.docstring.multi.python punctuation.definition.string.end.python"
+},
+{
+"c": "\t\tcapacity ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " capacity ",
+"t": "source.python"
+},
+{
+"c": "-",
+"t": "source.python keyword.operator.arithmetic.python"
+},
+{
+"c": " N",
+"t": "source.python"
+},
+{
+"c": "*",
+"t": "source.python keyword.operator.arithmetic.python"
+},
+{
+"c": "banana",
+"t": "source.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "size",
+"t": "source.python meta.member.access.python meta.attribute.python"
+},
+{
+"c": "\t",
+"t": "source.python meta.function.python"
+},
+{
+"c": "def",
+"t": "source.python meta.function.python storage.type.function.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python"
+},
+{
+"c": "feeding_frenzy",
+"t": "source.python meta.function.python entity.name.function.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.begin.python"
+},
+{
+"c": "self",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python variable.parameter.function.language.special.self.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.end.python"
+},
+{
+"c": ":",
+"t": "source.python meta.function.python punctuation.section.function.begin.python"
+},
+{
+"c": "\t\t",
+"t": "source.python"
+},
+{
+"c": "eat",
+"t": "source.python meta.function-call.python meta.function-call.generic.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": "9.25",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python constant.numeric.float.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.end.python"
+},
+{
+"c": "\t\t",
+"t": "source.python"
+},
+{
+"c": "return",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "Yum yum",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": "\t",
+"t": "source.python meta.function.python"
+},
+{
+"c": "def",
+"t": "source.python meta.function.python storage.type.function.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python"
+},
+{
+"c": "some_func",
+"t": "source.python meta.function.python entity.name.function.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.begin.python"
+},
+{
+"c": "a",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": ":",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.separator.annotation.python"
+},
+{
+"c": "\t\t\t\t\t",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "lambda",
+"t": "source.python meta.function.python meta.function.parameters.python meta.lambda-function.python storage.type.function.lambda.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python meta.function.parameters.python meta.lambda-function.python meta.function.lambda.parameters.python"
+},
+{
+"c": "x",
+"t": "source.python meta.function.python meta.function.parameters.python meta.lambda-function.python meta.function.lambda.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": "=",
+"t": "source.python meta.function.python meta.function.parameters.python meta.lambda-function.python meta.function.lambda.parameters.python keyword.operator.python"
+},
+{
+"c": "None",
+"t": "source.python meta.function.python meta.function.parameters.python meta.lambda-function.python meta.function.lambda.parameters.python constant.language.python"
+},
+{
+"c": ":",
+"t": "source.python meta.function.python meta.function.parameters.python meta.lambda-function.python punctuation.section.function.lambda.begin.python"
+},
+{
+"c": "\t\t\t\t\t",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "{",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.dict.begin.python"
+},
+{
+"c": "key",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": ":",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.separator.dict.python"
+},
+{
+"c": " val",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "\t\t\t\t\t\t",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "for",
+"t": "source.python meta.function.python meta.function.parameters.python keyword.control.flow.python"
+},
+{
+"c": " key",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": ",",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.separator.element.python"
+},
+{
+"c": " val ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "in",
+"t": "source.python meta.function.python meta.function.parameters.python keyword.control.flow.python"
+},
+{
+"c": "\t\t\t\t\t\t\t",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.parenthesis.begin.python"
+},
+{
+"c": "x ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "if",
+"t": "source.python meta.function.python meta.function.parameters.python keyword.control.flow.python"
+},
+{
+"c": " x ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "is",
+"t": "source.python meta.function.python meta.function.parameters.python keyword.operator.logical.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "not",
+"t": "source.python meta.function.python meta.function.parameters.python keyword.operator.logical.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "None",
+"t": "source.python meta.function.python meta.function.parameters.python constant.language.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "else",
+"t": "source.python meta.function.python meta.function.parameters.python keyword.control.flow.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "[",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.list.begin.python"
+},
+{
+"c": "]",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.list.end.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.parenthesis.end.python"
+},
+{
+"c": "\t\t\t\t\t",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "}",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.dict.end.python"
+},
+{
+"c": "=",
+"t": "source.python meta.function.python meta.function.parameters.python keyword.operator.assignment.python"
+},
+{
+"c": "42",
+"t": "source.python meta.function.python meta.function.parameters.python constant.numeric.dec.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.end.python"
+},
+{
+"c": ":",
+"t": "source.python meta.function.python punctuation.section.function.begin.python"
+},
+{
+"c": "\t\t",
+"t": "source.python"
+},
+{
+"c": "pass",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": "pass",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": "def",
+"t": "source.python meta.function.python storage.type.function.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python"
+},
+{
+"c": "firstn",
+"t": "source.python meta.function.python entity.name.function.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.begin.python"
+},
+{
+"c": "g",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": ",",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.separator.parameters.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "n",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.end.python"
+},
+{
+"c": ":",
+"t": "source.python meta.function.python punctuation.section.function.begin.python"
+},
+{
+"c": "\t",
+"t": "source.python"
+},
+{
+"c": "for",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " _ ",
+"t": "source.python"
+},
+{
+"c": "in",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "range",
+"t": "source.python meta.function-call.python support.function.builtin.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": "n",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.end.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.colon.python"
+},
+{
+"c": "\t\t",
+"t": "source.python"
+},
+{
+"c": "yield",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " g",
+"t": "source.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "next",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.generic.python"
+},
+{
+"c": "(",
+"t": "source.python meta.member.access.python meta.function-call.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": ")",
+"t": "source.python meta.member.access.python meta.function-call.python punctuation.definition.arguments.end.python"
+},
+{
+"c": "reduce",
+"t": "source.python meta.function-call.python variable.legacy.builtin.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": "lambda",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python meta.lambda-function.python storage.type.function.lambda.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python meta.lambda-function.python meta.function.lambda.parameters.python"
+},
+{
+"c": "x",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python meta.lambda-function.python meta.function.lambda.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": ",",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python meta.lambda-function.python meta.function.lambda.parameters.python punctuation.separator.parameters.python"
+},
+{
+"c": "y",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python meta.lambda-function.python meta.function.lambda.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": ":",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python meta.lambda-function.python punctuation.section.function.lambda.begin.python"
+},
+{
+"c": " x",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python"
+},
+{
+"c": "+",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python keyword.operator.arithmetic.python"
+},
+{
+"c": "y",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python"
+},
+{
+"c": ",",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python punctuation.separator.arguments.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python"
+},
+{
+"c": "[",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python punctuation.definition.list.begin.python"
+},
+{
+"c": "47",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python constant.numeric.dec.python"
+},
+{
+"c": ",",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python punctuation.separator.element.python"
+},
+{
+"c": "11",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python constant.numeric.dec.python"
+},
+{
+"c": ",",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python punctuation.separator.element.python"
+},
+{
+"c": "42",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python constant.numeric.dec.python"
+},
+{
+"c": ",",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python punctuation.separator.element.python"
+},
+{
+"c": "13",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python constant.numeric.dec.python"
+},
+{
+"c": "]",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python punctuation.definition.list.end.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.end.python"
+},
+{
+"c": "woerter ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "{",
+"t": "source.python punctuation.definition.dict.begin.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "house",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.dict.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "Haus",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ",",
+"t": "source.python punctuation.separator.element.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "cat",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.dict.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "Katze",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ",",
+"t": "source.python punctuation.separator.element.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "black",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.dict.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "schwarz",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": "}",
+"t": "source.python punctuation.definition.dict.end.python"
+},
+{
+"c": "mydictionary ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "{",
+"t": "source.python punctuation.definition.dict.begin.python"
+},
+{
+"c": "    ",
+"t": "source.python"
+},
+{
+"c": "'",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "foo",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "'",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.dict.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "23",
+"t": "source.python constant.numeric.dec.python"
+},
+{
+"c": ",",
+"t": "source.python punctuation.separator.element.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "#",
+"t": "source.python comment.line.number-sign.python punctuation.definition.comment.python"
+},
+{
+"c": "comment",
+"t": "source.python comment.line.number-sign.python"
+},
+{
+"c": "    ",
+"t": "source.python"
+},
+{
+"c": "'",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "bar",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "'",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.dict.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "hello",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "#",
+"t": "source.python comment.line.number-sign.python punctuation.definition.comment.python"
+},
+{
+"c": "sqadsad",
+"t": "source.python comment.line.number-sign.python"
+},
+{
+"c": "}",
+"t": "source.python punctuation.definition.dict.end.python"
+},
+{
+"c": "def",
+"t": "source.python meta.function.python storage.type.function.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python"
+},
+{
+"c": "steuern",
+"t": "source.python meta.function.python entity.name.function.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.begin.python"
+},
+{
+"c": "einkommen",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.end.python"
+},
+{
+"c": ":",
+"t": "source.python meta.function.python punctuation.section.function.begin.python"
+},
+{
+"c": "\t",
+"t": "source.python"
+},
+{
+"c": "\"\"\"",
+"t": "source.python string.quoted.docstring.multi.python punctuation.definition.string.begin.python"
+},
+{
+"c": "Berechnung der zu zahlenden Steuern fuer ein zu versteuerndes Einkommen von x",
+"t": "source.python string.quoted.docstring.multi.python"
+},
+{
+"c": "\"\"\"",
+"t": "source.python string.quoted.docstring.multi.python punctuation.definition.string.end.python"
+},
+{
+"c": "\t",
+"t": "source.python"
+},
+{
+"c": "if",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " einkommen ",
+"t": "source.python"
+},
+{
+"c": "<=",
+"t": "source.python keyword.operator.comparison.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "8004",
+"t": "source.python constant.numeric.dec.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.colon.python"
+},
+{
+"c": "\t\t",
+"t": "source.python"
+},
+{
+"c": "return",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "0",
+"t": "source.python constant.numeric.dec.python"
+},
+{
+"c": "\t",
+"t": "source.python"
+},
+{
+"c": "elif",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " einkommen ",
+"t": "source.python"
+},
+{
+"c": "<=",
+"t": "source.python keyword.operator.comparison.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "13469",
+"t": "source.python constant.numeric.dec.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.colon.python"
+},
+{
+"c": "\t\ty ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "(",
+"t": "source.python punctuation.parenthesis.begin.python"
+},
+{
+"c": "einkommen ",
+"t": "source.python"
+},
+{
+"c": "-",
+"t": "source.python keyword.operator.arithmetic.python"
+},
+{
+"c": "8004.0",
+"t": "source.python constant.numeric.float.python"
+},
+{
+"c": ")",
+"t": "source.python punctuation.parenthesis.end.python"
+},
+{
+"c": "/",
+"t": "source.python keyword.operator.arithmetic.python"
+},
+{
+"c": "10000.0",
+"t": "source.python constant.numeric.float.python"
+},
+{
+"c": "\t\t",
+"t": "source.python"
+},
+{
+"c": "return",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "(",
+"t": "source.python punctuation.parenthesis.begin.python"
+},
+{
+"c": "912.17",
+"t": "source.python constant.numeric.float.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "*",
+"t": "source.python keyword.operator.arithmetic.python"
+},
+{
+"c": " y ",
+"t": "source.python"
+},
+{
+"c": "+",
+"t": "source.python keyword.operator.arithmetic.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "1400",
+"t": "source.python constant.numeric.dec.python"
+},
+{
+"c": ")",
+"t": "source.python punctuation.parenthesis.end.python"
+},
+{
+"c": "*",
+"t": "source.python keyword.operator.arithmetic.python"
+},
+{
+"c": "y",
+"t": "source.python"
+},
+{
+"c": "\t",
+"t": "source.python"
+},
+{
+"c": "else",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.colon.python"
+},
+{
+"c": "\t\t",
+"t": "source.python"
+},
+{
+"c": "return",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " einkommen ",
+"t": "source.python"
+},
+{
+"c": "*",
+"t": "source.python keyword.operator.arithmetic.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "0.44",
+"t": "source.python constant.numeric.float.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "-",
+"t": "source.python keyword.operator.arithmetic.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "15694",
+"t": "source.python constant.numeric.dec.python"
+},
+{
+"c": "def",
+"t": "source.python meta.function.python storage.type.function.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python"
+},
+{
+"c": "beliebig",
+"t": "source.python meta.function.python entity.name.function.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.begin.python"
+},
+{
+"c": "x",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": ",",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.separator.parameters.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "y",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": ",",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.separator.parameters.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "*",
+"t": "source.python meta.function.python meta.function.parameters.python keyword.operator.unpacking.parameter.python"
+},
+{
+"c": "mehr",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.end.python"
+},
+{
+"c": ":",
+"t": "source.python meta.function.python punctuation.section.function.begin.python"
+},
+{
+"c": "    ",
+"t": "source.python"
+},
+{
+"c": "print",
+"t": "source.python support.function.builtin.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "x=",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ",",
+"t": "source.python punctuation.separator.element.python"
+},
+{
+"c": " x",
+"t": "source.python"
+},
+{
+"c": ",",
+"t": "source.python punctuation.separator.element.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": ", x=",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ",",
+"t": "source.python punctuation.separator.element.python"
+},
+{
+"c": " y",
+"t": "source.python"
+},
+{
+"c": "    ",
+"t": "source.python"
+},
+{
+"c": "print",
+"t": "source.python support.function.builtin.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "mehr: ",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ",",
+"t": "source.python punctuation.separator.element.python"
+},
+{
+"c": " mehr",
+"t": "source.python"
+},
+{
+"c": "class",
+"t": "source.python meta.class.python storage.type.class.python"
+},
+{
+"c": " ",
+"t": "source.python meta.class.python"
+},
+{
+"c": "Memoize",
+"t": "source.python meta.class.python entity.name.type.class.python"
+},
+{
+"c": ":",
+"t": "source.python meta.class.python punctuation.section.class.begin.python"
+},
+{
+"c": "    ",
+"t": "source.python meta.function.python"
+},
+{
+"c": "def",
+"t": "source.python meta.function.python storage.type.function.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python"
+},
+{
+"c": "__init__",
+"t": "source.python meta.function.python support.function.magic.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.begin.python"
+},
+{
+"c": "self",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python variable.parameter.function.language.special.self.python"
+},
+{
+"c": ",",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.separator.parameters.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "fn",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.end.python"
+},
+{
+"c": ":",
+"t": "source.python meta.function.python punctuation.section.function.begin.python"
+},
+{
+"c": "        ",
+"t": "source.python"
+},
+{
+"c": "self",
+"t": "source.python variable.language.special.self.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "fn",
+"t": "source.python meta.member.access.python meta.attribute.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " fn",
+"t": "source.python"
+},
+{
+"c": "        ",
+"t": "source.python"
+},
+{
+"c": "self",
+"t": "source.python variable.language.special.self.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "memo",
+"t": "source.python meta.member.access.python meta.attribute.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "{",
+"t": "source.python punctuation.definition.dict.begin.python"
+},
+{
+"c": "}",
+"t": "source.python punctuation.definition.dict.end.python"
+},
+{
+"c": "    ",
+"t": "source.python meta.function.python"
+},
+{
+"c": "def",
+"t": "source.python meta.function.python storage.type.function.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python"
+},
+{
+"c": "__call__",
+"t": "source.python meta.function.python support.function.magic.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.begin.python"
+},
+{
+"c": "self",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python variable.parameter.function.language.special.self.python"
+},
+{
+"c": ",",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.separator.parameters.python"
+},
+{
+"c": " ",
+"t": "source.python meta.function.python meta.function.parameters.python"
+},
+{
+"c": "*",
+"t": "source.python meta.function.python meta.function.parameters.python keyword.operator.unpacking.parameter.python"
+},
+{
+"c": "args",
+"t": "source.python meta.function.python meta.function.parameters.python variable.parameter.function.language.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function.python meta.function.parameters.python punctuation.definition.parameters.end.python"
+},
+{
+"c": ":",
+"t": "source.python meta.function.python punctuation.section.function.begin.python"
+},
+{
+"c": "        ",
+"t": "source.python"
+},
+{
+"c": "if",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " args ",
+"t": "source.python"
+},
+{
+"c": "not",
+"t": "source.python keyword.operator.logical.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "in",
+"t": "source.python keyword.operator.logical.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "self",
+"t": "source.python variable.language.special.self.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "memo",
+"t": "source.python meta.member.access.python meta.attribute.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.colon.python"
+},
+{
+"c": "                ",
+"t": "source.python"
+},
+{
+"c": "self",
+"t": "source.python variable.language.special.self.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "memo",
+"t": "source.python meta.member.access.python meta.item-access.python meta.indexed-name.python"
+},
+{
+"c": "[",
+"t": "source.python meta.member.access.python meta.item-access.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": "args",
+"t": "source.python meta.member.access.python meta.item-access.python meta.item-access.arguments.python"
+},
+{
+"c": "]",
+"t": "source.python meta.member.access.python meta.item-access.python punctuation.definition.arguments.end.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "self",
+"t": "source.python variable.language.special.self.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "fn",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.generic.python"
+},
+{
+"c": "(",
+"t": "source.python meta.member.access.python meta.function-call.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": "*",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python keyword.operator.unpacking.arguments.python"
+},
+{
+"c": "args",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python"
+},
+{
+"c": ")",
+"t": "source.python meta.member.access.python meta.function-call.python punctuation.definition.arguments.end.python"
+},
+{
+"c": "        ",
+"t": "source.python"
+},
+{
+"c": "return",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "self",
+"t": "source.python variable.language.special.self.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "memo",
+"t": "source.python meta.member.access.python meta.item-access.python meta.indexed-name.python"
+},
+{
+"c": "[",
+"t": "source.python meta.member.access.python meta.item-access.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": "args",
+"t": "source.python meta.member.access.python meta.item-access.python meta.item-access.arguments.python"
+},
+{
+"c": "]",
+"t": "source.python meta.member.access.python meta.item-access.python punctuation.definition.arguments.end.python"
+},
+{
+"c": "res ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " re",
+"t": "source.python"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python punctuation.separator.period.python"
+},
+{
+"c": "search",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.generic.python"
+},
+{
+"c": "(",
+"t": "source.python meta.member.access.python meta.function-call.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": "r",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python storage.type.string.python"
+},
+{
+"c": "\"",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "(",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python support.other.parenthesis.regexp punctuation.parenthesis.begin.regexp"
+},
+{
+"c": "[",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python meta.character.set.regexp punctuation.character.set.begin.regexp constant.other.set.regexp"
+},
+{
+"c": "0-9-",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python meta.character.set.regexp constant.character.set.regexp"
+},
+{
+"c": "]",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python meta.character.set.regexp punctuation.character.set.end.regexp constant.other.set.regexp"
+},
+{
+"c": "*",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python keyword.operator.quantifier.regexp"
+},
+{
+"c": ")",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python support.other.parenthesis.regexp punctuation.parenthesis.end.regexp"
+},
+{
+"c": "\\s",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python support.other.escape.special.regexp"
+},
+{
+"c": "*",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python keyword.operator.quantifier.regexp"
+},
+{
+"c": "(",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python support.other.parenthesis.regexp punctuation.parenthesis.begin.regexp"
+},
+{
+"c": "[",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python meta.character.set.regexp punctuation.character.set.begin.regexp constant.other.set.regexp"
+},
+{
+"c": "A-Za-z",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python meta.character.set.regexp constant.character.set.regexp"
+},
+{
+"c": "]",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python meta.character.set.regexp punctuation.character.set.end.regexp constant.other.set.regexp"
+},
+{
+"c": "+",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python keyword.operator.quantifier.regexp"
+},
+{
+"c": ")",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python support.other.parenthesis.regexp punctuation.parenthesis.end.regexp"
+},
+{
+"c": ",",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python"
+},
+{
+"c": "\\s",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python support.other.escape.special.regexp"
+},
+{
+"c": "+",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python keyword.operator.quantifier.regexp"
+},
+{
+"c": "(",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python support.other.parenthesis.regexp punctuation.parenthesis.begin.regexp"
+},
+{
+"c": ".",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python support.other.match.any.regexp"
+},
+{
+"c": "*",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python keyword.operator.quantifier.regexp"
+},
+{
+"c": ")",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python support.other.parenthesis.regexp punctuation.parenthesis.end.regexp"
+},
+{
+"c": "\"",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python string.regexp.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ",",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python punctuation.separator.arguments.python"
+},
+{
+"c": " i",
+"t": "source.python meta.member.access.python meta.function-call.python meta.function-call.arguments.python"
+},
+{
+"c": ")",
+"t": "source.python meta.member.access.python meta.function-call.python punctuation.definition.arguments.end.python"
+},
+{
+"c": "while",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "True",
+"t": "source.python constant.language.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.colon.python"
+},
+{
+"c": "    ",
+"t": "source.python"
+},
+{
+"c": "try",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.colon.python"
+},
+{
+"c": "        n ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "raw_input",
+"t": "source.python meta.function-call.python variable.legacy.builtin.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": "\"",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "Number: ",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.end.python"
+},
+{
+"c": "        n ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "int",
+"t": "source.python meta.function-call.python support.type.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": "n",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.end.python"
+},
+{
+"c": "        ",
+"t": "source.python"
+},
+{
+"c": "break",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": "    ",
+"t": "source.python"
+},
+{
+"c": "except",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "ValueError",
+"t": "source.python support.type.exception.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.colon.python"
+},
+{
+"c": "        ",
+"t": "source.python"
+},
+{
+"c": "print",
+"t": "source.python meta.function-call.python support.function.builtin.python"
+},
+{
+"c": "(",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.begin.python"
+},
+{
+"c": "\"",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "Not a number",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python meta.function-call.python meta.function-call.arguments.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ")",
+"t": "source.python meta.function-call.python punctuation.definition.arguments.end.python"
+},
+{
+"c": "async",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "with",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "EXPR",
+"t": "source.python constant.other.caps.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "as",
+"t": "source.python keyword.control.flow.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "VAR",
+"t": "source.python constant.other.caps.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.colon.python"
+},
+{
+"c": "    ",
+"t": "source.python"
+},
+{
+"c": "BLOCK",
+"t": "source.python constant.other.caps.python"
+},
+{
+"c": "#",
+"t": "source.python comment.line.number-sign.python punctuation.definition.comment.python"
+},
+{
+"c": " Comments in dictionary items should be colorized accordingly",
+"t": "source.python comment.line.number-sign.python"
+},
+{
+"c": "my_dictionary ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "{",
+"t": "source.python punctuation.definition.dict.begin.python"
+},
+{
+"c": "    ",
+"t": "source.python"
+},
+{
+"c": "'",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "foo",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "'",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.dict.python"
+},
+{
+"c": "23",
+"t": "source.python constant.numeric.dec.python"
+},
+{
+"c": ",",
+"t": "source.python punctuation.separator.element.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "#",
+"t": "source.python comment.line.number-sign.python punctuation.definition.comment.python"
+},
+{
+"c": " this should be colorized as comment",
+"t": "source.python comment.line.number-sign.python"
+},
+{
+"c": "    ",
+"t": "source.python"
+},
+{
+"c": "'",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "bar",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "'",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": ":",
+"t": "source.python punctuation.separator.dict.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.begin.python"
+},
+{
+"c": "foobar",
+"t": "source.python string.quoted.single.python"
+},
+{
+"c": "\"",
+"t": "source.python string.quoted.single.python punctuation.definition.string.end.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "#",
+"t": "source.python comment.line.number-sign.python punctuation.definition.comment.python"
+},
+{
+"c": "this should be colorized as comment",
+"t": "source.python comment.line.number-sign.python"
+},
+{
+"c": "}",
+"t": "source.python punctuation.definition.dict.end.python"
+},
+{
+"c": "#",
+"t": "source.python comment.line.number-sign.python punctuation.definition.comment.python"
+},
+{
+"c": " test raw strings",
+"t": "source.python comment.line.number-sign.python"
+},
+{
+"c": "text ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "r",
+"t": "source.python string.regexp.quoted.multi.python storage.type.string.python"
+},
+{
+"c": "\"\"\"",
+"t": "source.python string.regexp.quoted.multi.python punctuation.definition.string.begin.python"
+},
+{
+"c": "interval ``",
+"t": "source.python string.regexp.quoted.multi.python"
+},
+{
+"c": "[",
+"t": "source.python string.regexp.quoted.multi.python meta.character.set.regexp punctuation.character.set.begin.regexp constant.other.set.regexp"
+},
+{
+"c": "1,2)`` leads to",
+"t": "source.python string.regexp.quoted.multi.python meta.character.set.regexp constant.character.set.regexp"
+},
+{
+"c": "\"\"\"",
+"t": "source.python string.regexp.quoted.multi.python punctuation.definition.string.end.python"
+},
+{
+"c": "highlight_error ",
+"t": "source.python"
+},
+{
+"c": "=",
+"t": "source.python keyword.operator.assignment.python"
+},
+{
+"c": " ",
+"t": "source.python"
+},
+{
+"c": "True",
+"t": "source.python constant.language.python"
+},
+{
+"c": "#",
+"t": "source.python comment.line.number-sign.python punctuation.definition.comment.python"
+},
+{
+"c": " highlight doctests",
+"t": "source.python comment.line.number-sign.python"
+},
+{
+"c": "r",
+"t": "source.python string.quoted.docstring.raw.multi.python storage.type.string.python"
+},
+{
+"c": "'''",
+"t": "source.python string.quoted.docstring.raw.multi.python punctuation.definition.string.begin.python"
+},
+{
+"c": "Module docstring",
+"t": "source.python string.quoted.docstring.raw.multi.python"
+},
+{
+"c": "    Some text followed by code sample:",
+"t": "source.python string.quoted.docstring.raw.multi.python"
+},
+{
+"c": "    ",
+"t": "source.python string.quoted.docstring.raw.multi.python"
+},
+{
+"c": ">>> ",
+"t": "source.python string.quoted.docstring.raw.multi.python keyword.control.flow.python"
+},
+{
+"c": "for a in foo(2, b=1,",
+"t": "source.python string.quoted.docstring.raw.multi.python"
+},
+{
+"c": "    ",
+"t": "source.python string.quoted.docstring.raw.multi.python"
+},
+{
+"c": "... ",
+"t": "source.python string.quoted.docstring.raw.multi.python keyword.control.flow.python"
+},
+{
+"c": "                c=3):",
+"t": "source.python string.quoted.docstring.raw.multi.python"
+},
+{
+"c": "    ",
+"t": "source.python string.quoted.docstring.raw.multi.python"
+},
+{
+"c": "... ",
+"t": "source.python string.quoted.docstring.raw.multi.python keyword.control.flow.python"
+},
+{
+"c": "  print(a)",
+"t": "source.python string.quoted.docstring.raw.multi.python"
+},
+{
+"c": "    0",
+"t": "source.python string.quoted.docstring.raw.multi.python"
+},
+{
+"c": "    1",
+"t": "source.python string.quoted.docstring.raw.multi.python"
+},
+{
+"c": "'''",
+"t": "source.python string.quoted.docstring.raw.multi.python punctuation.definition.string.end.python"
+}
+]

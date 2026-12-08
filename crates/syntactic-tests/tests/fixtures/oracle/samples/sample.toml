@@ -1,0 +1,21 @@
+# A package manifest
+[package]
+name = "orbit"
+version = "0.3.1"
+authors = ["Ada <ada@example.com>"]
+edition = 2024
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1.38", optional = true }
+
+[[bin]]
+name = "orbit-cli"
+path = 'src/main.rs'
+started = 1979-05-27T07:32:00Z
+ratio = 0.75
+enabled = true
+matrix = [ [1, 2], [3, 4] ]
+multiline = """
+two lines
+"""

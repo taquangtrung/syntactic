@@ -1,0 +1,294 @@
+[
+{
+"c": "var",
+"t": "source.swift keyword.other.declaration-specifier.swift"
+},
+{
+"c": " teamScore ",
+"t": "source.swift"
+},
+{
+"c": "=",
+"t": "source.swift keyword.operator.custom.infix.swift"
+},
+{
+"c": " ",
+"t": "source.swift"
+},
+{
+"c": "0",
+"t": "source.swift constant.numeric.integer.decimal.swift"
+},
+{
+"c": "var",
+"t": "source.swift keyword.other.declaration-specifier.swift"
+},
+{
+"c": " greeting ",
+"t": "source.swift"
+},
+{
+"c": "=",
+"t": "source.swift keyword.operator.custom.infix.swift"
+},
+{
+"c": " ",
+"t": "source.swift"
+},
+{
+"c": "\"",
+"t": "source.swift string.quoted.double.single-line.swift punctuation.definition.string.begin.swift"
+},
+{
+"c": "Hello!",
+"t": "source.swift string.quoted.double.single-line.swift"
+},
+{
+"c": "\"",
+"t": "source.swift string.quoted.double.single-line.swift punctuation.definition.string.end.swift"
+},
+{
+"c": "var",
+"t": "source.swift keyword.other.declaration-specifier.swift"
+},
+{
+"c": " multiLineString ",
+"t": "source.swift"
+},
+{
+"c": "=",
+"t": "source.swift keyword.operator.custom.infix.swift"
+},
+{
+"c": " ",
+"t": "source.swift"
+},
+{
+"c": "\"\"\"",
+"t": "source.swift string.quoted.double.block.swift punctuation.definition.string.begin.swift"
+},
+{
+"c": "    This is a multi-line string!",
+"t": "source.swift string.quoted.double.block.swift"
+},
+{
+"c": "\"\"\"",
+"t": "source.swift string.quoted.double.block.swift punctuation.definition.string.end.swift"
+},
+{
+"c": "func",
+"t": "source.swift meta.definition.function.swift storage.type.function.swift"
+},
+{
+"c": " ",
+"t": "source.swift meta.definition.function.swift"
+},
+{
+"c": "hasAnyMatches",
+"t": "source.swift meta.definition.function.swift entity.name.function.swift"
+},
+{
+"c": "(",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift punctuation.definition.parameters.begin.swift"
+},
+{
+"c": "list",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift variable.parameter.function.swift entity.name.function.swift"
+},
+{
+"c": ": ",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift"
+},
+{
+"c": "[",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift punctuation.section.collection-type.begin.swift"
+},
+{
+"c": "Int",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift support.type.swift"
+},
+{
+"c": "]",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift punctuation.section.collection-type.end.swift"
+},
+{
+"c": ", ",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift"
+},
+{
+"c": "condition",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift variable.parameter.function.swift entity.name.function.swift"
+},
+{
+"c": ": ",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift"
+},
+{
+"c": "(",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift punctuation.section.tuple-type.begin.swift"
+},
+{
+"c": "Int",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift support.type.swift"
+},
+{
+"c": ")",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift punctuation.section.tuple-type.end.swift"
+},
+{
+"c": " ",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift"
+},
+{
+"c": "->",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift keyword.operator.type.function.swift"
+},
+{
+"c": " ",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift"
+},
+{
+"c": "Bool",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift support.type.swift"
+},
+{
+"c": ")",
+"t": "source.swift meta.definition.function.swift meta.parameter-clause.swift punctuation.definition.parameters.end.swift"
+},
+{
+"c": " ",
+"t": "source.swift meta.definition.function.swift"
+},
+{
+"c": "->",
+"t": "source.swift meta.definition.function.swift meta.function-result.swift keyword.operator.function-result.swift"
+},
+{
+"c": " ",
+"t": "source.swift meta.definition.function.swift meta.function-result.swift"
+},
+{
+"c": "Bool",
+"t": "source.swift meta.definition.function.swift meta.function-result.swift support.type.swift"
+},
+{
+"c": " ",
+"t": "source.swift meta.definition.function.swift meta.function-result.swift"
+},
+{
+"c": "{",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift punctuation.section.function.begin.swift"
+},
+{
+"c": "    ",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift"
+},
+{
+"c": "for",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift keyword.control.loop.swift"
+},
+{
+"c": " item ",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift"
+},
+{
+"c": "in",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift keyword.control.loop.swift"
+},
+{
+"c": " list ",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift"
+},
+{
+"c": "{",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift punctuation.section.scope.begin.swift"
+},
+{
+"c": "        ",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift"
+},
+{
+"c": "if",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift keyword.control.branch.swift"
+},
+{
+"c": " ",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift"
+},
+{
+"c": "condition",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift meta.function-call.swift support.function.any-method.swift"
+},
+{
+"c": "(",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift meta.function-call.swift punctuation.definition.arguments.begin.swift"
+},
+{
+"c": "item",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift meta.function-call.swift"
+},
+{
+"c": ")",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift meta.function-call.swift punctuation.definition.arguments.end.swift"
+},
+{
+"c": " ",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift"
+},
+{
+"c": "{",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift punctuation.section.scope.begin.swift"
+},
+{
+"c": "            ",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift"
+},
+{
+"c": "return",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift keyword.control.transfer.swift"
+},
+{
+"c": " ",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift"
+},
+{
+"c": "true",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift constant.language.boolean.swift"
+},
+{
+"c": "        ",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift"
+},
+{
+"c": "}",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift punctuation.section.scope.end.swift"
+},
+{
+"c": "    ",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift"
+},
+{
+"c": "}",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift punctuation.section.scope.end.swift"
+},
+{
+"c": "    ",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift"
+},
+{
+"c": "return",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift keyword.control.transfer.swift"
+},
+{
+"c": " ",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift"
+},
+{
+"c": "false",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift constant.language.boolean.swift"
+},
+{
+"c": "}",
+"t": "source.swift meta.definition.function.swift meta.definition.function.body.swift punctuation.section.function.end.swift"
+}
+]

@@ -1,0 +1,166 @@
+[
+{
+"c": "#!",
+"t": "source.shell comment.line.number-sign.shell meta.shebang.shell punctuation.definition.comment.shebang.shell"
+},
+{
+"c": "/usr/bin/env bash",
+"t": "source.shell comment.line.number-sign.shell meta.shebang.shell"
+},
+{
+"c": "declare",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell storage.modifier.declare.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell"
+},
+{
+"c": "-A",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell string.unquoted.argument.shell constant.other.option.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell"
+},
+{
+"c": "juices",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell variable.other.assignment.shell"
+},
+{
+"c": "=",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell keyword.operator.assignment.shell"
+},
+{
+"c": "(",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell punctuation.definition.array.shell"
+},
+{
+"c": "    ",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell"
+},
+{
+"c": "[",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell punctuation.definition.bracket.named-array.shell"
+},
+{
+"c": "'apple'",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell string.unquoted.shell entity.other.attribute-name.bracket.shell"
+},
+{
+"c": "]",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell punctuation.definition.bracket.named-array.shell"
+},
+{
+"c": "=",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell punctuation.definition.assignment.shell"
+},
+{
+"c": "'",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell string.quoted.single.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "Apple Juice",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell string.quoted.single.shell"
+},
+{
+"c": "'",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell string.quoted.single.shell punctuation.definition.string.end.shell"
+},
+{
+"c": "    ",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell"
+},
+{
+"c": "[",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell punctuation.definition.bracket.named-array.shell"
+},
+{
+"c": "'orange'",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell string.unquoted.shell entity.other.attribute-name.bracket.shell"
+},
+{
+"c": "]",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell punctuation.definition.bracket.named-array.shell"
+},
+{
+"c": "=",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell punctuation.definition.assignment.shell"
+},
+{
+"c": "'",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell string.quoted.single.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "Orange Juice",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell string.quoted.single.shell"
+},
+{
+"c": "'",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell string.quoted.single.shell punctuation.definition.string.end.shell"
+},
+{
+"c": ")",
+"t": "source.shell meta.statement.shell meta.expression.assignment.modified.shell punctuation.definition.array.shell"
+},
+{
+"c": "#",
+"t": "source.shell comment.line.number-sign.shell punctuation.definition.comment.shell"
+},
+{
+"c": " This is a comment",
+"t": "source.shell comment.line.number-sign.shell"
+},
+{
+"c": "echo",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.statement.command.name.shell entity.name.function.call.shell entity.name.command.shell support.function.builtin.shell"
+},
+{
+"c": " ",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "$",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.variable.shell"
+},
+{
+"c": "{",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.section.bracket.curly.variable.begin.shell punctuation.definition.variable.shell"
+},
+{
+"c": "juices",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell meta.parameter-expansion variable.other.normal.shell"
+},
+{
+"c": "[",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell meta.parameter-expansion punctuation.section.array.shell"
+},
+{
+"c": "'",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell meta.parameter-expansion string.quoted.single.shell punctuation.definition.string.begin.shell"
+},
+{
+"c": "apple",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell meta.parameter-expansion string.quoted.single.shell"
+},
+{
+"c": "'",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell meta.parameter-expansion string.quoted.single.shell punctuation.definition.string.end.shell"
+},
+{
+"c": "]",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell meta.parameter-expansion punctuation.section.array.shell"
+},
+{
+"c": "}",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.section.bracket.curly.variable.end.shell punctuation.definition.variable.shell"
+},
+{
+"c": "\"",
+"t": "source.shell meta.statement.shell meta.statement.command.shell meta.argument.shell string.quoted.double.shell punctuation.definition.string.end.shell"
+}
+]

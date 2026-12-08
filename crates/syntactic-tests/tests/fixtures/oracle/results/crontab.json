@@ -1,0 +1,207 @@
+{
+ "scope": "text.crontab",
+ "lines": [
+  [
+   [
+    0,
+    "text.crontab comment.line.number-sign.crontab punctuation.definition.comment.crontab"
+   ],
+   [
+    1,
+    "text.crontab comment.line.number-sign.crontab"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.crontab meta.environment-assign.crontab variable.other.environment.crontab"
+   ],
+   [
+    5,
+    "text.crontab meta.environment-assign.crontab keyword.operator.assign.crontab"
+   ],
+   [
+    6,
+    "text.crontab meta.environment-assign.crontab string.quoted.other.value.crontab"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.crontab meta.environment-assign.crontab variable.other.environment.crontab variable.language.mailto.crontab"
+   ],
+   [
+    6,
+    "text.crontab meta.environment-assign.crontab keyword.operator.assign.crontab"
+   ],
+   [
+    7,
+    "text.crontab meta.environment-assign.crontab string.quoted.other.value.crontab"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.crontab"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.crontab meta.schedule.crontab constant.numeric.minute.crontab"
+   ],
+   [
+    3,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    4,
+    "text.crontab meta.schedule.crontab constant.numeric.hour.crontab"
+   ],
+   [
+    5,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    6,
+    "text.crontab meta.schedule.crontab constant.numeric.day-of-month.crontab"
+   ],
+   [
+    7,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    8,
+    "text.crontab meta.schedule.crontab constant.numeric.month.crontab"
+   ],
+   [
+    9,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    10,
+    "text.crontab meta.schedule.crontab constant.numeric.day-of-week.crontab"
+   ],
+   [
+    11,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    12,
+    "text.crontab meta.schedule.crontab string.unquoted.command.crontab"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.crontab meta.schedule.crontab constant.numeric.minute.crontab"
+   ],
+   [
+    1,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    2,
+    "text.crontab meta.schedule.crontab constant.numeric.hour.crontab"
+   ],
+   [
+    3,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    4,
+    "text.crontab meta.schedule.crontab constant.numeric.day-of-month.crontab"
+   ],
+   [
+    5,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    6,
+    "text.crontab meta.schedule.crontab constant.numeric.month.crontab"
+   ],
+   [
+    7,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    8,
+    "text.crontab meta.schedule.crontab constant.numeric.day-of-week.crontab"
+   ],
+   [
+    11,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    12,
+    "text.crontab meta.schedule.crontab string.unquoted.command.crontab"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.crontab meta.schedule.crontab constant.numeric.minute.crontab"
+   ],
+   [
+    2,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    3,
+    "text.crontab meta.schedule.crontab constant.numeric.hour.crontab"
+   ],
+   [
+    4,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    5,
+    "text.crontab meta.schedule.crontab constant.numeric.day-of-month.crontab"
+   ],
+   [
+    6,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    7,
+    "text.crontab meta.schedule.crontab constant.numeric.month.crontab"
+   ],
+   [
+    8,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    9,
+    "text.crontab meta.schedule.crontab constant.numeric.day-of-week.crontab"
+   ],
+   [
+    10,
+    "text.crontab meta.schedule.crontab"
+   ],
+   [
+    11,
+    "text.crontab meta.schedule.crontab string.unquoted.command.crontab"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.crontab meta.schedule.crontab keyword.other.special.schedule.crontab"
+   ],
+   [
+    7,
+    "text.crontab meta.schedule.crontab string.unquoted.command.crontab"
+   ]
+  ],
+  [
+   [
+    0,
+    "text.crontab meta.schedule.crontab keyword.other.special.schedule.crontab"
+   ],
+   [
+    6,
+    "text.crontab meta.schedule.crontab string.unquoted.command.crontab"
+   ]
+  ]
+ ]
+}

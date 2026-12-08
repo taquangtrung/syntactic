@@ -1,0 +1,1238 @@
+[
+{
+"c": "let",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "keyCode",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "0",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "if",
+"t": "source.ts keyword.control.conditional.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": "!",
+"t": "source.ts keyword.operator.logical.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": "keyCode",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "===",
+"t": "source.ts keyword.operator.comparison.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "8",
+"t": "source.ts constant.numeric.decimal.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "||",
+"t": "source.ts keyword.operator.logical.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": "keyCode",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": ">=",
+"t": "source.ts keyword.operator.relational.ts"
+},
+{
+"c": "48",
+"t": "source.ts constant.numeric.decimal.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "&&",
+"t": "source.ts keyword.operator.logical.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "keyCode",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": "<=",
+"t": "source.ts keyword.operator.relational.ts"
+},
+{
+"c": "57",
+"t": "source.ts constant.numeric.decimal.ts"
+},
+{
+"c": ")))",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "{}",
+"t": "source.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "for",
+"t": "source.ts keyword.control.loop.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": "let",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "i",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": "0",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "i",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": "<",
+"t": "source.ts keyword.operator.relational.ts"
+},
+{
+"c": "5",
+"t": "source.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "i",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": "++",
+"t": "source.ts keyword.operator.increment.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "{}",
+"t": "source.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "for",
+"t": "source.ts keyword.control.loop.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": "var",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "i",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": "0",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "i",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": "<",
+"t": "source.ts keyword.operator.relational.ts"
+},
+{
+"c": "5",
+"t": "source.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "i",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": "++",
+"t": "source.ts keyword.operator.increment.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "{}",
+"t": "source.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "for",
+"t": "source.ts keyword.control.loop.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": "let",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "i",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": "0",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "i",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": "<",
+"t": "source.ts keyword.operator.relational.ts"
+},
+{
+"c": "5",
+"t": "source.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "i",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": "++",
+"t": "source.ts keyword.operator.increment.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "{}",
+"t": "source.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "for",
+"t": "source.ts keyword.control.loop.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "i",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": "<",
+"t": "source.ts keyword.operator.relational.ts"
+},
+{
+"c": "5",
+"t": "source.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "{}",
+"t": "source.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "for",
+"t": "source.ts keyword.control.loop.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": "let",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "i",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": "0",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "1",
+"t": "source.ts constant.numeric.decimal.ts"
+},
+{
+"c": "+",
+"t": "source.ts keyword.operator.arithmetic.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "i",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": "<<",
+"t": "source.ts keyword.operator.bitwise.shift.ts"
+},
+{
+"c": "5",
+"t": "source.ts constant.numeric.decimal.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "<",
+"t": "source.ts keyword.operator.relational.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "5",
+"t": "source.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "i",
+"t": "source.ts variable.other.readwrite.ts"
+},
+{
+"c": "++",
+"t": "source.ts keyword.operator.increment.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.brace.round.ts"
+},
+{
+"c": " ",
+"t": "source.ts"
+},
+{
+"c": "{}",
+"t": "source.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "var",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "p",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "1",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": "?",
+"t": "source.ts meta.var.expr.ts keyword.operator.ternary.ts"
+},
+{
+"c": "2",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.var.expr.ts keyword.operator.ternary.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts meta.brace.round.ts"
+},
+{
+"c": "3",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": "<",
+"t": "source.ts meta.var.expr.ts keyword.operator.relational.ts"
+},
+{
+"c": "4",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": "?",
+"t": "source.ts meta.var.expr.ts keyword.operator.ternary.ts"
+},
+{
+"c": "5",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.var.expr.ts keyword.operator.ternary.ts"
+},
+{
+"c": "6",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts meta.brace.round.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "class",
+"t": "source.ts meta.class.ts storage.type.class.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "A",
+"t": "source.ts meta.class.ts entity.name.type.class.ts"
+},
+{
+"c": "<",
+"t": "source.ts meta.class.ts meta.type.parameters.ts punctuation.definition.typeparameters.begin.ts"
+},
+{
+"c": "X",
+"t": "source.ts meta.class.ts meta.type.parameters.ts entity.name.type.ts"
+},
+{
+"c": ",",
+"t": "source.ts meta.class.ts meta.type.parameters.ts punctuation.separator.comma.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.type.parameters.ts"
+},
+{
+"c": "Y",
+"t": "source.ts meta.class.ts meta.type.parameters.ts entity.name.type.ts"
+},
+{
+"c": ">",
+"t": "source.ts meta.class.ts meta.type.parameters.ts punctuation.definition.typeparameters.end.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "{",
+"t": "source.ts meta.class.ts punctuation.definition.block.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.class.ts punctuation.definition.block.ts"
+},
+{
+"c": "class",
+"t": "source.ts meta.class.ts storage.type.class.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "A1",
+"t": "source.ts meta.class.ts entity.name.type.class.ts"
+},
+{
+"c": "<",
+"t": "source.ts meta.class.ts meta.type.parameters.ts punctuation.definition.typeparameters.begin.ts"
+},
+{
+"c": "T",
+"t": "source.ts meta.class.ts meta.type.parameters.ts entity.name.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.type.parameters.ts"
+},
+{
+"c": "extends",
+"t": "source.ts meta.class.ts meta.type.parameters.ts storage.modifier.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.type.parameters.ts"
+},
+{
+"c": "{",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts punctuation.definition.block.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts meta.field.declaration.ts"
+},
+{
+"c": "a",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts meta.field.declaration.ts meta.definition.property.ts entity.name.function.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts meta.field.declaration.ts meta.type.annotation.ts keyword.operator.type.annotation.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts meta.field.declaration.ts meta.type.annotation.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts meta.field.declaration.ts meta.type.annotation.ts meta.type.function.ts meta.parameters.ts punctuation.definition.parameters.begin.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts meta.field.declaration.ts meta.type.annotation.ts meta.type.function.ts meta.parameters.ts punctuation.definition.parameters.end.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts meta.field.declaration.ts meta.type.annotation.ts"
+},
+{
+"c": "=>",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts meta.field.declaration.ts meta.type.annotation.ts meta.type.function.return.ts storage.type.function.arrow.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts meta.field.declaration.ts meta.type.annotation.ts meta.type.function.return.ts"
+},
+{
+"c": "string",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts meta.field.declaration.ts meta.type.annotation.ts meta.type.function.return.ts support.type.primitive.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts meta.field.declaration.ts meta.type.annotation.ts meta.type.function.return.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.class.ts meta.type.parameters.ts meta.object.type.ts punctuation.definition.block.ts"
+},
+{
+"c": ">",
+"t": "source.ts meta.class.ts meta.type.parameters.ts punctuation.definition.typeparameters.end.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "{",
+"t": "source.ts meta.class.ts punctuation.definition.block.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.class.ts punctuation.definition.block.ts"
+},
+{
+"c": "class",
+"t": "source.ts meta.class.ts storage.type.class.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "B",
+"t": "source.ts meta.class.ts entity.name.type.class.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "{",
+"t": "source.ts meta.class.ts punctuation.definition.block.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.class.ts punctuation.definition.block.ts"
+},
+{
+"c": "class",
+"t": "source.ts meta.class.ts storage.type.class.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "C",
+"t": "source.ts meta.class.ts entity.name.type.class.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "{",
+"t": "source.ts meta.class.ts punctuation.definition.block.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.class.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.class.ts punctuation.definition.block.ts"
+},
+{
+"c": "function",
+"t": "source.ts meta.function.ts storage.type.function.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts"
+},
+{
+"c": "foo",
+"t": "source.ts meta.function.ts meta.definition.function.ts entity.name.function.ts"
+},
+{
+"c": "<",
+"t": "source.ts meta.function.ts meta.type.parameters.ts punctuation.definition.typeparameters.begin.ts"
+},
+{
+"c": "T",
+"t": "source.ts meta.function.ts meta.type.parameters.ts entity.name.type.ts"
+},
+{
+"c": ">",
+"t": "source.ts meta.function.ts meta.type.parameters.ts punctuation.definition.typeparameters.end.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.function.ts meta.parameters.ts punctuation.definition.parameters.begin.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.function.ts meta.parameters.ts punctuation.definition.parameters.end.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts"
+},
+{
+"c": "{",
+"t": "source.ts meta.function.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.block.ts"
+},
+{
+"c": "return",
+"t": "source.ts meta.function.ts meta.block.ts keyword.control.flow.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.function.ts meta.block.ts"
+},
+{
+"c": "1",
+"t": "source.ts meta.function.ts meta.block.ts constant.numeric.decimal.ts"
+},
+{
+"c": ";",
+"t": "source.ts meta.function.ts meta.block.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "}",
+"t": "source.ts meta.function.ts meta.block.ts punctuation.definition.block.ts"
+},
+{
+"c": "let",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "x1",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts keyword.operator.type.annotation.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts"
+},
+{
+"c": "A",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts entity.name.type.ts"
+},
+{
+"c": "<",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts punctuation.definition.typeparameters.begin.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts meta.type.function.ts meta.parameters.ts punctuation.definition.parameters.begin.ts"
+},
+{
+"c": "param",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts meta.type.function.ts meta.parameters.ts variable.parameter.ts"
+},
+{
+"c": "?",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts meta.type.function.ts meta.parameters.ts keyword.operator.optional.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts meta.type.function.ts meta.parameters.ts meta.type.annotation.ts keyword.operator.type.annotation.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts meta.type.function.ts meta.parameters.ts meta.type.annotation.ts"
+},
+{
+"c": "number",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts meta.type.function.ts meta.parameters.ts meta.type.annotation.ts support.type.primitive.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts meta.type.function.ts meta.parameters.ts punctuation.definition.parameters.end.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts"
+},
+{
+"c": "=>",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts meta.type.function.return.ts storage.type.function.arrow.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts meta.type.function.return.ts"
+},
+{
+"c": "void",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts meta.type.function.return.ts support.type.primitive.ts"
+},
+{
+"c": ",",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts punctuation.separator.comma.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts"
+},
+{
+"c": "B",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts entity.name.type.ts"
+},
+{
+"c": ">",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts punctuation.definition.typeparameters.end.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "let",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "x2",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts keyword.operator.type.annotation.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts"
+},
+{
+"c": "A",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts entity.name.type.ts"
+},
+{
+"c": "<",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts punctuation.definition.typeparameters.begin.ts"
+},
+{
+"c": "C",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts entity.name.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts"
+},
+{
+"c": "|",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts keyword.operator.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts"
+},
+{
+"c": "B",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts entity.name.type.ts"
+},
+{
+"c": ",",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts punctuation.separator.comma.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts"
+},
+{
+"c": "C",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts entity.name.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts"
+},
+{
+"c": "&",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts keyword.operator.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts"
+},
+{
+"c": "B",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts entity.name.type.ts"
+},
+{
+"c": ">",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.type.annotation.ts meta.type.parameters.ts punctuation.definition.typeparameters.end.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "const",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "t",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.constant.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "1",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "<",
+"t": "source.ts meta.var.expr.ts keyword.operator.relational.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "(",
+"t": "source.ts meta.var.expr.ts meta.brace.round.ts"
+},
+{
+"c": "5",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": ">",
+"t": "source.ts meta.var.expr.ts keyword.operator.relational.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "10",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "?",
+"t": "source.ts meta.var.expr.ts keyword.operator.ternary.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "1",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": ":",
+"t": "source.ts meta.var.expr.ts keyword.operator.ternary.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "2",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": ")",
+"t": "source.ts meta.var.expr.ts meta.brace.round.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+},
+{
+"c": "var",
+"t": "source.ts meta.var.expr.ts storage.type.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "f6",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts meta.definition.variable.ts variable.other.readwrite.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts meta.var-single-variable.expr.ts"
+},
+{
+"c": "=",
+"t": "source.ts meta.var.expr.ts keyword.operator.assignment.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "1",
+"t": "source.ts meta.var.expr.ts constant.numeric.decimal.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "<",
+"t": "source.ts meta.var.expr.ts keyword.operator.relational.ts"
+},
+{
+"c": " ",
+"t": "source.ts meta.var.expr.ts"
+},
+{
+"c": "foo",
+"t": "source.ts meta.var.expr.ts meta.function-call.ts entity.name.function.ts"
+},
+{
+"c": "<",
+"t": "source.ts meta.var.expr.ts meta.type.parameters.ts punctuation.definition.typeparameters.begin.ts"
+},
+{
+"c": "string",
+"t": "source.ts meta.var.expr.ts meta.type.parameters.ts support.type.primitive.ts"
+},
+{
+"c": ">",
+"t": "source.ts meta.var.expr.ts meta.type.parameters.ts punctuation.definition.typeparameters.end.ts"
+},
+{
+"c": "()",
+"t": "source.ts meta.var.expr.ts meta.brace.round.ts"
+},
+{
+"c": ";",
+"t": "source.ts punctuation.terminator.statement.ts"
+}
+]

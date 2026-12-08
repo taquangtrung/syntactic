@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package orbit.v1;
+
+import "google/protobuf/timestamp.proto";
+
+option go_package = "example.com/orbit/v1";
+
+// A point in the plane.
+message Point {
+  double x = 1;
+  double y = 2;
+  repeated string labels = 3;
+  map<string, int32> counts = 4;
+  google.protobuf.Timestamp seen = 5;
+}
+
+enum Kind {
+  KIND_UNSPECIFIED = 0;
+  KIND_CIRCLE = 1;
+}
+
+service Orbits {
+  rpc GetPoint(GetPointRequest) returns (Point);
+  rpc Watch(stream Point) returns (stream Point) {}
+}

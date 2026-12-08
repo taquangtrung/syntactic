@@ -1,0 +1,28 @@
+package orbit:geometry@0.3.1;
+
+/// Points and shapes.
+interface shapes {
+    record point {
+        x: f64,
+        y: f64,
+    }
+
+    variant shape {
+        circle(f64),
+        square(f64),
+    }
+
+    enum kind { circle, square }
+
+    resource canvas {
+        constructor(width: u32, height: u32);
+        draw: func(s: shape) -> result<_, string>;
+    }
+
+    distance: func(a: point, b: point) -> f64;
+}
+
+world orbit {
+    import shapes;
+    export run: func(args: list<string>) -> option<u32>;
+}

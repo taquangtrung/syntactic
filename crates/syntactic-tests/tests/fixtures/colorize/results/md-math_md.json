@@ -1,0 +1,2402 @@
+[
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": " Should highlight math blocks ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "theta",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "md",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "theta",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "%",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex comment.line.math.tex punctuation.definition.comment.math.tex"
+},
+{
+"c": " comment",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex comment.line.math.tex"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "md",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "relax",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "x",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.curly"
+},
+{
+"c": " = ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "int_",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "-",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.math.operator.latex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "infty",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex constant.character.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "^",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "infty",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": "    ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "hat",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "xi",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": "\\,e",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "^",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "2",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "pi",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": " i ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "xi",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": " x",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.curly"
+},
+{
+"c": "    \\,d",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "xi",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "%",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown comment.line.math.tex punctuation.definition.comment.math.tex"
+},
+{
+"c": " comment",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown comment.line.math.tex"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "md",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": "x = ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "1.1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "int_",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "md",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "begin",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "smallmatrix",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "   ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": " & ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "2",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown line.separator.math.tex punctuation.line.separator.math.tex"
+},
+{
+"c": "   ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "4",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": " & ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "3",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "end",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "smallmatrix",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": "x = a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "_",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "0",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "+",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "frac",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "_",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "+",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "frac",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "_",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "2",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "+",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "frac",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "_",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "3",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "+",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": " a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "_",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "4",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "}}}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.curly"
+},
+{
+"c": "$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "displaystyle",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex constant.numeric.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "+",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.math.operator.latex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "frac",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "q",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex meta.function.math.tex"
+},
+{
+"c": "^",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex meta.function.math.tex punctuation.math.operator.latex"
+},
+{
+"c": "2",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex meta.function.math.tex constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.math.begin.bracket.curly"
+},
+{
+"c": "(",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.math.begin.bracket.round"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex constant.numeric.math.tex"
+},
+{
+"c": "-",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.math.operator.latex"
+},
+{
+"c": "q",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": ")",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.math.end.bracket.round"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "+",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "frac",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "q",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "^",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.math.operator.latex"
+},
+{
+"c": "6",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "(",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.round"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "-",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "q",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": ")",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.round"
+},
+{
+"c": "(",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.round"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "-",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "q",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "^",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "2",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": ")",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.round"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.curly"
+},
+{
+"c": "+",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "cdots",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.curly"
+},
+{
+"c": "= ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "prod_",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "j=",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "0",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "^",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "infty",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.curly"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "frac",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "(",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.round"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "-",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "q",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "^",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "5",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "j",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "+",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "2",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.curly"
+},
+{
+"c": ")",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.round"
+},
+{
+"c": "(",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.round"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "-",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "q",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "^",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "5",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "j",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "+",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "3",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.curly"
+},
+{
+"c": ")",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.round"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown punctuation.math.end.bracket.curly"
+},
+{
+"c": ", ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "quad",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "quad",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "text",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "for ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "lvert",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": " q",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "rvert",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": "<",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "1",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": ".",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "  Should highlight inline ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "a ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "theta",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": " aa a ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "theta",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": " aa a ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "theta",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "1",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.character.math.tex punctuation.definition.constant.math.tex"
+},
+{
+"c": "theta",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.character.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "1",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "1",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "  Should not highlight inline cases without whitespace ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "$10 $20",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": " $10 $20 ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": " a $10 $20 a ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "$ \\theta $aa a ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "$$ \\theta ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown"
+},
+{
+"c": "aa a ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "a",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": " Should be disabled in comments ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "$$",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "\\theta % comment",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "$$",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": " Should be disabled in fenced code blocks ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "```",
+"t": "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+},
+{
+"c": "txt",
+"t": "text.html.markdown markup.fenced_code.block.markdown fenced_code.block.language"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.fenced_code.block.markdown"
+},
+{
+"c": "\\displaystyle",
+"t": "text.html.markdown markup.fenced_code.block.markdown"
+},
+{
+"c": "\\left( \\sum_{k=1}^n a_k b_k \\right)^2",
+"t": "text.html.markdown markup.fenced_code.block.markdown"
+},
+{
+"c": "\\leq",
+"t": "text.html.markdown markup.fenced_code.block.markdown"
+},
+{
+"c": "\\left( \\sum_{k=1}^n a_k^2 \\right)",
+"t": "text.html.markdown markup.fenced_code.block.markdown"
+},
+{
+"c": "\\left( \\sum_{k=1}^n b_k^2 \\right)",
+"t": "text.html.markdown markup.fenced_code.block.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.fenced_code.block.markdown"
+},
+{
+"c": "```",
+"t": "text.html.markdown markup.fenced_code.block.markdown punctuation.definition.markdown"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": " #128411 ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "-",
+"t": "text.html.markdown markup.list.unnumbered.markdown punctuation.definition.list.begin.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.list.unnumbered.markdown"
+},
+{
+"c": "list item",
+"t": "text.html.markdown markup.list.unnumbered.markdown meta.paragraph.markdown"
+},
+{
+"c": "    ",
+"t": "text.html.markdown markup.list.unnumbered.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown markup.list.unnumbered.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "abc",
+"t": "text.html.markdown markup.list.unnumbered.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown markup.list.unnumbered.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "    ",
+"t": "text.html.markdown markup.list.unnumbered.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": "    ",
+"t": "text.html.markdown markup.list.unnumbered.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "begin",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "aligned",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "    ",
+"t": "text.html.markdown markup.list.unnumbered.markdown"
+},
+{
+"c": "    &",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "text",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "Any equation",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "    ",
+"t": "text.html.markdown markup.list.unnumbered.markdown"
+},
+{
+"c": "    ",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\\\",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown line.separator.math.tex punctuation.line.separator.math.tex"
+},
+{
+"c": "    ",
+"t": "text.html.markdown markup.list.unnumbered.markdown"
+},
+{
+"c": "    &",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "text",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "Inconsistent KaTeX keyword highlighting",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "    ",
+"t": "text.html.markdown markup.list.unnumbered.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "end",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "aligned",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "    ",
+"t": "text.html.markdown markup.list.unnumbered.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.list.unnumbered.markdown markup.math.block.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "    ",
+"t": "text.html.markdown markup.list.unnumbered.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown markup.list.unnumbered.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "xyz",
+"t": "text.html.markdown markup.list.unnumbered.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown markup.list.unnumbered.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": " Support both \\text{stuff} and \\text {stuff} ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "text",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "stuff",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "text",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "stuff",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": " Should not highlight inside of raw code block ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "    $$",
+"t": "text.html.markdown markup.raw.block.markdown"
+},
+{
+"c": "    \\frac{1}{2}",
+"t": "text.html.markdown markup.raw.block.markdown"
+},
+{
+"c": "    $$",
+"t": "text.html.markdown markup.raw.block.markdown"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": " Should highlight leading and trailing equations on same line  ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "vec",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "vec",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "vec",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "md",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "vec",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "vec",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "vec",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "md",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "\\vec{a}",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "md",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "vec",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "\\",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "vec",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "a",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": " = [",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "2",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": ", ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "3",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "] ",
+"t": "text.html.markdown markup.math.block.markdown meta.embedded.math.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown markup.math.block.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": " Should highlight inline blocks ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "a ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "b",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown"
+},
+{
+"c": "    ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "b",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown punctuation.math.operator.latex"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "md",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "b",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": " ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown"
+},
+{
+"c": "    ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "frac",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "1",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "2",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown punctuation.math.end.bracket.curly"
+},
+{
+"c": "    ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown"
+},
+{
+"c": "    ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "b",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "p",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "a ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "b",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "    ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown"
+},
+{
+"c": "    ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "frac",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "1",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "2",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown punctuation.math.end.bracket.curly"
+},
+{
+"c": "    ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown"
+},
+{
+"c": "    ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "b",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown"
+},
+{
+"c": "**",
+"t": "text.html.markdown meta.paragraph.markdown markup.bold.markdown punctuation.definition.bold.markdown"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": " Should allow inline code to be followed by non word character #136584 ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "Should be highlighted ",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": "\\",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex punctuation.definition.function.math.tex"
+},
+{
+"c": "frac",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex storage.type.function.math.tex entity.name.function.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.begin.math.tex"
+},
+{
+"c": "1",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown meta.function.math.tex punctuation.definition.arguments.end.math.tex"
+},
+{
+"c": "{",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown punctuation.math.begin.bracket.curly"
+},
+{
+"c": "2",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown constant.numeric.math.tex"
+},
+{
+"c": "}",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown punctuation.math.end.bracket.curly"
+},
+{
+"c": "$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown punctuation.definition.math.end.markdown"
+},
+{
+"c": ".",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "Should not be highlighted $\\frac{1}{2}$text",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "Should not be highlighted $\\frac{1}{2}$10",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": " Should not highlight dollar amount at start of line #136535 ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "$12.45",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "$12.45 x",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "x $12.45",
+"t": "text.html.markdown meta.paragraph.markdown"
+},
+{
+"c": "<!--",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": " Should not interpret text for skipped percent (\\%) ",
+"t": "text.html.markdown comment.block.html"
+},
+{
+"c": "-->",
+"t": "text.html.markdown comment.block.html punctuation.definition.comment.html"
+},
+{
+"c": "$$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown punctuation.definition.math.begin.markdown"
+},
+{
+"c": " \\% Should not be highlighted ",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown meta.embedded.math.markdown"
+},
+{
+"c": "$$",
+"t": "text.html.markdown meta.paragraph.markdown markup.math.inline.markdown punctuation.definition.math.end.markdown"
+}
+]

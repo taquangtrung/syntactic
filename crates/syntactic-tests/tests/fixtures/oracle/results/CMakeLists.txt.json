@@ -1,0 +1,285 @@
+{
+ "scope": "source.cmake",
+ "lines": [
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    22,
+    "source.cmake"
+   ],
+   [
+    23,
+    "source.cmake entity.source.cmake"
+   ],
+   [
+    30,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    7,
+    "source.cmake"
+   ],
+   [
+    14,
+    "source.cmake entity.source.cmake"
+   ],
+   [
+    21,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake comment.source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    6,
+    "source.cmake"
+   ],
+   [
+    19,
+    "source.cmake string.source.cmake"
+   ],
+   [
+    20,
+    "source.cmake string.source.cmake"
+   ],
+   [
+    35,
+    "source.cmake string.source.cmake"
+   ],
+   [
+    36,
+    "source.cmake"
+   ],
+   [
+    37,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    39,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    3,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    11,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    26,
+    "source.cmake"
+   ],
+   [
+    33,
+    "source.cmake entity.source.cmake"
+   ],
+   [
+    39,
+    "source.cmake"
+   ],
+   [
+    40,
+    "source.cmake storage.source.cmake"
+   ],
+   [
+    67,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    2,
+    "source.cmake"
+   ],
+   [
+    15,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    18,
+    "source.cmake"
+   ],
+   [
+    19,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    22,
+    "source.cmake"
+   ],
+   [
+    23,
+    "source.cmake constant.source.cmake"
+   ],
+   [
+    28,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    16,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    16,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    23,
+    "source.cmake"
+   ],
+   [
+    36,
+    "source.cmake entity.source.cmake"
+   ],
+   [
+    43,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    10,
+    "source.cmake"
+   ],
+   [
+    11,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    15,
+    "source.cmake"
+   ],
+   [
+    28,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    35,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    5,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake"
+   ]
+  ],
+  [
+   [
+    0,
+    "source.cmake keyword.cmake"
+   ],
+   [
+    7,
+    "source.cmake"
+   ],
+   [
+    15,
+    "source.cmake string.source.cmake"
+   ],
+   [
+    16,
+    "source.cmake string.source.cmake"
+   ],
+   [
+    40,
+    "source.cmake string.source.cmake"
+   ],
+   [
+    41,
+    "source.cmake"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,794 @@
+[
+{
+"c": "'",
+"t": "source.asp.vb.net comment.line.apostrophe.asp punctuation.definition.comment.asp"
+},
+{
+"c": " Copyright (c) Microsoft Corporation. All rights reserved.",
+"t": "source.asp.vb.net comment.line.apostrophe.asp"
+},
+{
+"c": "Public Sub ",
+"t": "source.asp.vb.net storage.type.asp"
+},
+{
+"c": "LongTask",
+"t": "source.asp.vb.net support.function.asp entity.name.function.asp"
+},
+{
+"c": "(",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.begin.asp"
+},
+{
+"c": "ByVal",
+"t": "source.asp.vb.net meta.round-brackets variable.other.asp"
+},
+{
+"c": " Duration ",
+"t": "source.asp.vb.net meta.round-brackets"
+},
+{
+"c": "As",
+"t": "source.asp.vb.net meta.round-brackets keyword.operator.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.round-brackets"
+},
+{
+"c": "Single",
+"t": "source.asp.vb.net meta.round-brackets support.type.vb.asp"
+},
+{
+"c": ",",
+"t": "source.asp.vb.net meta.round-brackets"
+},
+{
+"c": " _",
+"t": "source.asp.vb.net meta.round-brackets variable.other.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space"
+},
+{
+"c": "ByVal MinimumInterval ",
+"t": "source.asp.vb.net meta.round-brackets"
+},
+{
+"c": "As",
+"t": "source.asp.vb.net meta.round-brackets keyword.operator.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.round-brackets"
+},
+{
+"c": "Single",
+"t": "source.asp.vb.net meta.round-brackets support.type.vb.asp"
+},
+{
+"c": ")",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.end.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "Dim",
+"t": "source.asp.vb.net variable.other.dim.asp storage.type.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net variable.other.dim.asp"
+},
+{
+"c": "Threshold",
+"t": "source.asp.vb.net variable.other.dim.asp variable.other.bfeac.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net variable.other.dim.asp"
+},
+{
+"c": "As",
+"t": "source.asp.vb.net keyword.operator.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "Single",
+"t": "source.asp.vb.net support.type.vb.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "Dim",
+"t": "source.asp.vb.net variable.other.dim.asp storage.type.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net variable.other.dim.asp"
+},
+{
+"c": "Start",
+"t": "source.asp.vb.net variable.other.dim.asp variable.other.bfeac.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net variable.other.dim.asp"
+},
+{
+"c": "As",
+"t": "source.asp.vb.net keyword.operator.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "Single",
+"t": "source.asp.vb.net support.type.vb.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "Dim",
+"t": "source.asp.vb.net variable.other.dim.asp storage.type.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net variable.other.dim.asp"
+},
+{
+"c": "blnCancel",
+"t": "source.asp.vb.net variable.other.dim.asp variable.other.bfeac.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net variable.other.dim.asp"
+},
+{
+"c": "As",
+"t": "source.asp.vb.net keyword.operator.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "Boolean",
+"t": "source.asp.vb.net support.type.vb.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "'",
+"t": "source.asp.vb.net comment.line.apostrophe.asp punctuation.definition.comment.asp"
+},
+{
+"c": " The Timer property of the DateAndTime object returns the seconds",
+"t": "source.asp.vb.net comment.line.apostrophe.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "'",
+"t": "source.asp.vb.net comment.line.apostrophe.asp punctuation.definition.comment.asp"
+},
+{
+"c": " and milliseconds that have passed since midnight.",
+"t": "source.asp.vb.net comment.line.apostrophe.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "Start",
+"t": "source.asp.vb.net variable.other.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "=",
+"t": "source.asp.vb.net keyword.operator.js"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "CSng",
+"t": "source.asp.vb.net support.function.vb.asp"
+},
+{
+"c": "(",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.begin.asp"
+},
+{
+"c": "Timer",
+"t": "source.asp.vb.net meta.round-brackets support.function.vb.asp"
+},
+{
+"c": ")",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.end.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "Threshold",
+"t": "source.asp.vb.net variable.other.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "=",
+"t": "source.asp.vb.net keyword.operator.js"
+},
+{
+"c": " MinimumInterval",
+"t": "source.asp.vb.net variable.other.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "Do",
+"t": "source.asp.vb.net keyword.control.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "While",
+"t": "source.asp.vb.net keyword.control.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "CSng",
+"t": "source.asp.vb.net support.function.vb.asp"
+},
+{
+"c": "(",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.begin.asp"
+},
+{
+"c": "Timer",
+"t": "source.asp.vb.net meta.round-brackets support.function.vb.asp"
+},
+{
+"c": ")",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.end.asp"
+},
+{
+"c": "<",
+"t": "source.asp.vb.net keyword.operator.js"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "(",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.begin.asp"
+},
+{
+"c": "Start",
+"t": "source.asp.vb.net meta.round-brackets variable.other.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.round-brackets"
+},
+{
+"c": "+",
+"t": "source.asp.vb.net meta.round-brackets keyword.operator.js"
+},
+{
+"c": " Duration",
+"t": "source.asp.vb.net meta.round-brackets variable.other.asp"
+},
+{
+"c": ")",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.end.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "'",
+"t": "source.asp.vb.net comment.line.apostrophe.asp punctuation.definition.comment.asp"
+},
+{
+"c": " In a real application, some unit of work would",
+"t": "source.asp.vb.net comment.line.apostrophe.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "'",
+"t": "source.asp.vb.net comment.line.apostrophe.asp punctuation.definition.comment.asp"
+},
+{
+"c": " be done here each time through the loop.",
+"t": "source.asp.vb.net comment.line.apostrophe.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "If",
+"t": "source.asp.vb.net keyword.control.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "CSng",
+"t": "source.asp.vb.net support.function.vb.asp"
+},
+{
+"c": "(",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.begin.asp"
+},
+{
+"c": "Timer",
+"t": "source.asp.vb.net meta.round-brackets support.function.vb.asp"
+},
+{
+"c": ")",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.end.asp"
+},
+{
+"c": ">",
+"t": "source.asp.vb.net keyword.operator.js"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "(",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.begin.asp"
+},
+{
+"c": "Start",
+"t": "source.asp.vb.net meta.round-brackets variable.other.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.round-brackets"
+},
+{
+"c": "+",
+"t": "source.asp.vb.net meta.round-brackets keyword.operator.js"
+},
+{
+"c": " Threshold",
+"t": "source.asp.vb.net meta.round-brackets variable.other.asp"
+},
+{
+"c": ")",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.end.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "Then",
+"t": "source.asp.vb.net keyword.control.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "RaiseEvent ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "PercentDone",
+"t": "source.asp.vb.net support.function.asp entity.name.function.asp"
+},
+{
+"c": "(",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.begin.asp"
+},
+{
+"c": " _",
+"t": "source.asp.vb.net meta.round-brackets variable.other.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.round-brackets meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "Threshold",
+"t": "source.asp.vb.net meta.round-brackets variable.other.asp"
+},
+{
+"c": " /",
+"t": "source.asp.vb.net meta.round-brackets"
+},
+{
+"c": " Duration",
+"t": "source.asp.vb.net meta.round-brackets variable.other.asp"
+},
+{
+"c": ",",
+"t": "source.asp.vb.net meta.round-brackets"
+},
+{
+"c": " blnCancel",
+"t": "source.asp.vb.net meta.round-brackets variable.other.asp"
+},
+{
+"c": ")",
+"t": "source.asp.vb.net meta.round-brackets punctuation.section.round-brackets.end.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "'",
+"t": "source.asp.vb.net comment.line.apostrophe.asp punctuation.definition.comment.asp"
+},
+{
+"c": " Check to see if the operation was canceled.",
+"t": "source.asp.vb.net comment.line.apostrophe.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "If",
+"t": "source.asp.vb.net keyword.control.asp"
+},
+{
+"c": " blnCancel ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "Then",
+"t": "source.asp.vb.net keyword.control.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "Exit Sub",
+"t": "source.asp.vb.net keyword.control.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "Threshold",
+"t": "source.asp.vb.net variable.other.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "=",
+"t": "source.asp.vb.net keyword.operator.js"
+},
+{
+"c": " Threshold",
+"t": "source.asp.vb.net variable.other.asp"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net"
+},
+{
+"c": "+",
+"t": "source.asp.vb.net keyword.operator.js"
+},
+{
+"c": " MinimumInterval",
+"t": "source.asp.vb.net variable.other.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "End If",
+"t": "source.asp.vb.net keyword.control.asp"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.odd-tab.spaces"
+},
+{
+"c": "  ",
+"t": "source.asp.vb.net meta.leading-space meta.even-tab.spaces"
+},
+{
+"c": " ",
+"t": "source.asp.vb.net meta.leading-space"
+},
+{
+"c": "Loop",
+"t": "source.asp.vb.net keyword.control.asp"
+},
+{
+"c": "End Sub",
+"t": "source.asp.vb.net storage.type.asp"
+}
+]

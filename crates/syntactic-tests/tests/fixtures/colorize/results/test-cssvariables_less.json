@@ -1,0 +1,226 @@
+[
+{
+"c": ":",
+"t": "source.css.less meta.selector.less meta.function-call.less punctuation.definition.entity.less"
+},
+{
+"c": "root",
+"t": "source.css.less meta.selector.less meta.function-call.less entity.other.attribute-name.pseudo-class.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": "    ",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "--",
+"t": "source.css.less meta.property-list.less support.type.custom-property.less punctuation.definition.custom-property.less"
+},
+{
+"c": "spacing-unit",
+"t": "source.css.less meta.property-list.less support.type.custom-property.less support.type.custom-property.name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "6",
+"t": "source.css.less meta.property-list.less meta.property-value.less constant.numeric.less"
+},
+{
+"c": "px",
+"t": "source.css.less meta.property-list.less meta.property-value.less constant.numeric.less keyword.other.unit.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "    ",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "--",
+"t": "source.css.less meta.property-list.less support.type.custom-property.less punctuation.definition.custom-property.less"
+},
+{
+"c": "cell-padding",
+"t": "source.css.less meta.property-list.less support.type.custom-property.less support.type.custom-property.name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "4",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less constant.numeric.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less"
+},
+{
+"c": "*",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less keyword.operator.arithmetic.less"
+},
+{
+"c": " var",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less meta.group.less punctuation.definition.group.begin.less"
+},
+{
+"c": "--",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less meta.group.less keyword.operator.arithmetic.less"
+},
+{
+"c": "spacing",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less meta.group.less"
+},
+{
+"c": "-",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less meta.group.less keyword.operator.arithmetic.less"
+},
+{
+"c": "unit",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less meta.group.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less meta.group.less punctuation.definition.group.end.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.group.less punctuation.definition.group.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "}",
+"t": "source.css.less punctuation.definition.block.end.less"
+},
+{
+"c": "body",
+"t": "source.css.less meta.selector.less entity.name.tag.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.selector.less"
+},
+{
+"c": "{",
+"t": "source.css.less meta.property-list.less punctuation.definition.block.begin.less"
+},
+{
+"c": "    ",
+"t": "source.css.less meta.property-list.less"
+},
+{
+"c": "padding-left",
+"t": "source.css.less meta.property-list.less support.type.property-name.less"
+},
+{
+"c": ":",
+"t": "source.css.less meta.property-list.less punctuation.separator.key-value.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less"
+},
+{
+"c": "calc",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less support.function.calc.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less punctuation.definition.group.begin.less"
+},
+{
+"c": "4",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less constant.numeric.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less"
+},
+{
+"c": "*",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less keyword.operator.arithmetic.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less"
+},
+{
+"c": "var",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less meta.function-call.less support.function.var.less"
+},
+{
+"c": "(",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less meta.function-call.less punctuation.definition.group.begin.less"
+},
+{
+"c": "--",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less meta.function-call.less support.type.custom-property.less punctuation.definition.custom-property.less"
+},
+{
+"c": "spacing-unit",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less meta.function-call.less support.type.custom-property.less support.type.custom-property.name.less"
+},
+{
+"c": ",",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less meta.function-call.less punctuation.separator.less"
+},
+{
+"c": " ",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less meta.function-call.less"
+},
+{
+"c": "5",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less meta.function-call.less constant.numeric.less"
+},
+{
+"c": "px",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less meta.function-call.less constant.numeric.less keyword.other.unit.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less meta.function-call.less punctuation.definition.group.end.less"
+},
+{
+"c": ")",
+"t": "source.css.less meta.property-list.less meta.property-value.less meta.function-call.less punctuation.definition.group.end.less"
+},
+{
+"c": ";",
+"t": "source.css.less meta.property-list.less punctuation.terminator.rule.less"
+},
+{
+"c": "}",
+"t": "source.css.less punctuation.definition.block.end.less"
+}
+]

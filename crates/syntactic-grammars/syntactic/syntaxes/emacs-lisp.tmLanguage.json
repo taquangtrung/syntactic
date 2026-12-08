@@ -1,0 +1,195 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Emacs Lisp",
+  "scopeName": "source.emacs.lisp",
+  "comment": "Head-of-list symbols (defun, let, car, ...) are classified through a lookbehind on '(' so they only highlight at the head of an s-expression; a space between the paren and the symbol degrades it to a plain symbol. The trailing (?![\\w.+*!?<>=/%&^_$~#-]) guard on symbol-classifying rules keeps a prefix form (setq vs setq-local) from matching the shorter alternative.",
+  "patterns": [
+    { "include": "#shebang" },
+    { "include": "#autoload_cookie" },
+    { "include": "#comment" },
+    { "include": "#sexp" },
+    { "include": "#vector" },
+    { "include": "#string" },
+    { "include": "#character_literal" },
+    { "include": "#quote" },
+    { "include": "#constant_language" },
+    { "include": "#keyword_symbol" },
+    { "include": "#number" },
+    { "include": "#parameter_prefix" },
+    { "include": "#operator" },
+    { "include": "#symbol" }
+  ],
+  "repository": {
+    "shebang": {
+      "name": "comment.line.number-sign.emacs.lisp",
+      "match": "^#!.*$"
+    },
+    "autoload_cookie": {
+      "name": "meta.annotation.autoload.emacs.lisp",
+      "match": "^([ \\t]*)(;{3,})(###autoload)(.*)$",
+      "captures": {
+        "2": { "name": "punctuation.definition.comment.emacs.lisp" },
+        "3": { "name": "keyword.control.directive.emacs.lisp" },
+        "4": { "name": "comment.line.semicolon.emacs.lisp" }
+      }
+    },
+    "comment": {
+      "name": "comment.line.semicolon.emacs.lisp",
+      "match": "(;+).*$",
+      "captures": {
+        "1": { "name": "punctuation.definition.comment.emacs.lisp" }
+      }
+    },
+    "string": {
+      "name": "string.quoted.double.emacs.lisp",
+      "begin": "\"",
+      "end": "\"",
+      "beginCaptures": { "0": { "name": "punctuation.definition.string.begin.emacs.lisp" } },
+      "endCaptures": { "0": { "name": "punctuation.definition.string.end.emacs.lisp" } },
+      "patterns": [
+        { "name": "constant.character.escape.emacs.lisp", "match": "\\\\[\\s\\S]" }
+      ]
+    },
+    "character_literal": {
+      "name": "constant.character.escape.emacs.lisp",
+      "match": "(?<=[(\\s'\",`])\\?(?:\\\\[CMsSHA]-)*(?:\\\\[\\s\\S]|[^\\s()\\[\\]\"';,`\\\\])"
+    },
+    "sexp": {
+      "name": "meta.expression.emacs.lisp",
+      "begin": "\\(",
+      "end": "\\)",
+      "beginCaptures": { "0": { "name": "punctuation.definition.expression.begin.emacs.lisp" } },
+      "endCaptures": { "0": { "name": "punctuation.definition.expression.end.emacs.lisp" } },
+      "patterns": [
+        { "include": "#comment" },
+        { "include": "#string" },
+        { "include": "#character_literal" },
+        { "include": "#head_named_function" },
+        { "include": "#head_named_type" },
+        { "include": "#head_definition" },
+        { "include": "#head_special_form" },
+        { "include": "#head_builtin" },
+        { "include": "#sexp" },
+        { "include": "#vector" },
+        { "include": "#quote" },
+        { "include": "#constant_language" },
+        { "include": "#keyword_symbol" },
+        { "include": "#number" },
+        { "include": "#parameter_prefix" },
+        { "include": "#operator" },
+        { "include": "#symbol" }
+      ]
+    },
+    "vector": {
+      "name": "meta.vector.emacs.lisp",
+      "begin": "\\[",
+      "end": "\\]",
+      "beginCaptures": { "0": { "name": "punctuation.definition.vector.begin.emacs.lisp" } },
+      "endCaptures": { "0": { "name": "punctuation.definition.vector.end.emacs.lisp" } },
+      "patterns": [
+        { "include": "#comment" },
+        { "include": "#string" },
+        { "include": "#character_literal" },
+        { "include": "#sexp" },
+        { "include": "#vector" },
+        { "include": "#quote" },
+        { "include": "#constant_language" },
+        { "include": "#keyword_symbol" },
+        { "include": "#number" },
+        { "include": "#operator" },
+        { "include": "#symbol" }
+      ]
+    },
+    "head_named_function": {
+      "match": "(?<=\\()(cl-defgeneric|cl-defmacro|cl-defmethod|cl-defsubst|cl-defun|define-derived-mode|define-generic-mode|define-globalized-minor-mode|define-inline|define-major-mode|define-minor-mode|defmacro\\*|defmacro|defsubst\\*|defsubst|defun\\*|defun)\\s+([a-zA-Z0-9.+*!?<>=/%&^_$~:-]+)",
+      "captures": {
+        "1": { "name": "keyword.control.define.emacs.lisp" },
+        "2": { "name": "entity.name.function.emacs.lisp" }
+      }
+    },
+    "head_named_type": {
+      "match": "(?<=\\()(cl-defclass|cl-defstruct|cl-deftype)\\s+([a-zA-Z0-9.+*!?<>=/%&^_$~:-]+)",
+      "captures": {
+        "1": { "name": "keyword.control.define.emacs.lisp" },
+        "2": { "name": "entity.name.type.emacs.lisp" }
+      }
+    },
+    "head_definition": {
+      "name": "keyword.control.define.emacs.lisp",
+      "match": "(?<=\\()(?:autoload|cl-defclass|cl-defconstant|cl-defgeneric|cl-defmacro|cl-defmethod|cl-defstruct|cl-defsubst|cl-deftype|cl-defun|declare|declare-function|defadvice|defalias|defface|defgroup|defmacro|defmacro\\*|defsubst|defsubst\\*|deftheme|defun|defun\\*|defvar|defvar-local|defvaralias|defconst|defcustom|define-advice|define-derived-mode|define-error|define-generic-mode|define-globalized-minor-mode|define-hash-table-test|define-inline|define-keymap|define-major-mode|define-minor-mode|define-obsolete-function-alias|define-obsolete-variable-alias|define-skeleton|define-widget)(?![\\w.+*!?<>=/%&^_$~#-])"
+    },
+    "head_special_form": {
+      "name": "keyword.control.emacs.lisp",
+      "match": "(?<=\\()(?:and|block|catch|ccase|cl-block|cl-case|cl-ccase|cl-ecase|cl-eval-when|cl-handler-bind|cl-handler-case|cl-letf|cl-letf\\*|cl-loop|cl-return|cl-return-from|cl-typecase|cond|condition-case|condition-case-unless-debug|dynamic-wind|dolist|dotimes|ecase|eval-and-compile|eval-when-compile|etypecase|function|if-let|if-let\\*|ignore-errors|interactive|lambda|lexical-let|lexical-let\\*|let|let\\*|loop|or|pcase|pcase-lambda|pcase-let|pcase-let\\*|prog1|prog2|progn|progv|psetf|push|quote|return|return-from|save-current-buffer|save-excursion|save-match-data|save-restriction|save-selected-window|save-window-excursion|setf|setq|setq-local|throw|track-mouse|typecase|unless|unwind-protect|when|when-let|when-let\\*|while|with-current-buffer|with-demoted-errors|with-eval-after-load|with-no-warnings|with-output-to-string|with-selected-window|with-silent-modifications|with-suppressed-warnings|with-temp-buffer|with-temp-file)(?![\\w.+*!?<>=/%&^_$~#-])"
+    },
+    "head_builtin": {
+      "name": "support.function.emacs.lisp",
+      "match": "(?<=\\()(?:1\\+|1-|abs|alist-get|append|apply|assoc|assq|backward-char|backward-sexp|backward-up-list|backward-word|beginning-of-line|boundp|buffer-file-name|buffer-list|buffer-live-p|buffer-modified-p|buffer-name|buffer-string|buffer-substring|buffer-substring-no-properties|bury-buffer|butlast|caar|cadr|call-interactively|car|cdar|cddr|cdr|ceiling|char-to-string|concat|cons|copy-list|copy-sequence|copy-tree|current-buffer|current-global-map|current-local-map|define-key|ding|display-buffer|down-list|downcase|end-of-line|eq|eql|equal|equal-including-properties|error|eval|eval-buffer|eval-expression|eval-region|evenp|expt|fboundp|featurep|find-file|find-file-noselect|find-file-other-window|floor|fmakunbound|format|forward-char|forward-line|forward-sexp|forward-word|funcall|generate-new-buffer|get|get-buffer|get-buffer-create|get-buffer-window|global-set-key|goto-char|insert|insert-buffer-substring|insert-char|intern|intern-soft|kbd|key-binding|kill-buffer|kill-line|kill-region|kill-ring-save|length|list|listp|load|load-file|load-library|local-set-key|looking-at|looking-back|makunbound|mapatoms|mapc|mapcan|mapcar|mapconcat|mark|mark-marker|match-beginning|match-data|match-end|match-string|match-string-no-properties|max|memq|memql|member|message|min|minusp|mod|narrow-to-region|nbutlast|nth|nthcdr|nreverse|null|number-to-string|oddp|other-window|plist-get|plist-member|plist-put|point|point-marker|point-max|point-min|prin1|prin1-to-string|princ|print|provide|put|read|read-from-minibuffer|re-search-backward|re-search-forward|region-beginning|region-end|rem|remove-hook|replace-match|replace-regexp-in-string|require|reverse|round|run-hooks|run-with-idle-timer|run-with-timer|save-buffer|search-backward|search-forward|selected-frame|selected-window|set-buffer|set-match-data|signal|sit-for|sleep-for|sort|split-string|sqrt|string-equal|string-match|string-prefix-p|string-suffix-p|string-to-char|string-to-number|string<|string=|substring|substring-no-properties|switch-to-buffer|symbol-function|symbol-name|symbol-plist|symbol-value|thing-at-point|truncate|up-list|upcase|use-local-map|user-error|warn|where-is|widen|window-buffer|window-height|window-point|window-width|write-region|y-or-n-p|yes-or-no-p|yank|yank-pop|zerop)(?![\\w.+*!?<>=/%&^_$~#-])"
+    },
+    "constant_language": {
+      "patterns": [
+        {
+          "name": "constant.language.null.emacs.lisp",
+          "match": "(?<![\\w.+*!?<>=/%&^_$~-])nil(?![\\w.+*!?<>=/%&^_$~-])"
+        },
+        {
+          "name": "constant.language.boolean.emacs.lisp",
+          "match": "(?<![\\w.+*!?<>=/%&^_$~-])t(?![\\w.+*!?<>=/%&^_$~-])"
+        }
+      ]
+    },
+    "keyword_symbol": {
+      "name": "constant.keyword.emacs.lisp",
+      "match": ":[a-zA-Z0-9+*!_<>=./?%-]+"
+    },
+    "number": {
+      "patterns": [
+        {
+          "name": "constant.numeric.integer.hexadecimal.emacs.lisp",
+          "match": "#[xX][0-9A-Fa-f]+"
+        },
+        {
+          "name": "constant.numeric.integer.octal.emacs.lisp",
+          "match": "#[oO][0-7]+"
+        },
+        {
+          "name": "constant.numeric.integer.binary.emacs.lisp",
+          "match": "#[bB][01]+"
+        },
+        {
+          "name": "constant.numeric.integer.radix.emacs.lisp",
+          "match": "#[0-9]{1,2}[rR][0-9A-Za-z]+"
+        },
+        {
+          "name": "constant.numeric.float.emacs.lisp",
+          "match": "(?<=[(\\s'\\[\\]])[-+]?(?:[0-9]+\\.[0-9]*|\\.[0-9]+)(?:[eE][-+]?[0-9]+)?(?![0-9A-Za-z.+*!?<>=/%&^_$~-])"
+        },
+        {
+          "name": "constant.numeric.integer.decimal.emacs.lisp",
+          "match": "(?<=[(\\s'\\[\\]])[-+]?[0-9]+(?![0-9A-Za-z.+*!?<>=/%&^_$~-])"
+        }
+      ]
+    },
+    "parameter_prefix": {
+      "name": "storage.modifier.emacs.lisp",
+      "match": "&(?:optional|rest|whole|body|key|allow-other-keys|aux|environment)"
+    },
+    "quote": {
+      "patterns": [
+        { "name": "keyword.operator.function.emacs.lisp", "match": "#'" },
+        { "name": "keyword.operator.unquote-splicing.emacs.lisp", "match": ",@" },
+        { "name": "keyword.operator.unquote.emacs.lisp", "match": "," },
+        { "name": "keyword.operator.quasiquote.emacs.lisp", "match": "`" },
+        { "name": "keyword.operator.quote.emacs.lisp", "match": "'" }
+      ]
+    },
+    "operator": {
+      "name": "keyword.operator.emacs.lisp",
+      "match": "(?<=[(\\s])[+*/%=<>-]+(?=[\\s()\\[\\]\"'])"
+    },
+    "symbol": {
+      "name": "meta.symbol.emacs.lisp",
+      "match": "[a-zA-Z0-9.+*!?<>=/%&^_$~-]+"
+    }
+  }
+}

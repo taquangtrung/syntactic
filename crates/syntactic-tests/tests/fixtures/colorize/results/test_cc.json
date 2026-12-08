@@ -1,0 +1,750 @@
+[
+{
+"c": "#",
+"t": "source.cpp keyword.control.directive.conditional.if.cpp punctuation.definition.directive.cpp"
+},
+{
+"c": "if",
+"t": "source.cpp keyword.control.directive.conditional.if.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.preprocessor.conditional"
+},
+{
+"c": "B4G_DEBUG_CHECK",
+"t": "source.cpp meta.preprocessor.conditional entity.name.function.preprocessor.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp"
+},
+{
+"c": "fprintf",
+"t": "source.cpp entity.name.function.call.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp punctuation.section.arguments.begin.bracket.round.function.call.cpp"
+},
+{
+"c": "stderr",
+"t": "source.cpp variable.lower-case.cpp variable.other.unknown.stderr.cpp"
+},
+{
+"c": ",",
+"t": "source.cpp punctuation.separator.delimiter.comma.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp string.quoted.double.cpp punctuation.definition.string.begin.cpp"
+},
+{
+"c": "num_candidate_ret=",
+"t": "source.cpp string.quoted.double.cpp"
+},
+{
+"c": "%d",
+"t": "source.cpp string.quoted.double.cpp constant.other.placeholder"
+},
+{
+"c": ":",
+"t": "source.cpp string.quoted.double.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp string.quoted.double.cpp punctuation.definition.string.end.cpp"
+},
+{
+"c": ",",
+"t": "source.cpp punctuation.separator.delimiter.comma.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp"
+},
+{
+"c": "num_candidate",
+"t": "source.cpp variable.snake-case.cpp variable.other.unknown.num_candidate.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp punctuation.section.arguments.end.bracket.round.function.call.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp"
+},
+{
+"c": "for",
+"t": "source.cpp keyword.control.for.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp meta.parens.cpp punctuation.section.parens.begin.bracket.round.cpp"
+},
+{
+"c": "int",
+"t": "source.cpp meta.parens.cpp meta.parens.control.for.cpp storage.type.primitive.cpp storage.type.built-in.primitive.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.parens.cpp meta.parens.control.for.cpp"
+},
+{
+"c": "i",
+"t": "source.cpp meta.parens.cpp meta.parens.control.for.cpp variable.lower-case.cpp variable.other.unknown.i.cpp"
+},
+{
+"c": "=",
+"t": "source.cpp meta.parens.cpp meta.parens.control.for.cpp keyword.operator.assignment.cpp"
+},
+{
+"c": "0",
+"t": "source.cpp meta.parens.cpp meta.parens.control.for.cpp constant.numeric.decimal.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.parens.cpp meta.parens.control.for.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "i",
+"t": "source.cpp meta.parens.cpp meta.parens.control.for.cpp variable.lower-case.cpp variable.other.unknown.i.cpp"
+},
+{
+"c": "<",
+"t": "source.cpp meta.parens.cpp meta.parens.control.for.cpp keyword.operator.comparison.cpp"
+},
+{
+"c": "num_candidate",
+"t": "source.cpp meta.parens.cpp meta.parens.control.for.cpp variable.snake-case.cpp variable.other.unknown.num_candidate.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.parens.cpp meta.parens.control.for.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "++",
+"t": "source.cpp meta.parens.cpp meta.parens.control.for.cpp keyword.operator.increment.cpp"
+},
+{
+"c": "i",
+"t": "source.cpp meta.parens.cpp meta.parens.control.for.cpp variable.lower-case.cpp variable.other.unknown.i.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp meta.parens.cpp punctuation.section.parens.end.bracket.round.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp"
+},
+{
+"c": "fprintf",
+"t": "source.cpp entity.name.function.call.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp punctuation.section.arguments.begin.bracket.round.function.call.cpp"
+},
+{
+"c": "stderr",
+"t": "source.cpp variable.lower-case.cpp variable.other.unknown.stderr.cpp"
+},
+{
+"c": ",",
+"t": "source.cpp punctuation.separator.delimiter.comma.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp string.quoted.double.cpp punctuation.definition.string.begin.cpp"
+},
+{
+"c": "%d",
+"t": "source.cpp string.quoted.double.cpp constant.other.placeholder"
+},
+{
+"c": ",",
+"t": "source.cpp string.quoted.double.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp string.quoted.double.cpp punctuation.definition.string.end.cpp"
+},
+{
+"c": ",",
+"t": "source.cpp punctuation.separator.delimiter.comma.cpp"
+},
+{
+"c": "user_candidate",
+"t": "source.cpp meta.bracket.square.access variable.other.object"
+},
+{
+"c": "[",
+"t": "source.cpp meta.bracket.square.access punctuation.definition.begin.bracket.square"
+},
+{
+"c": "i",
+"t": "source.cpp meta.bracket.square.access variable.lower-case.cpp variable.other.unknown.i.cpp"
+},
+{
+"c": "]",
+"t": "source.cpp meta.bracket.square.access punctuation.definition.end.bracket.square"
+},
+{
+"c": ")",
+"t": "source.cpp punctuation.section.arguments.end.bracket.round.function.call.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp"
+},
+{
+"c": "fprintf",
+"t": "source.cpp entity.name.function.call.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp punctuation.section.arguments.begin.bracket.round.function.call.cpp"
+},
+{
+"c": "stderr",
+"t": "source.cpp variable.lower-case.cpp variable.other.unknown.stderr.cpp"
+},
+{
+"c": ",",
+"t": "source.cpp punctuation.separator.delimiter.comma.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp string.quoted.double.cpp punctuation.definition.string.begin.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp string.quoted.double.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp string.quoted.double.cpp punctuation.definition.string.end.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp punctuation.section.arguments.end.bracket.round.function.call.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "#",
+"t": "source.cpp keyword.control.directive.endif.cpp punctuation.definition.directive.cpp"
+},
+{
+"c": "endif",
+"t": "source.cpp keyword.control.directive.endif.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp"
+},
+{
+"c": "void",
+"t": "source.cpp meta.function.definition.cpp meta.qualified-type.cpp storage.type.primitive.cpp storage.type.built-in.primitive.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp"
+},
+{
+"c": "main",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp entity.name.function.definition.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp punctuation.section.parameters.begin.bracket.round.cpp"
+},
+{
+"c": "O",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp meta.function.definition.parameters meta.parameter.cpp entity.name.type.parameter.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp meta.function.definition.parameters meta.parameter.cpp"
+},
+{
+"c": "obj",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp meta.function.definition.parameters meta.parameter.cpp variable.parameter.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp punctuation.section.parameters.end.bracket.round.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp"
+},
+{
+"c": "{",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp punctuation.section.block.begin.bracket.curly.function.definition.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "LOG_INFO",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp entity.name.function.call.upper-case.cpp entity.name.function.call.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.arguments.begin.bracket.round.function.call.cpp punctuation.section.arguments.begin.bracket.round.function.call.upper-case.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp punctuation.definition.string.begin.cpp"
+},
+{
+"c": "not hilighted as string",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp punctuation.definition.string.end.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.arguments.end.bracket.round.function.call.cpp punctuation.section.arguments.begin.bracket.round.function.call.upper-case.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "LOG_INFO",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp entity.name.function.call.upper-case.cpp entity.name.function.call.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.arguments.begin.bracket.round.function.call.cpp punctuation.section.arguments.begin.bracket.round.function.call.upper-case.cpp"
+},
+{
+"c": "obj",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp variable.lower-case.cpp variable.other.unknown.obj.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "<<",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp keyword.operator.bitwise.shift.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp punctuation.definition.string.begin.cpp"
+},
+{
+"c": ", even worse; ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp punctuation.definition.string.end.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "<<",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp keyword.operator.bitwise.shift.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "obj",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp variable.lower-case.cpp variable.other.object.access.obj.cpp"
+},
+{
+"c": ".",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.separator.dot-access.cpp"
+},
+{
+"c": "x",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp variable.other.property.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "<<",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp keyword.operator.bitwise.shift.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp punctuation.definition.string.begin.cpp"
+},
+{
+"c": " check this out.",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp punctuation.definition.string.end.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.arguments.end.bracket.round.function.call.cpp punctuation.section.arguments.begin.bracket.round.function.call.upper-case.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp comment.line.double-slash.cpp"
+},
+{
+"c": "//",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp comment.line.double-slash.cpp punctuation.definition.comment.cpp"
+},
+{
+"c": " everything from this point on is interpeted as a string literal...",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp comment.line.double-slash.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.declaration.cpp"
+},
+{
+"c": "O",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.declaration.cpp meta.qualified-type.cpp entity.name.type.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.declaration.cpp"
+},
+{
+"c": "x",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.declaration.cpp meta.declaration.cpp variable.lower-case.cpp variable.other.declare.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "std",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp entity.name.scope-resolution.cpp"
+},
+{
+"c": "::",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.separator.namespace.access.cpp punctuation.separator.scope-resolution.cpp"
+},
+{
+"c": "unique_ptr",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.qualified-type.cpp entity.name.type.cpp"
+},
+{
+"c": "<",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.qualified-type.cpp meta.template.call.cpp punctuation.section.angle-brackets.begin.template.call.cpp"
+},
+{
+"c": "O",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.qualified-type.cpp meta.template.call.cpp meta.qualified-type.cpp entity.name.type.cpp"
+},
+{
+"c": ">",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.qualified-type.cpp meta.template.call.cpp punctuation.section.angle-brackets.end.template.call.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "o",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp entity.name.function.call.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.arguments.begin.bracket.round.function.call.cpp"
+},
+{
+"c": "new",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp keyword.operator.wordlike.cpp keyword.operator.new.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "O",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp variable.upper-case.cpp variable.other.unknown.O.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.arguments.end.bracket.round.function.call.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp comment.line.double-slash.cpp"
+},
+{
+"c": "//",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp comment.line.double-slash.cpp punctuation.definition.comment.cpp"
+},
+{
+"c": " sadness.",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp comment.line.double-slash.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "sprintf",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp entity.name.function.call.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.arguments.begin.bracket.round.function.call.cpp"
+},
+{
+"c": "options",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp variable.lower-case.cpp variable.other.unknown.options.cpp"
+},
+{
+"c": ",",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.separator.delimiter.comma.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp punctuation.definition.string.begin.cpp"
+},
+{
+"c": "STYLE=Keramik;TITLE=",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp"
+},
+{
+"c": "%s",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp constant.other.placeholder"
+},
+{
+"c": ";THEME=",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp"
+},
+{
+"c": "%s",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp constant.other.placeholder"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp punctuation.definition.string.end.cpp"
+},
+{
+"c": ",",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.separator.delimiter.comma.cpp"
+},
+{
+"c": " ...",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.arguments.end.bracket.round.function.call.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "}",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.block.end.bracket.curly.function.definition.cpp"
+},
+{
+"c": "int",
+"t": "source.cpp meta.function.definition.cpp meta.qualified-type.cpp storage.type.primitive.cpp storage.type.built-in.primitive.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp"
+},
+{
+"c": "main2",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp entity.name.function.definition.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp punctuation.section.parameters.begin.bracket.round.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp punctuation.section.parameters.end.bracket.round.cpp"
+},
+{
+"c": " ",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp"
+},
+{
+"c": "{",
+"t": "source.cpp meta.function.definition.cpp meta.head.function.definition.cpp punctuation.section.block.begin.bracket.curly.function.definition.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "printf",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp entity.name.function.call.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.arguments.begin.bracket.round.function.call.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp punctuation.definition.string.begin.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp punctuation.definition.string.end.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.arguments.end.bracket.round.function.call.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp comment.line.double-slash.cpp"
+},
+{
+"c": "//",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp comment.line.double-slash.cpp punctuation.definition.comment.cpp"
+},
+{
+"c": " the rest of",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp comment.line.double-slash.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "asm",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.asm.cpp storage.type.asm.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.asm.cpp punctuation.section.parens.begin.bracket.round.assembly.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.asm.cpp string.quoted.double.cpp punctuation.definition.string.begin.assembly.cpp"
+},
+{
+"c": "movw $0x38, %ax; ltr %ax",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.asm.cpp string.quoted.double.cpp meta.embedded.assembly"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.asm.cpp string.quoted.double.cpp punctuation.definition.string.end.assembly.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp meta.asm.cpp punctuation.section.parens.end.bracket.round.assembly.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp"
+},
+{
+"c": "fn",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp entity.name.function.call.cpp"
+},
+{
+"c": "(",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.arguments.begin.bracket.round.function.call.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp punctuation.definition.string.begin.cpp"
+},
+{
+"c": "{};",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp"
+},
+{
+"c": "\"",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp string.quoted.double.cpp punctuation.definition.string.end.cpp"
+},
+{
+"c": ")",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.arguments.end.bracket.round.function.call.cpp"
+},
+{
+"c": ";",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.terminator.statement.cpp"
+},
+{
+"c": "    ",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp comment.line.double-slash.cpp"
+},
+{
+"c": "//",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp comment.line.double-slash.cpp punctuation.definition.comment.cpp"
+},
+{
+"c": " the rest of",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp comment.line.double-slash.cpp"
+},
+{
+"c": "}",
+"t": "source.cpp meta.function.definition.cpp meta.body.function.definition.cpp punctuation.section.block.end.bracket.curly.function.definition.cpp"
+}
+]

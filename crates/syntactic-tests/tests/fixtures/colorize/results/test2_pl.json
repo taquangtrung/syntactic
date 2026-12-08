@@ -1,0 +1,1206 @@
+[
+{
+"c": "die",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": "(",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "[",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "sheet",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "->{label}] Unexpected sheet format.",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": ") ",
+"t": "source.perl"
+},
+{
+"c": "unless",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " (",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "sheet",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "->",
+"t": "source.perl keyword.operator.comparison.perl"
+},
+{
+"c": "{",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "date_col$row",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": "} =~ ",
+"t": "source.perl"
+},
+{
+"c": "/",
+"t": "source.perl string.regexp.find.perl punctuation.definition.string.perl"
+},
+{
+"c": "CALL_DATE",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "/",
+"t": "source.perl string.regexp.find.perl punctuation.definition.string.perl"
+},
+{
+"c": "i",
+"t": "source.perl string.regexp.find.perl punctuation.definition.string.perl keyword.control.regexp-option.perl"
+},
+{
+"c": " &&",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "sheet",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "->",
+"t": "source.perl keyword.operator.comparison.perl"
+},
+{
+"c": "{",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "pixel_cols",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "[4]",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "row",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": "} =~ ",
+"t": "source.perl"
+},
+{
+"c": "/",
+"t": "source.perl string.regexp.find.perl punctuation.definition.string.perl"
+},
+{
+"c": "Home_Bind_Count",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "/",
+"t": "source.perl string.regexp.find.perl punctuation.definition.string.perl"
+},
+{
+"c": "i",
+"t": "source.perl string.regexp.find.perl punctuation.definition.string.perl keyword.control.regexp-option.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": ");",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "row",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "++;",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "while",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " (",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "row",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " < ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "sheet",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "->",
+"t": "source.perl keyword.operator.comparison.perl"
+},
+{
+"c": "{",
+"t": "source.perl"
+},
+{
+"c": "maxrow",
+"t": "source.perl constant.other.bareword.perl"
+},
+{
+"c": "}) {",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "row",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "++;",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "total_lines",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "++;",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "my",
+"t": "source.perl storage.modifier.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "date",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " = ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "sheet",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "->",
+"t": "source.perl keyword.operator.comparison.perl"
+},
+{
+"c": "{",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "date_col$row",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": "};",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "next",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "unless",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "date",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ";",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "(warning ",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "Unexpected date format: '",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "date",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "'",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": "), ",
+"t": "source.perl"
+},
+{
+"c": "next",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "unless",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " (",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "date",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " =~ ",
+"t": "source.perl"
+},
+{
+"c": "/",
+"t": "source.perl string.regexp.find.perl punctuation.definition.string.perl"
+},
+{
+"c": "^2",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "\\d\\d\\d",
+"t": "source.perl string.regexp.find.perl constant.character.escape.perl"
+},
+{
+"c": "-",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "\\d\\d",
+"t": "source.perl string.regexp.find.perl constant.character.escape.perl"
+},
+{
+"c": "-",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "\\d\\d",
+"t": "source.perl string.regexp.find.perl constant.character.escape.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.regexp.find.perl keyword.control.anchor.perl"
+},
+{
+"c": "/",
+"t": "source.perl string.regexp.find.perl punctuation.definition.string.perl"
+},
+{
+"c": ");",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "my",
+"t": "source.perl storage.modifier.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "phone",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " = trim(",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "sheet",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "->",
+"t": "source.perl keyword.operator.comparison.perl"
+},
+{
+"c": "{",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "phone_col$row",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": "});",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "(warning ",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "Unexpected phone format: '",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "phone",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "'.",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": "), ",
+"t": "source.perl"
+},
+{
+"c": "next",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "unless",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " (",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "phone",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " =~ ",
+"t": "source.perl"
+},
+{
+"c": "/",
+"t": "source.perl string.regexp.find.perl punctuation.definition.string.perl"
+},
+{
+"c": "^",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "\\d",
+"t": "source.perl string.regexp.find.perl constant.character.escape.perl"
+},
+{
+"c": "{10}",
+"t": "source.perl string.regexp.find.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.regexp.find.perl keyword.control.anchor.perl"
+},
+{
+"c": "/",
+"t": "source.perl string.regexp.find.perl punctuation.definition.string.perl"
+},
+{
+"c": ");",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "info ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "phone",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ";",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "next",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "if",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " (",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "date",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "gt",
+"t": "source.perl support.function.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "date_to",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " || ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "date",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "lt",
+"t": "source.perl support.function.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "date_from",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ");",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "my",
+"t": "source.perl storage.modifier.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "@",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "pixels",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": " = (0) ",
+"t": "source.perl"
+},
+{
+"c": "x",
+"t": "source.perl support.function.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "5",
+"t": "source.perl entity.name.function.perl"
+},
+{
+"c": ";",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "for",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " (1..4) {",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "pixels",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "[",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.predefined.perl punctuation.definition.variable.perl"
+},
+{
+"c": "_",
+"t": "source.perl variable.other.predefined.perl"
+},
+{
+"c": "] = trim(",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "sheet",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "->",
+"t": "source.perl keyword.operator.comparison.perl"
+},
+{
+"c": "{",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "pixel_cols",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "[4]",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "row",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": "});",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "(warning ",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "Pixel ",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.predefined.perl punctuation.definition.variable.perl"
+},
+{
+"c": "_",
+"t": "source.perl string.quoted.double.perl variable.other.predefined.perl"
+},
+{
+"c": " is not a number in the row # ",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "row",
+"t": "source.perl string.quoted.double.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ".",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": "), ",
+"t": "source.perl"
+},
+{
+"c": "next",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "unless",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " looks_like_number(",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "pixels",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "[",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.predefined.perl punctuation.definition.variable.perl"
+},
+{
+"c": "_",
+"t": "source.perl variable.other.predefined.perl"
+},
+{
+"c": "]);",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "};",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "for",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " (1..4) {",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "add_phone_activity(",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "date",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ", ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "phone",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": ", ",
+"t": "source.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.begin.perl"
+},
+{
+"c": "pixel-",
+"t": "source.perl string.quoted.double.perl"
+},
+{
+"c": "$",
+"t": "source.perl string.quoted.double.perl variable.other.predefined.perl punctuation.definition.variable.perl"
+},
+{
+"c": "_",
+"t": "source.perl string.quoted.double.perl variable.other.predefined.perl"
+},
+{
+"c": "\"",
+"t": "source.perl string.quoted.double.perl punctuation.definition.string.end.perl"
+},
+{
+"c": ", ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "pixels",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "[",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.predefined.perl punctuation.definition.variable.perl"
+},
+{
+"c": "_",
+"t": "source.perl variable.other.predefined.perl"
+},
+{
+"c": "]) ",
+"t": "source.perl"
+},
+{
+"c": "if",
+"t": "source.perl keyword.control.perl"
+},
+{
+"c": " ",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "pixels",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "[",
+"t": "source.perl"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.predefined.perl punctuation.definition.variable.perl"
+},
+{
+"c": "_",
+"t": "source.perl variable.other.predefined.perl"
+},
+{
+"c": "];",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "};",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.even-tab"
+},
+{
+"c": "$",
+"t": "source.perl variable.other.readwrite.global.perl punctuation.definition.variable.perl"
+},
+{
+"c": "parsed_lines",
+"t": "source.perl variable.other.readwrite.global.perl"
+},
+{
+"c": "++;",
+"t": "source.perl"
+},
+{
+"c": "    ",
+"t": "source.perl meta.leading-tabs meta.odd-tab"
+},
+{
+"c": "};",
+"t": "source.perl"
+}
+]
