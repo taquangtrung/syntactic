@@ -866,9 +866,9 @@ pub(crate) const BUILTINS: &[Builtin] = &[
         ..EMPTY
     },
     Builtin {
-        id: "tydal",
-        scope: "source.tydal",
-        extensions: &["tdl"],
+        id: "darl",
+        scope: "source.darl",
+        extensions: &["darl"],
         line_comment: Some("#"),
         quotes: &["\""],
         ..EMPTY

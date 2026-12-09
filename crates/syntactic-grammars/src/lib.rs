@@ -613,8 +613,8 @@ pub const BUNDLED: &[Bundled] = &[
     Bundled {
         format: Format::Json,
         inject_to: &[],
-        scope: "source.tydal",
-        source: include_str!("../syntactic/syntaxes/tydal.tmLanguage.json"),
+        scope: "source.darl",
+        source: include_str!("../syntactic/syntaxes/darl.tmLanguage.json"),
     },
     Bundled {
         format: Format::Json,

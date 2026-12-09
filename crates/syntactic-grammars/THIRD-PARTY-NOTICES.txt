@@ -2765,7 +2765,7 @@ Written for syntactic and licensed as syntactic is.
 
 ---------------------------------------------------------
 
-Grammars: syntactic/syntaxes/tydal.tmLanguage.json
+Grammars: syntactic/syntaxes/darl.tmLanguage.json
 
 taquangtrung/syntactic - MIT OR Apache-2.0
 

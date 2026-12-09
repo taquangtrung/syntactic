@@ -1,8 +1,8 @@
 {
   "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
-  "name": "Tydal",
-  "scopeName": "source.tydal",
-  "comment": "Tydal data and schema files (.tdl, .schema.tdl). One grammar serves both: schema words (type, enum, where, import, param) only appear in schemas, and a capitalized word reads as a type name in either. A key is a word, quoted string, or dotted path followed by ':'; a block head is the same followed by '{', with an optional quoted label between.",
+  "name": "Darl",
+  "scopeName": "source.darl",
+  "comment": "Darl data and schema files (.darl, .schema.darl). One grammar serves both: schema words (type, enum, where, import, param) only appear in schemas, and a capitalized word reads as a type name in either. A key is a word, quoted string, or dotted path followed by ':'; a block head is the same followed by '{', with an optional quoted label between.",
   "patterns": [
     { "include": "#directive" },
     { "include": "#comment" },
@@ -13,19 +13,19 @@
   ],
   "repository": {
     "directive": {
-      "name": "meta.preprocessor.tydal",
-      "match": "^\\s*(#:)(schema|tydal)\\b(.*)$",
+      "name": "meta.preprocessor.darl",
+      "match": "^\\s*(#:)(schema|darl)\\b(.*)$",
       "captures": {
-        "1": { "name": "punctuation.definition.directive.tydal" },
-        "2": { "name": "keyword.control.directive.tydal" },
-        "3": { "name": "string.unquoted.directive.tydal" }
+        "1": { "name": "punctuation.definition.directive.darl" },
+        "2": { "name": "keyword.control.directive.darl" },
+        "3": { "name": "string.unquoted.directive.darl" }
       }
     },
     "comment": {
-      "name": "comment.line.number-sign.tydal",
+      "name": "comment.line.number-sign.darl",
       "match": "(#).*$",
       "captures": {
-        "1": { "name": "punctuation.definition.comment.tydal" }
+        "1": { "name": "punctuation.definition.comment.darl" }
       }
     },
     "declaration": {
@@ -33,14 +33,14 @@
         {
           "match": "^\\s*(type)\\s+([A-Za-z_][A-Za-z0-9_-]*)",
           "captures": {
-            "1": { "name": "storage.type.tydal" },
-            "2": { "name": "entity.name.type.tydal" }
+            "1": { "name": "storage.type.darl" },
+            "2": { "name": "entity.name.type.darl" }
           }
         },
         {
           "match": "^\\s*(import|param)\\b",
           "captures": {
-            "1": { "name": "keyword.control.import.tydal" }
+            "1": { "name": "keyword.control.import.darl" }
           }
         }
       ]
@@ -49,11 +49,11 @@
       "patterns": [
         { "include": "#string" },
         {
-          "name": "punctuation.separator.dot.tydal",
+          "name": "punctuation.separator.dot.darl",
           "match": "\\."
         },
         {
-          "name": "variable.other.property.tydal",
+          "name": "variable.other.property.darl",
           "match": "[A-Za-z_][A-Za-z0-9_-]*"
         }
       ]
@@ -62,21 +62,21 @@
       "match": "^\\s*((?:[A-Za-z_][A-Za-z0-9_-]*|\"(?:[^\"\\\\]|\\\\.)*\")(?:\\s*\\.\\s*(?:[A-Za-z_][A-Za-z0-9_-]*|\"(?:[^\"\\\\]|\\\\.)*\"))*)(?:\\s+(\"(?:[^\"\\\\]|\\\\.)*\"))?\\s*(?=\\{)",
       "captures": {
         "1": {
-          "name": "entity.name.tag.tydal",
+          "name": "entity.name.tag.darl",
           "patterns": [
             { "include": "#string" },
-            { "name": "punctuation.separator.dot.tydal", "match": "\\." }
+            { "name": "punctuation.separator.dot.darl", "match": "\\." }
           ]
         },
-        "2": { "name": "string.quoted.double.label.tydal" }
+        "2": { "name": "string.quoted.double.label.darl" }
       }
     },
     "key": {
       "match": "((?:[A-Za-z_][A-Za-z0-9_-]*|\"(?:[^\"\\\\]|\\\\.)*\")(?:\\s*\\.\\s*(?:[A-Za-z_][A-Za-z0-9_-]*|\"(?:[^\"\\\\]|\\\\.)*\"))*)(\\??)\\s*(:)(?!:)",
       "captures": {
         "1": { "patterns": [{ "include": "#key_part" }] },
-        "2": { "name": "keyword.operator.optional.tydal" },
-        "3": { "name": "punctuation.separator.key-value.tydal" }
+        "2": { "name": "keyword.operator.optional.darl" },
+        "3": { "name": "punctuation.separator.key-value.darl" }
       }
     },
     "value": {
@@ -97,31 +97,31 @@
     "string": {
       "patterns": [
         {
-          "name": "string.quoted.triple.tydal",
+          "name": "string.quoted.triple.darl",
           "begin": "\"\"\"",
           "end": "\"\"\"",
-          "beginCaptures": { "0": { "name": "punctuation.definition.string.begin.tydal" } },
-          "endCaptures": { "0": { "name": "punctuation.definition.string.end.tydal" } },
+          "beginCaptures": { "0": { "name": "punctuation.definition.string.begin.darl" } },
+          "endCaptures": { "0": { "name": "punctuation.definition.string.end.darl" } },
           "patterns": [
             { "include": "#escape" },
             { "include": "#hole" }
           ]
         },
         {
-          "name": "string.quoted.other.raw.tydal",
+          "name": "string.quoted.other.raw.darl",
           "match": "\\b(r)(#*)(\").*?(\")(\\2)",
           "captures": {
-            "1": { "name": "storage.type.string.tydal" },
-            "3": { "name": "punctuation.definition.string.begin.tydal" },
-            "4": { "name": "punctuation.definition.string.end.tydal" }
+            "1": { "name": "storage.type.string.darl" },
+            "3": { "name": "punctuation.definition.string.begin.darl" },
+            "4": { "name": "punctuation.definition.string.end.darl" }
           }
         },
         {
-          "name": "string.quoted.double.tydal",
+          "name": "string.quoted.double.darl",
           "begin": "\"",
           "end": "\"",
-          "beginCaptures": { "0": { "name": "punctuation.definition.string.begin.tydal" } },
-          "endCaptures": { "0": { "name": "punctuation.definition.string.end.tydal" } },
+          "beginCaptures": { "0": { "name": "punctuation.definition.string.begin.darl" } },
+          "endCaptures": { "0": { "name": "punctuation.definition.string.end.darl" } },
           "patterns": [
             { "include": "#escape" },
             { "include": "#hole" }
@@ -130,32 +130,32 @@
       ]
     },
     "escape": {
-      "name": "constant.character.escape.tydal",
+      "name": "constant.character.escape.darl",
       "match": "\\\\(?:u\\{[0-9A-Fa-f]{1,6}\\}|.)"
     },
     "hole": {
-      "name": "constant.other.placeholder.tydal",
+      "name": "constant.other.placeholder.darl",
       "begin": "\\$\\{",
       "end": "\\}",
-      "beginCaptures": { "0": { "name": "punctuation.definition.template-expression.begin.tydal" } },
-      "endCaptures": { "0": { "name": "punctuation.definition.template-expression.end.tydal" } },
+      "beginCaptures": { "0": { "name": "punctuation.definition.template-expression.begin.darl" } },
+      "endCaptures": { "0": { "name": "punctuation.definition.template-expression.end.darl" } },
       "patterns": [{ "include": "#string" }]
     },
     "number": {
       "match": "(?<![A-Za-z0-9_.-])([+-]?[0-9][0-9_]*(?:\\.[0-9][0-9_]*)?(?:[eE][+-]?[0-9]+)?)([A-Za-z\u00b5][A-Za-z0-9]*|%)?(?![A-Za-z0-9_])",
       "captures": {
-        "1": { "name": "constant.numeric.tydal" },
-        "2": { "name": "keyword.other.unit.tydal" }
+        "1": { "name": "constant.numeric.darl" },
+        "2": { "name": "keyword.other.unit.darl" }
       }
     },
     "constant": {
       "patterns": [
         {
-          "name": "constant.language.boolean.tydal",
+          "name": "constant.language.boolean.darl",
           "match": "\\b(?:true|false)\\b(?![-])"
         },
         {
-          "name": "constant.language.null.tydal",
+          "name": "constant.language.null.darl",
           "match": "\\bnull\\b(?![-])"
         }
       ]
@@ -163,19 +163,19 @@
     "schema_word": {
       "patterns": [
         {
-          "name": "storage.type.enum.tydal",
+          "name": "storage.type.enum.darl",
           "match": "\\benum\\b(?=\\s*\\{)"
         },
         {
-          "name": "keyword.control.tydal",
+          "name": "keyword.control.darl",
           "match": "\\bwhere\\b(?![-])"
         },
         {
-          "name": "keyword.operator.word.tydal",
+          "name": "keyword.operator.word.darl",
           "match": "\\b(?:and|or|in)\\b(?![-])"
         },
         {
-          "name": "variable.language.it.tydal",
+          "name": "variable.language.it.darl",
           "match": "\\bit\\b(?![-])"
         }
       ]
@@ -183,33 +183,33 @@
     "annotation": {
       "match": "(@)([A-Za-z_][A-Za-z0-9_]*)",
       "captures": {
-        "1": { "name": "punctuation.definition.annotation.tydal" },
-        "2": { "name": "support.function.annotation.tydal" }
+        "1": { "name": "punctuation.definition.annotation.darl" },
+        "2": { "name": "support.function.annotation.darl" }
       }
     },
     "function_call": {
       "match": "\\b([a-z_][A-Za-z0-9_]*)(?=\\()",
       "captures": {
-        "1": { "name": "support.function.tydal" }
+        "1": { "name": "support.function.darl" }
       }
     },
     "type_name": {
-      "name": "support.type.tydal",
+      "name": "support.type.darl",
       "match": "\\b[A-Z][A-Za-z0-9_]*\\b"
     },
     "operator": {
-      "name": "keyword.operator.tydal",
+      "name": "keyword.operator.darl",
       "match": "==|!=|<=|>=|=~|&&|\\|\\||->|[=<>!+*/%|?-]"
     },
     "symbol": {
-      "name": "constant.other.symbol.tydal",
+      "name": "constant.other.symbol.darl",
       "match": "\\b[a-z_][A-Za-z0-9_-]*\\b"
     },
     "punctuation": {
       "patterns": [
-        { "name": "punctuation.section.braces.tydal", "match": "[{}]" },
-        { "name": "punctuation.section.brackets.tydal", "match": "[\\[\\]]" },
-        { "name": "punctuation.separator.comma.tydal", "match": "," }
+        { "name": "punctuation.section.braces.darl", "match": "[{}]" },
+        { "name": "punctuation.section.brackets.darl", "match": "[\\[\\]]" },
+        { "name": "punctuation.separator.comma.darl", "match": "," }
       ]
     }
   }

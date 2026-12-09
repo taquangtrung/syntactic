@@ -1,4 +1,4 @@
-//! Tydal's grammar, which syntactic writes itself: each kind of word in
+//! Darl's grammar, which syntactic writes itself: each kind of word in
 //! its data and schema files is read in the scope a theme colors it by.
 
 use syntactic::{Registry, Tokenizer};
@@ -11,105 +11,105 @@ use syntactic::{Registry, Tokenizer};
 /// read in.
 const SAMPLES: &[(&str, &str, &str)] = &[
     (
-        "#:schema ./settings.schema.tdl",
+        "#:schema ./settings.schema.darl",
         "schema",
-        "keyword.control.directive.tydal",
+        "keyword.control.directive.darl",
     ),
-    ("# the font", " the font", "comment.line.number-sign.tydal"),
+    ("# the font", " the font", "comment.line.number-sign.darl"),
     (
         "font-size: 13 # points",
         "font-size",
-        "variable.other.property.tydal",
+        "variable.other.property.darl",
     ),
-    ("font-size: 13 # points", "13", "constant.numeric.tydal"),
+    ("font-size: 13 # points", "13", "constant.numeric.darl"),
     (
         "font-size: 13 # points",
         " points",
-        "comment.line.number-sign.tydal",
+        "comment.line.number-sign.darl",
     ),
-    ("delay: 300ms", "ms", "keyword.other.unit.tydal"),
-    ("cache: 512MiB", "512", "constant.numeric.tydal"),
-    ("share: 25%", "%", "keyword.other.unit.tydal"),
-    ("theme: dark", "dark", "constant.other.symbol.tydal"),
-    ("blink: true", "true", "constant.language.boolean.tydal"),
-    ("shell: null", "null", "constant.language.null.tydal"),
-    ("lsp {", "lsp", "entity.name.tag.tydal"),
+    ("delay: 300ms", "ms", "keyword.other.unit.darl"),
+    ("cache: 512MiB", "512", "constant.numeric.darl"),
+    ("share: 25%", "%", "keyword.other.unit.darl"),
+    ("theme: dark", "dark", "constant.other.symbol.darl"),
+    ("blink: true", "true", "constant.language.boolean.darl"),
+    ("shell: null", "null", "constant.language.null.darl"),
+    ("lsp {", "lsp", "entity.name.tag.darl"),
     (
         "route \"/users\" {",
         "\"/users\"",
-        "string.quoted.double.label.tydal",
+        "string.quoted.double.label.darl",
     ),
     (
         "cursor.blink.rate: 500ms",
         "blink",
-        "variable.other.property.tydal",
+        "variable.other.property.darl",
     ),
     (
         "cursor.blink.rate: 500ms",
         ".",
-        "punctuation.separator.dot.tydal",
+        "punctuation.separator.dot.darl",
     ),
     (
         "{ command: save, keys: \"C-S-s\" }",
         "keys",
-        "variable.other.property.tydal",
+        "variable.other.property.darl",
     ),
     (
         "{ command: save, keys: \"C-S-s\" }",
         "save",
-        "constant.other.symbol.tydal",
+        "constant.other.symbol.darl",
     ),
     (
         "url: \"http://${HOST}:8080\"",
         "HOST",
-        "constant.other.placeholder.tydal",
+        "constant.other.placeholder.darl",
     ),
     (
         "path: r\"C:\\new\"",
         "\"",
-        "punctuation.definition.string.begin.tydal",
+        "punctuation.definition.string.begin.darl",
     ),
     (
         "type Port = Int where 1 <= it <= 65535",
         "type",
-        "storage.type.tydal",
+        "storage.type.darl",
     ),
     (
         "type Port = Int where 1 <= it <= 65535",
         "Port",
-        "entity.name.type.tydal",
+        "entity.name.type.darl",
     ),
     (
         "type Port = Int where 1 <= it <= 65535",
         "Int",
-        "support.type.tydal",
+        "support.type.darl",
     ),
     (
         "type Port = Int where 1 <= it <= 65535",
         "where",
-        "keyword.control.tydal",
+        "keyword.control.darl",
     ),
     (
         "type Port = Int where 1 <= it <= 65535",
         "it",
-        "variable.language.it.tydal",
+        "variable.language.it.darl",
     ),
     (
         "type Precision = enum { fp32, bf16 }",
         "enum",
-        "storage.type.enum.tydal",
+        "storage.type.enum.darl",
     ),
     (
         "port: Port @env(\"PORT\") = 8080",
         "env",
-        "support.function.annotation.tydal",
+        "support.function.annotation.darl",
     ),
     (
         "name: String where matches(it, \"^a\")",
         "matches",
-        "support.function.tydal",
+        "support.function.darl",
     ),
-    ("tls?: Bool", "?", "keyword.operator.optional.tydal"),
+    ("tls?: Bool", "?", "keyword.operator.optional.darl"),
 ];
 
 // ========================================================================
@@ -117,9 +117,9 @@ const SAMPLES: &[(&str, &str, &str)] = &[
 // ========================================================================
 
 #[test]
-fn test_each_kind_of_tydal_word_reads_in_its_scope() {
+fn test_each_kind_of_darl_word_reads_in_its_scope() {
     let registry = Registry::bundled();
-    let grammar = registry.grammar("source.tydal").expect("Tydal is bundled");
+    let grammar = registry.grammar("source.darl").expect("Darl is bundled");
     let mut wrong = Vec::new();
     for &(line, word, expected) in SAMPLES {
         let tokenized = Tokenizer::new(grammar.clone()).tokenize_line(line, None);
@@ -150,8 +150,8 @@ fn test_each_kind_of_tydal_word_reads_in_its_scope() {
 }
 
 #[test]
-fn test_tydal_files_are_found_by_their_extension() {
+fn test_darl_files_are_found_by_their_extension() {
     let languages = syntactic::Languages::builtin();
-    let found = languages.detect("settings.schema.tdl", "");
-    assert_eq!(found.map(|language| language.id.as_str()), Some("tydal"));
+    let found = languages.detect("settings.schema.darl", "");
+    assert_eq!(found.map(|language| language.id.as_str()), Some("darl"));
 }

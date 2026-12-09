@@ -47,7 +47,7 @@ OWN_FOLDER = "syntactic"
 # The grammars syntactic writes itself, in `OWN_FOLDER`: file and scope.
 OWN_GRAMMARS = [
     ("syntaxes/emacs-lisp.tmLanguage.json", "source.emacs.lisp"),
-    ("syntaxes/tydal.tmLanguage.json", "source.tydal"),
+    ("syntaxes/darl.tmLanguage.json", "source.darl"),
 ]
 
 # How the notices name syntactic's own grammars, and their license, syntactic's.
