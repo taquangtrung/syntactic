@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
   "name": "Darl",
   "scopeName": "source.darl",
-  "comment": "Darl data and schema files (.darl, .schema.darl). One grammar serves both: schema words (type, enum, where, import, param) only appear in schemas, and a capitalized word reads as a type name in either. A key is a word, quoted string, or dotted path followed by ':'; a block head is the same followed by '{', with an optional quoted label between.",
+  "comment": "Darl data and schema files (.darl, .schema.darl). One grammar serves both: schema words (type, def, import, version, env_prefix, enum, units, where, it, root, parent) only appear in schemas, and a capitalized word reads as a type name in either. A key is a word, quoted string, or dotted path followed by ':'; a block head is the same followed by '{', with an optional quoted label between.",
   "patterns": [
     { "include": "#directive" },
     { "include": "#comment" },
@@ -13,20 +13,32 @@
   ],
   "repository": {
     "directive": {
-      "name": "meta.preprocessor.darl",
-      "match": "^\\s*(#:)(schema|darl)\\b(.*)$",
-      "captures": {
-        "1": { "name": "punctuation.definition.directive.darl" },
-        "2": { "name": "keyword.control.directive.darl" },
-        "3": { "name": "string.unquoted.directive.darl" }
-      }
+      "patterns": [
+        {
+          "name": "meta.preprocessor.darl",
+          "match": "^\\s*(#:)(darl)(?=[ \\t\\r]|$)[ \\t\\r]*([0-9]+\\.[0-9]+)?(.*)$",
+          "captures": {
+            "1": { "name": "punctuation.definition.directive.darl" },
+            "2": { "name": "keyword.control.directive.darl" },
+            "3": { "name": "constant.numeric.version.darl" },
+            "4": { "name": "invalid.illegal.version.darl" }
+          }
+        },
+        {
+          "name": "meta.preprocessor.darl",
+          "match": "^\\s*(#:)(schema)(?=[ \\t\\r]|$)(.*)$",
+          "captures": {
+            "1": { "name": "punctuation.definition.directive.darl" },
+            "2": { "name": "keyword.control.directive.darl" },
+            "3": { "name": "string.unquoted.directive.darl" }
+          }
+        }
+      ]
     },
     "comment": {
       "name": "comment.line.number-sign.darl",
       "match": "(#).*$",
-      "captures": {
-        "1": { "name": "punctuation.definition.comment.darl" }
-      }
+      "captures": { "1": { "name": "punctuation.definition.comment.darl" } }
     },
     "declaration": {
       "patterns": [
@@ -38,24 +50,27 @@
           }
         },
         {
-          "match": "^\\s*(import|param)\\b",
+          "match": "^\\s*(def)\\s+([A-Za-z_][A-Za-z0-9_-]*)",
           "captures": {
-            "1": { "name": "keyword.control.import.darl" }
+            "1": { "name": "storage.type.function.darl" },
+            "2": { "name": "entity.name.function.darl" }
           }
+        },
+        {
+          "match": "^\\s*(import)(?=\\s+\")",
+          "captures": { "1": { "name": "keyword.control.import.darl" } }
+        },
+        {
+          "match": "^\\s*(version|env_prefix)(?=\\s+\")",
+          "captures": { "1": { "name": "keyword.control.darl" } }
         }
       ]
     },
     "key_part": {
       "patterns": [
         { "include": "#string" },
-        {
-          "name": "punctuation.separator.dot.darl",
-          "match": "\\."
-        },
-        {
-          "name": "variable.other.property.darl",
-          "match": "[A-Za-z_][A-Za-z0-9_-]*"
-        }
+        { "name": "punctuation.separator.dot.darl", "match": "\\." },
+        { "name": "variable.other.property.darl", "match": "[A-Za-z_][A-Za-z0-9_-]*" }
       ]
     },
     "block_head": {
@@ -72,9 +87,9 @@
       }
     },
     "key": {
-      "match": "((?:[A-Za-z_][A-Za-z0-9_-]*|\"(?:[^\"\\\\]|\\\\.)*\")(?:\\s*\\.\\s*(?:[A-Za-z_][A-Za-z0-9_-]*|\"(?:[^\"\\\\]|\\\\.)*\"))*)(\\??)\\s*(:)(?!:)",
+      "match": "((?:[A-Za-z_][A-Za-z0-9_-]*|\"(?:[^\"\\\\]|\\\\.)*\"|r#*\"[^\"]*\"#*)(?:\\s*\\.\\s*(?:[A-Za-z_][A-Za-z0-9_-]*|\"(?:[^\"\\\\]|\\\\.)*\"|r#*\"[^\"]*\"#*))*)(\\??)\\s*(:)(?!:)",
       "captures": {
-        "1": { "patterns": [{ "include": "#key_part" }] },
+        "1": { "patterns": [ { "include": "#key_part" } ] },
         "2": { "name": "keyword.operator.optional.darl" },
         "3": { "name": "punctuation.separator.key-value.darl" }
       }
@@ -83,6 +98,7 @@
       "patterns": [
         { "include": "#comment" },
         { "include": "#string" },
+        { "include": "#hole" },
         { "include": "#number" },
         { "include": "#constant" },
         { "include": "#schema_word" },
@@ -98,14 +114,11 @@
       "patterns": [
         {
           "name": "string.quoted.triple.darl",
-          "begin": "\"\"\"",
-          "end": "\"\"\"",
+          "begin": "\"\"\"(?=[ \\t\\r]*$)",
+          "end": "^[ \\t\\r]*\"\"\"",
           "beginCaptures": { "0": { "name": "punctuation.definition.string.begin.darl" } },
           "endCaptures": { "0": { "name": "punctuation.definition.string.end.darl" } },
-          "patterns": [
-            { "include": "#escape" },
-            { "include": "#hole" }
-          ]
+          "patterns": [ { "include": "#escape" }, { "include": "#hole" } ]
         },
         {
           "name": "string.quoted.other.raw.darl",
@@ -119,13 +132,10 @@
         {
           "name": "string.quoted.double.darl",
           "begin": "\"",
-          "end": "\"",
+          "end": "\"|$",
           "beginCaptures": { "0": { "name": "punctuation.definition.string.begin.darl" } },
           "endCaptures": { "0": { "name": "punctuation.definition.string.end.darl" } },
-          "patterns": [
-            { "include": "#escape" },
-            { "include": "#hole" }
-          ]
+          "patterns": [ { "include": "#escape" }, { "include": "#hole" } ]
         }
       ]
     },
@@ -139,10 +149,16 @@
       "end": "\\}",
       "beginCaptures": { "0": { "name": "punctuation.definition.template-expression.begin.darl" } },
       "endCaptures": { "0": { "name": "punctuation.definition.template-expression.end.darl" } },
-      "patterns": [{ "include": "#string" }]
+      "patterns": [
+        {
+          "match": "(?<=\\$\\{)\\s*(root|parent)\\b",
+          "captures": { "1": { "name": "variable.language.darl" } }
+        },
+        { "include": "#string" }
+      ]
     },
     "number": {
-      "match": "(?<![A-Za-z0-9_.-])([+-]?[0-9][0-9_]*(?:\\.[0-9][0-9_]*)?(?:[eE][+-]?[0-9]+)?)([A-Za-z\u00b5][A-Za-z0-9]*|%)?(?![A-Za-z0-9_])",
+      "match": "(?<![A-Za-z0-9_.-])([+-]?[0-9][0-9_]*(?:\\.[0-9][0-9_]*)?(?:[eE][+-]?[0-9]+)?)([A-Za-z]+|%)?(?![A-Za-z0-9_])",
       "captures": {
         "1": { "name": "constant.numeric.darl" },
         "2": { "name": "keyword.other.unit.darl" }
@@ -150,34 +166,18 @@
     },
     "constant": {
       "patterns": [
-        {
-          "name": "constant.language.boolean.darl",
-          "match": "\\b(?:true|false)\\b(?![-])"
-        },
-        {
-          "name": "constant.language.null.darl",
-          "match": "\\bnull\\b(?![-])"
-        }
+        { "name": "constant.language.boolean.darl", "match": "\\b(?:true|false)\\b(?![-])" },
+        { "name": "constant.language.null.darl", "match": "\\bnull\\b(?![-])" }
       ]
     },
     "schema_word": {
       "patterns": [
-        {
-          "name": "storage.type.enum.darl",
-          "match": "\\benum\\b(?=\\s*\\{)"
-        },
-        {
-          "name": "keyword.control.darl",
-          "match": "\\bwhere\\b(?![-])"
-        },
-        {
-          "name": "keyword.operator.word.darl",
-          "match": "\\b(?:and|or|in)\\b(?![-])"
-        },
-        {
-          "name": "variable.language.it.darl",
-          "match": "\\bit\\b(?![-])"
-        }
+        { "name": "storage.type.enum.darl", "match": "\\benum\\b(?=\\s*\\{)" },
+        { "name": "keyword.control.darl", "match": "(?<=\\bQuantity)\\s+\\Kunits\\b(?=\\s*\\{)" },
+        { "name": "keyword.control.darl", "match": "\\bwhere\\b(?![-])" },
+        { "name": "keyword.operator.word.darl", "match": "\\bin\\b(?![-])" },
+        { "name": "variable.language.it.darl", "match": "\\bit\\b(?![-])" },
+        { "name": "variable.language.darl", "match": "\\b(?:root|parent)\\b(?=\\.)" }
       ]
     },
     "annotation": {
@@ -189,27 +189,20 @@
     },
     "function_call": {
       "match": "\\b([a-z_][A-Za-z0-9_]*)(?=\\()",
-      "captures": {
-        "1": { "name": "support.function.darl" }
-      }
+      "captures": { "1": { "name": "support.function.darl" } }
     },
-    "type_name": {
-      "name": "support.type.darl",
-      "match": "\\b[A-Z][A-Za-z0-9_]*\\b"
-    },
+    "type_name": { "name": "support.type.darl", "match": "\\b[A-Z][A-Za-z0-9_]*\\b" },
     "operator": {
       "name": "keyword.operator.darl",
-      "match": "==|!=|<=|>=|=~|&&|\\|\\||->|[=<>!+*/%|?-]"
+      "match": "==>|==|!=|<=|>=|=~|&&|\\|\\||[=<>!+*/%|?-]"
     },
-    "symbol": {
-      "name": "constant.other.symbol.darl",
-      "match": "\\b[a-z_][A-Za-z0-9_-]*\\b"
-    },
+    "symbol": { "name": "constant.other.symbol.darl", "match": "\\b[a-z_][A-Za-z0-9_-]*\\b" },
     "punctuation": {
       "patterns": [
         { "name": "punctuation.section.braces.darl", "match": "[{}]" },
         { "name": "punctuation.section.brackets.darl", "match": "[\\[\\]]" },
-        { "name": "punctuation.separator.comma.darl", "match": "," }
+        { "name": "punctuation.separator.comma.darl", "match": "," },
+        { "name": "punctuation.section.parens.darl", "match": "[()]" }
       ]
     }
   }
