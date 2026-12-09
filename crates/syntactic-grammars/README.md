@@ -6,7 +6,7 @@ Do not depend on this crate directly. Enable Syntactic's `grammars` feature, and
 
 ```toml
 [dependencies]
-syntactic = { version = "0.1.0", features = ["grammars"] }
+syntactic = { version = "0.2.0", features = ["grammars"] }
 ```
 
 ```rust
