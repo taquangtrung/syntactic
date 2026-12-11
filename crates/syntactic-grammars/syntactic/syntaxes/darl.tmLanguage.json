@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
   "name": "Darl",
   "scopeName": "source.darl",
-  "comment": "Darl data and schema files (.darl, .schema.darl). One grammar serves both: schema words (type, def, import, version, env_prefix, enum, units, where, it, root, parent) only appear in schemas, and a capitalized word reads as a type name in either. A key is a word, quoted string, or dotted path followed by ':'; a block head is the same followed by '{', with an optional quoted label between.",
+  "comment": "Darl data and schema files (.darl, .schema.darl). One grammar serves both: schema words (type, def, import, version, env_prefix, enum, units, where, it, root, parent) only appear in schemas, and a capitalized word reads as a type name in either. A key is a word, quoted string, or dotted path followed by '=' before a value or ':' before a type; a block head is the same followed by '{', with an optional quoted label between.",
   "patterns": [
     { "include": "#directive" },
     { "include": "#comment" },
@@ -87,7 +87,7 @@
       }
     },
     "key": {
-      "match": "((?:[A-Za-z_][A-Za-z0-9_-]*|\"(?:[^\"\\\\]|\\\\.)*\"|r#*\"[^\"]*\"#*)(?:\\s*\\.\\s*(?:[A-Za-z_][A-Za-z0-9_-]*|\"(?:[^\"\\\\]|\\\\.)*\"|r#*\"[^\"]*\"#*))*)(\\??)\\s*(:)(?!:)",
+      "match": "((?:[A-Za-z_][A-Za-z0-9_-]*|\"(?:[^\"\\\\]|\\\\.)*\"|r#*\"[^\"]*\"#*)(?:\\s*\\.\\s*(?:[A-Za-z_][A-Za-z0-9_-]*|\"(?:[^\"\\\\]|\\\\.)*\"|r#*\"[^\"]*\"#*))*)(\\??)\\s*(:(?!:)|=(?![=>]))",
       "captures": {
         "1": { "patterns": [ { "include": "#key_part" } ] },
         "2": { "name": "keyword.operator.optional.darl" },
