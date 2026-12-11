@@ -160,7 +160,11 @@ const SAMPLES: &[(&str, &str, &str)] = &[
 /// Lines read one after another, a word of the last, and the scope it is
 /// read in: what a line leaves open (or does not) carries to the next.
 const RUNS: &[(&[&str], &str, &str)] = &[
-    (&["a = \"open", "b = 1"], "b", "variable.other.property.darl"),
+    (
+        &["a = \"open", "b = 1"],
+        "b",
+        "variable.other.property.darl",
+    ),
     (
         &["s = \"\"\"", "  x \"\"\" y", "  \"\"\"", "b = 1"],
         "b",
