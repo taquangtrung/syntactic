@@ -28,7 +28,7 @@ Scanner                     the patterns a state tries, in order,
 Pattern                     source and anchors; each variant compiled
   │                         on first use, once across threads
   ▼
-Regex                       Unire (Oniguruma's dialect) or fallback
+Regex                       Rexty (Oniguruma's dialect) or fallback
                             automata (regex-automata) / backtracking
 ```
 
@@ -67,7 +67,7 @@ Grammars are written for Oniguruma. Syntactic translates each pattern to Rust's 
 | `\A` and `\G` where the search does not allow them | a character text does not hold, as VS Code does |
 | a case-insensitive class reaching U+10FFFF, `[a-z\x7f-\x{10ffff}]` (PHP's names) | the few characters it leaves out, negated, case-insensitivity off: folding the class as written costs milliseconds each time a pattern is read, and made PHP's cold start twenty times slower |
 
-Patterns are written in Oniguruma's dialect and run on `unire` by default, which backtracks with a step limit for lookaround, back-references, atomic groups, possessive quantifiers, and `\G`, so a runaway pattern costs a missed match rather than a stalled host.
+Patterns are written in Oniguruma's dialect and run on `rexty` by default, which backtracks with a step limit for lookaround, back-references, atomic groups, possessive quantifiers, and `\G`, so a runaway pattern costs a missed match rather than a stalled host.
 
 ## Searching a state
 

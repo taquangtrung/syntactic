@@ -1,5 +1,5 @@
 //! Grammar patterns, written in Oniguruma's dialect. Patterns run on
-//! `unire` by default, with translated linear-time automata as fallback.
+//! `rexty` by default, with translated linear-time automata as fallback.
 //! Backtracking is bounded so a runaway pattern costs a missed match,
 //! never a stalled host.
 
@@ -14,7 +14,7 @@ mod translate;
 use std::sync::{Arc, OnceLock};
 
 use regex_automata::util::captures::Captures;
-use unire::SearchOptions;
+use rexty::SearchOptions;
 
 use self::captures::expand_subroutines;
 use self::engine::{Engine, compile_translated};
@@ -32,13 +32,13 @@ pub(crate) use self::syntax::{anchors, escape, is_unicode_sensitive};
 /// A compiled pattern.
 #[derive(Debug)]
 pub(crate) enum Regex {
-    /// Run on Unire, as written.
+    /// Run on Rexty, as written.
     Native(Native),
-    /// Translated to Rust's dialect and run on the automata or Unire.
+    /// Translated to Rust's dialect and run on the automata or Rexty.
     Translated(Translated),
 }
 
-/// A pattern translated to Rust's dialect, run on the automata or Unire.
+/// A pattern translated to Rust's dialect, run on the automata or Rexty.
 #[derive(Debug)]
 pub(crate) struct Translated {
     /// The engine that runs it: for a pattern whose `\G` may match, the
@@ -48,7 +48,7 @@ pub(crate) struct Translated {
     /// For a pattern whose `\G` may match, the pattern anchored where the
     /// search starts, the only place `\G` holds: tried first, it finds any
     /// match starting there, and a match starting later cannot use `\G`.
-    at_start: Option<unire::Regex>,
+    at_start: Option<rexty::Regex>,
     /// Whether `\A` may match.
     allow_a: bool,
     /// Whether it searches only texts all ASCII.
@@ -81,7 +81,7 @@ struct Caret {
 pub(crate) struct Scratch {
     /// The automata's capture slots, made on the first search.
     captures: Option<Captures>,
-    /// Unire's search state, made on the first search.
+    /// Rexty's search state, made on the first search.
     native: Option<NativeScratch>,
 }
 
@@ -101,7 +101,7 @@ impl Regex {
     }
 
     /// `source` compiled with `\G` never matching, for texts all ASCII
-    /// when `ascii` says: on Unire when it reads the pattern, translated
+    /// when `ascii` says: on Rexty when it reads the pattern, translated
     /// otherwise.
     pub(crate) fn without_g(source: &str, allow_a: bool, ascii: bool) -> Result<Self, String> {
         if let Some(native) = Native::new(source, allow_a) {

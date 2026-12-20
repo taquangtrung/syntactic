@@ -1,10 +1,10 @@
-//! Patterns run on Unire: it reads Oniguruma's syntax as written, and `\A`
+//! Patterns run on Rexty: it reads Oniguruma's syntax as written, and `\A`
 //! and `\G` match where VS Code lets them, chosen per search.
 
 use std::cell::RefCell;
 use std::sync::Arc;
 
-use unire::{Cache, Locations, RegexBuilder, SearchOptions};
+use rexty::{Cache, Locations, RegexBuilder, SearchOptions};
 
 use super::Groups;
 use super::engine::BACKTRACK_LIMIT;
@@ -13,7 +13,7 @@ use super::engine::BACKTRACK_LIMIT;
 // Data Structures
 // ========================================================================
 
-/// A pattern compiled by Unire.
+/// A pattern compiled by Rexty.
 #[derive(Clone, Debug)]
 pub(crate) struct Native {
     /// Whether `\A` may match.
@@ -21,10 +21,10 @@ pub(crate) struct Native {
     /// Whether `\G` may match, where the search starts.
     allow_g: bool,
     /// The compiled pattern, shared by its variants.
-    regex: Arc<unire::Regex>,
+    regex: Arc<rexty::Regex>,
 }
 
-/// Unire's search state for one pattern.
+/// Rexty's search state for one pattern.
 #[derive(Debug)]
 pub(crate) struct NativeScratch {
     /// The backtracking stack and memo.
@@ -38,8 +38,8 @@ pub(crate) struct NativeScratch {
 // ========================================================================
 
 impl Native {
-    /// `source` compiled by Unire with `\G` never matching; `None` when
-    /// Unire does not read it.
+    /// `source` compiled by Rexty with `\G` never matching; `None` when
+    /// Rexty does not read it.
     pub(super) fn new(source: &str, allow_a: bool) -> Option<Self> {
         let regex = compile(source).ok()?;
         Some(Self {
@@ -129,8 +129,8 @@ impl Native {
 // Functions
 // ========================================================================
 
-/// `pattern` compiled by Unire, its backtracking bounded.
-pub(super) fn compile(pattern: &str) -> Result<unire::Regex, String> {
+/// `pattern` compiled by Rexty, its backtracking bounded.
+pub(super) fn compile(pattern: &str) -> Result<rexty::Regex, String> {
     RegexBuilder::new(pattern)
         .backtrack_limit(BACKTRACK_LIMIT)
         .build()
@@ -140,7 +140,7 @@ pub(super) fn compile(pattern: &str) -> Result<unire::Regex, String> {
 /// Searches `haystack` with `regex` from `at` using `options` into
 /// `groups`, reusing thread-local scratch state.
 pub(super) fn search_with_shared(
-    regex: &unire::Regex,
+    regex: &rexty::Regex,
     haystack: &str,
     at: usize,
     options: SearchOptions,

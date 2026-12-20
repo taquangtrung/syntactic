@@ -1,5 +1,5 @@
 //! The engines a compiled pattern runs on: the `regex` crate's automata,
-//! `unire` backtracking, and backtracking behind a prefilter.
+//! `rexty` backtracking, and backtracking behind a prefilter.
 
 use std::cmp::Ordering;
 use std::sync::OnceLock;
@@ -8,7 +8,7 @@ use std::sync::atomic::{self, AtomicUsize};
 use regex_automata::meta;
 use regex_automata::{Anchored, Input};
 use regex_syntax::hir::{Class, ClassUnicode, ClassUnicodeRange, Hir, HirKind, Look};
-use unire::SearchOptions;
+use rexty::SearchOptions;
 
 use super::filter::{coarsen, loosen};
 use super::native::{compile as compile_native, search_with_shared};
@@ -42,9 +42,9 @@ const GUARD_AFTER: usize = 256;
 pub(super) enum Engine {
     /// The automata the `regex` crate runs on.
     Automata(Box<Automata>),
-    /// `unire`, backtracking from every position.
+    /// `rexty`, backtracking from every position.
     Backtracking(Box<Backtracking>),
-    /// `unire`, tried only where a looser pattern the `regex` crate
+    /// `rexty`, tried only where a looser pattern the `regex` crate
     /// runs says it may match.
     Filtered(Box<Filtered>),
 }
@@ -63,7 +63,7 @@ pub(super) struct Automata {
 #[derive(Debug)]
 pub(super) struct Backtracking {
     /// The compiled pattern.
-    regex: unire::Regex,
+    regex: rexty::Regex,
 }
 
 /// A backtracking pattern with a prefilter: the same pattern loosened
@@ -83,7 +83,7 @@ pub(super) struct Filtered {
     /// The pattern, anchored where its search starts, compiled once the
     /// prefilter first finds a place it may match: a pattern whose loose
     /// form finds none in a text never compiles it.
-    anchored: OnceLock<Option<unire::Regex>>,
+    anchored: OnceLock<Option<rexty::Regex>>,
     /// The pattern on the automata, if only one-character lookarounds make
     /// it backtrack, compiled once it has been tried [`GUARD_AFTER`] times:
     /// building the automata costs a few times what `anchored` does.
@@ -184,7 +184,7 @@ impl Engine {
                 return automata.search(&input, scratch, groups, all_groups);
             }
             Self::Backtracking(backtracking) => {
-                unire_search(&backtracking.regex, haystack, at, false, groups)
+                rexty_search(&backtracking.regex, haystack, at, false, groups)
             }
             Self::Filtered(filtered) => {
                 if let Some(Some(guarded)) = filtered.guarded.get() {
@@ -204,7 +204,7 @@ impl Engine {
                         return guarded
                             .search(filtered, haystack, start, scratch, groups, all_groups);
                     }
-                    if unire_search(filtered.anchored()?, haystack, start, true, groups) {
+                    if rexty_search(filtered.anchored()?, haystack, start, true, groups) {
                         break true;
                     }
                     from = start + haystack[start..].chars().next()?.len_utf8();
@@ -222,7 +222,7 @@ impl Engine {
 impl Filtered {
     /// The pattern anchored where its search starts, compiled the first
     /// time; `None` when it does not compile.
-    fn anchored(&self) -> Option<&unire::Regex> {
+    fn anchored(&self) -> Option<&rexty::Regex> {
         self.anchored
             .get_or_init(|| compile_native(&self.pattern).ok())
             .as_ref()
@@ -277,7 +277,7 @@ impl Guarded {
                     _ => {
                         groups.clear();
                         let exact = filtered.anchored()?;
-                        return unire_search(exact, haystack, start, true, groups).then_some(true);
+                        return rexty_search(exact, haystack, start, true, groups).then_some(true);
                     }
                 },
             };
@@ -586,8 +586,8 @@ fn line_starts(haystack: &str, at: usize) -> impl Iterator<Item = usize> + '_ {
 
 /// Searches `haystack` with `regex` from `at` into `groups`; a search that
 /// gives up counts as not finding a match.
-fn unire_search(
-    regex: &unire::Regex,
+fn rexty_search(
+    regex: &rexty::Regex,
     haystack: &str,
     at: usize,
     anchored: bool,
@@ -691,7 +691,7 @@ mod tests {
                         let mut groups = Groups::new();
                         regex.search(text, at, &mut Scratch::default(), &mut groups);
                         let mut expected = Groups::new();
-                        unire_search(&exact, text, at, false, &mut expected);
+                        rexty_search(&exact, text, at, false, &mut expected);
                         assert_eq!(groups, expected, "{source} on {text:?} from {at}");
                     }
                 }

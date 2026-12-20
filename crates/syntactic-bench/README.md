@@ -1,6 +1,6 @@
 # syntactic-bench
 
-Benchmark comparing `syntactic` (with `unire`) against `giallo` and `syntect` on real source files in `samples/`.
+Benchmark comparing `syntactic` (with `rexty`) against `giallo` and `syntect` on real source files in `samples/`.
 
 ## Running
 

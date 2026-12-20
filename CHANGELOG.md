@@ -2,6 +2,10 @@
 
 Notable changes to Syntactic, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## 0.2.2
+
+- Migrate the regex engine from `unire` to `rexty` 0.2.0, the same engine under its new name; matching and the public API are unchanged.
+
 ## 0.2.1
 
 - Read a Darl 0.1 entry, `key = value`, in the Darl grammar.

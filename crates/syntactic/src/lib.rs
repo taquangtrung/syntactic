@@ -46,7 +46,7 @@
 //! re-tokenizes from the edited line until a line ends in the state it
 //! ended in before, and keeps every line after it.
 //!
-//! Patterns are written in Oniguruma's dialect and run on `unire`, with
+//! Patterns are written in Oniguruma's dialect and run on `rexty`, with
 //! bounded backtracking so a runaway pattern costs a missed match, never a
 //! stalled host. A pattern that fails to compile never matches;
 //! [`Grammar::pattern_errors`] lists them.

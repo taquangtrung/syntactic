@@ -9,7 +9,7 @@ lint:
 	cargo fmt --all --check
 	cargo clippy -p syntactic -p syntactic-grammars -p syntactic-tests --all-features --all-targets -- -D warnings
 
-# Every test, including bundled grammars, tree-sitter, and Unire, in release.
+# Every test, including bundled grammars, tree-sitter, and Rexty, in release.
 test:
 	cargo test -p syntactic -p syntactic-grammars -p syntactic-tests --all-features --release
 
