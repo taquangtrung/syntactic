@@ -2,7 +2,7 @@
 
 Notable changes to Syntactic, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## 0.2.3
 
 - Add `TokenizedText`, a text kept tokenized line by line: updating it with the text's new lines re-tokenizes only the lines whose text or start state changed, for hosts that hold whole texts, such as streamed code, rather than tracking each edit.
 - Add `Languages::find`, the language a Markdown fence names: by id, alias, or extension.

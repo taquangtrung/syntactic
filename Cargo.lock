@@ -369,7 +369,7 @@ dependencies = [
 
 [[package]]
 name = "syntactic"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "boxcar",
  "memchr",
@@ -389,7 +389,7 @@ dependencies = [
 
 [[package]]
 name = "syntactic-bench"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "giallo",
  "serde_json",
@@ -399,11 +399,11 @@ dependencies = [
 
 [[package]]
 name = "syntactic-grammars"
-version = "0.2.2"
+version = "0.2.3"
 
 [[package]]
 name = "syntactic-tests"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "serde_json",
  "syntactic",

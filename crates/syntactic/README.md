@@ -23,7 +23,7 @@ Language features:
 
 ```toml
 [dependencies]
-syntactic = { version = "0.2.2", features = ["grammars"] }
+syntactic = { version = "0.2.3", features = ["grammars"] }
 ```
 
 ### Highlighting
