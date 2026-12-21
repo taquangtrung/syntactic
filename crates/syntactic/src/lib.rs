@@ -70,7 +70,7 @@ pub use language::{
 };
 pub use textmate::{
     Analysis, DEFAULT_MAX_LINE_LENGTH, Grammar, Line, LineState, MAX_DEPTH, Registry, Scopes,
-    Token, TokenSink, Tokenizer,
+    Token, TokenSink, TokenizedText, Tokenizer,
 };
 #[cfg(feature = "tree-sitter")]
 pub use tree_sitter;

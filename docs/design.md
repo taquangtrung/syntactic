@@ -88,7 +88,7 @@ Together these bring a line to about one regex search per token: counted over th
 
 ## State across lines
 
-A line's state is the stack of regions open at its end, shared behind an `Arc`. A line that ends in the state it started in hands that state back, so the states of a long text share nearly everything, and comparing two states is usually a pointer check. After an edit, a host re-tokenizes from the edited line and stops at the first line whose new state equals its old one. The lines between a text's start and the part of it shown need only their states: `Tokenizer::advance_line` gives a line's state without its tokens, as no group of a match changes a state, and skips scoping them, about a tenth faster.
+A line's state is the stack of regions open at its end, shared behind an `Arc`. A line that ends in the state it started in hands that state back, so the states of a long text share nearly everything, and comparing two states is usually a pointer check. After an edit, a host re-tokenizes from the edited line and stops at the first line whose new state equals its old one. The lines between a text's start and the part of it shown need only their states: `Tokenizer::advance_line` gives a line's state without its tokens, as no group of a match changes a state, and skips scoping them, about a tenth faster. A host that holds whole texts instead of tracking each edit keeps a `TokenizedText`: given a text's lines, it re-tokenizes a line only when its text or the state it starts in changed, so code that grows at its end, as a streamed reply does, re-tokenizes its last line.
 
 ## Bounds
 
