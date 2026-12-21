@@ -210,6 +210,15 @@ impl Languages {
         Some(&self.languages[index])
     }
 
+    /// The language a name such as a Markdown fence's gives: one with it
+    /// as its id or an alias, else one with it as an extension (`rs`,
+    /// `.rs`), ignoring case.
+    pub fn find(&self, name: &str) -> Option<&Language> {
+        let extension = name.strip_prefix('.').unwrap_or(name).to_lowercase();
+        let index = self.by_extension.get(&extension).copied();
+        self.get(name).or_else(|| Some(&self.languages[index?]))
+    }
+
     /// Every language, in the order added.
     pub fn iter(&self) -> impl Iterator<Item = &Language> {
         self.languages.iter()
@@ -499,6 +508,18 @@ mod tests {
         languages
             .detect(path, head)
             .map(|language| language.id.clone())
+    }
+
+    #[test]
+    fn test_find_takes_an_id_an_alias_or_an_extension() {
+        let languages = Languages::builtin();
+        let rust = Some("rust");
+        assert_eq!(languages.find("Rust").map(|found| found.id.as_str()), rust);
+        assert_eq!(languages.find("rs").map(|found| found.id.as_str()), rust);
+        assert_eq!(languages.find(".RS").map(|found| found.id.as_str()), rust);
+        let python = languages.find("py").map(|found| found.id.as_str());
+        assert_eq!(python, Some("python"));
+        assert!(languages.find("no-such-language").is_none());
     }
 
     #[test]
