@@ -2,10 +2,14 @@
 //! each compiled grammar holding every grammar it includes.
 
 use std::collections::HashMap;
+#[cfg(feature = "grammars")]
+use std::fmt;
 use std::sync::Arc;
+#[cfg(feature = "grammars")]
+use std::sync::OnceLock;
 
 #[cfg(feature = "grammars")]
-use syntactic_grammars::{BUNDLED, Format};
+use syntactic_grammars::{BUNDLED, Bundled, Format};
 
 use super::analysis::Analysis;
 use super::grammar::{self, Grammar};
@@ -38,9 +42,28 @@ pub struct Registry {
     /// grammar compiled.
     analysis: Option<Arc<Analysis>>,
     /// Each grammar as written, by scope.
-    grammars: HashMap<Arc<str>, Arc<RawGrammar>>,
+    grammars: HashMap<Arc<str>, Written>,
     /// The grammars injected into each scope, in the order added.
     injectors: HashMap<String, Vec<String>>,
+}
+
+/// A grammar as written: read when added, or bundled and read on first use.
+#[derive(Clone, Debug)]
+enum Written {
+    /// A bundled grammar, read the first time it is asked for.
+    #[cfg(feature = "grammars")]
+    Bundled(Arc<Unread>),
+    /// A grammar read when it was added.
+    Read(Arc<RawGrammar>),
+}
+
+/// A bundled grammar's text, and the grammar once read from it.
+#[cfg(feature = "grammars")]
+struct Unread {
+    /// The grammar's text and format.
+    bundled: &'static Bundled,
+    /// The grammar read, once asked for.
+    read: OnceLock<Arc<RawGrammar>>,
 }
 
 // ========================================================================
@@ -56,18 +79,20 @@ impl Registry {
     /// A registry with every grammar bundled with Syntactic, VS Code's and those
     /// of languages it has none for, each injected where its extension
     /// injects it.
-    /// Reads them all: keep it rather than make one per use.
+    /// Each grammar is read the first time it is asked for, so making
+    /// one costs little; keep it, so each is read once.
     #[cfg(feature = "grammars")]
     pub fn bundled() -> Self {
         let mut registry = Self::new();
-        for grammar in BUNDLED {
-            let added = match grammar.format {
-                Format::Json => registry.add_json(grammar.source),
-                Format::Plist => registry.add_plist(grammar.source),
+        for bundled in BUNDLED {
+            let unread = Unread {
+                bundled,
+                read: OnceLock::new(),
             };
-            added.expect("a bundled grammar reads");
-            for target in grammar.inject_to {
-                registry.inject(grammar.scope, target);
+            let written = Written::Bundled(Arc::new(unread));
+            registry.grammars.insert(Arc::from(bundled.scope), written);
+            for target in bundled.inject_to {
+                registry.inject(bundled.scope, target);
             }
         }
         registry
@@ -129,7 +154,7 @@ impl Registry {
 
     /// The grammar of `scope` as written.
     pub(crate) fn raw(&self, scope: &str) -> Option<Arc<RawGrammar>> {
-        self.grammars.get(scope).cloned()
+        self.grammars.get(scope).map(Written::raw)
     }
 
     /// The grammars injected into `scope`.
@@ -141,8 +166,82 @@ impl Registry {
     fn add(&mut self, value: &serde_json::Value) -> Result<String, Error> {
         let grammar = RawGrammar::from_value(value)?;
         let scope = grammar.scope_name.to_string();
-        self.grammars
-            .insert(grammar.scope_name.clone(), Arc::new(grammar));
+        let written = Written::Read(Arc::new(grammar));
+        self.grammars.insert(Arc::from(scope.as_str()), written);
         Ok(scope)
+    }
+}
+
+// ========================================================================
+// Unread Implementations
+// ========================================================================
+
+#[cfg(feature = "grammars")]
+impl Unread {
+    /// The grammar, read from its text the first time.
+    fn raw(&self) -> Arc<RawGrammar> {
+        let read = self.read.get_or_init(|| {
+            let value = match self.bundled.format {
+                Format::Json => serde_json::from_str(self.bundled.source).map_err(Error::from),
+                Format::Plist => plist::parse(self.bundled.source),
+            };
+            let grammar = value.and_then(|value| RawGrammar::from_value(&value));
+            Arc::new(grammar.expect("a bundled grammar reads"))
+        });
+        Arc::clone(read)
+    }
+}
+
+#[cfg(feature = "grammars")]
+impl fmt::Debug for Unread {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        let scope = self.bundled.scope;
+        f.debug_struct("Unread")
+            .field("scope", &scope)
+            .finish_non_exhaustive()
+    }
+}
+
+// ========================================================================
+// Written Implementations
+// ========================================================================
+
+impl Written {
+    /// The grammar as written, read now if it was not yet.
+    fn raw(&self) -> Arc<RawGrammar> {
+        match self {
+            #[cfg(feature = "grammars")]
+            Self::Bundled(unread) => unread.raw(),
+            Self::Read(grammar) => Arc::clone(grammar),
+        }
+    }
+}
+
+// ========================================================================
+// Tests
+// ========================================================================
+
+#[cfg(all(test, feature = "grammars"))]
+mod tests {
+    use super::*;
+    use crate::Tokenizer;
+
+    #[test]
+    fn test_every_bundled_grammar_reads_under_its_bundled_scope() {
+        let registry = Registry::bundled();
+        for bundled in BUNDLED {
+            let raw = registry.raw(bundled.scope).expect("bundled");
+            assert_eq!(&*raw.scope_name, bundled.scope);
+        }
+    }
+
+    #[test]
+    fn test_an_added_grammar_replaces_a_bundled_one_of_its_scope() {
+        let mut registry = Registry::bundled();
+        let json = r#"{"scopeName": "source.rust", "patterns": [{"match": "z", "name": "zed"}]}"#;
+        registry.add_json(json).expect("a grammar");
+        let mut tokenizer = Tokenizer::new(registry.grammar("source.rust").expect("added"));
+        let line = tokenizer.tokenize_line("z", None);
+        assert_eq!(line.tokens[0].scopes.innermost(), Some("zed"));
     }
 }
